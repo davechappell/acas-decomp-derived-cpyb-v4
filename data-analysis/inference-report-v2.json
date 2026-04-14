@@ -1,0 +1,3680 @@
+[
+  {
+    "file": "Temp-stock.dat",
+    "size": 10000,
+    "isam": {
+      "format": "unknown"
+    },
+    "record_size": 78,
+    "records_found": 20,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 3,
+        "type": "UNKNOWN",
+        "pic": "pic x(3)",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 3,
+        "size": 8,
+        "type": "PIC 9",
+        "pic": "pic 9(8)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 11,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 15,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 19,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 23,
+        "size": 3,
+        "type": "UNKNOWN",
+        "pic": "pic x(3)",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 26,
+        "size": 1,
+        "type": "PIC X",
+        "pic": "pic x(1)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 27,
+        "size": 3,
+        "type": "UNKNOWN",
+        "pic": "pic x(3)",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 30,
+        "size": 1,
+        "type": "PIC X",
+        "pic": "pic x(1)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 31,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 35,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 39,
+        "size": 3,
+        "type": "UNKNOWN",
+        "pic": "pic x(3)",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 42,
+        "size": 1,
+        "type": "PIC X",
+        "pic": "pic x(1)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 43,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 47,
+        "size": 2,
+        "type": "BINARY-SHORT",
+        "pic": "binary-short",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 49,
+        "size": 2,
+        "type": "PIC X",
+        "pic": "pic x(2)",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 51,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 55,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 56,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 60,
+        "size": 1,
+        "type": "BINARY-CHAR",
+        "pic": "binary-char",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 61,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 62,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      }
+    ],
+    "field_count": 22,
+    "report_strings_found": 1885,
+    "status": "success"
+  },
+  {
+    "file": "analysis.dat",
+    "size": 8192,
+    "isam": {
+      "format": "VBISAM",
+      "header_rec_hint": 1
+    },
+    "record_size": 36,
+    "records_found": 21,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 3,
+        "type": "PIC X",
+        "pic": "pic x(3)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 3,
+        "size": 6,
+        "type": "PIC 9",
+        "pic": "pic 9(6)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 9,
+        "size": 27,
+        "type": "PIC X",
+        "pic": "pic x(27)",
+        "confidence": "HIGH"
+      }
+    ],
+    "field_count": 3,
+    "report_strings_found": 2883,
+    "status": "success"
+  },
+  {
+    "file": "batch.dat",
+    "size": 8192,
+    "isam": {
+      "format": "VBISAM",
+      "header_rec_hint": 1
+    },
+    "record_size": 96,
+    "records_found": 11,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 12,
+        "type": "PIC 9",
+        "pic": "pic 9(12)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 12,
+        "size": 1,
+        "type": "BINARY-CHAR",
+        "pic": "binary-char",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 13,
+        "size": 1,
+        "type": "PIC X",
+        "pic": "pic x(1)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 14,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 30,
+        "size": 2,
+        "type": "BINARY-SHORT",
+        "pic": "binary-short",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 32,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 33,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 37,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 41,
+        "size": 3,
+        "type": "UNKNOWN",
+        "pic": "pic x(3)",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 44,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 45,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 49,
+        "size": 3,
+        "type": "UNKNOWN",
+        "pic": "pic x(3)",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 52,
+        "size": 13,
+        "type": "PIC X",
+        "pic": "pic x(13)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 65,
+        "size": 11,
+        "type": "PIC X",
+        "pic": "pic x(11)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 76,
+        "size": 4,
+        "type": "PIC X",
+        "pic": "pic x(4)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 80,
+        "size": 8,
+        "type": "PIC 9",
+        "pic": "pic 9(8)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 88,
+        "size": 3,
+        "type": "PIC X",
+        "pic": "pic x(3)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 91,
+        "size": 5,
+        "type": "PIC 9",
+        "pic": "pic 9(5)",
+        "confidence": "HIGH"
+      }
+    ],
+    "field_count": 18,
+    "report_strings_found": 564,
+    "status": "success"
+  },
+  {
+    "file": "bostkitm.dat",
+    "size": 8192,
+    "isam": {
+      "format": "VBISAM",
+      "header_rec_hint": 1
+    },
+    "record_size": 72,
+    "records_found": 2,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 8,
+        "type": "PIC X",
+        "pic": "pic x(8)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 8,
+        "size": 12,
+        "type": "PIC X",
+        "pic": "pic x(12)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 20,
+        "size": 12,
+        "type": "PIC X",
+        "pic": "pic x(12)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 32,
+        "size": 10,
+        "type": "PIC X",
+        "pic": "pic x(10)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 42,
+        "size": 14,
+        "type": "PIC 9",
+        "pic": "pic 9(14)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 56,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 60,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 64,
+        "size": 3,
+        "type": "UNKNOWN",
+        "pic": "pic x(3)",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 67,
+        "size": 1,
+        "type": "PIC X",
+        "pic": "pic x(1)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 68,
+        "size": 1,
+        "type": "BINARY-CHAR",
+        "pic": "binary-char",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 69,
+        "size": 3,
+        "type": "PIC 9",
+        "pic": "pic 9(3)",
+        "confidence": "HIGH"
+      }
+    ],
+    "field_count": 11,
+    "report_strings_found": 234,
+    "status": "success"
+  },
+  {
+    "file": "cheque.dat",
+    "size": 0,
+    "status": "too_small",
+    "note": "File is only 0 bytes"
+  },
+  {
+    "file": "delinvno.dat",
+    "size": 8192,
+    "isam": {
+      "format": "VBISAM",
+      "header_rec_hint": 1
+    },
+    "record_size": 256,
+    "records_found": 2,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 4,
+        "size": 2,
+        "type": "BINARY-SHORT",
+        "pic": "binary-short",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 6,
+        "size": 2,
+        "type": "PIC 9",
+        "pic": "pic 9(2)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 8,
+        "size": 12,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 3",
+        "confidence": "MEDIUM",
+        "occurs": 3,
+        "element_size": 4
+      },
+      {
+        "offset": 20,
+        "size": 12,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 3",
+        "confidence": "MEDIUM",
+        "occurs": 3,
+        "element_size": 4
+      },
+      {
+        "offset": 32,
+        "size": 12,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 3",
+        "confidence": "MEDIUM",
+        "occurs": 3,
+        "element_size": 4
+      },
+      {
+        "offset": 44,
+        "size": 3,
+        "type": "UNKNOWN",
+        "pic": "pic x(3)",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 47,
+        "size": 1,
+        "type": "PIC X",
+        "pic": "pic x(1)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 48,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 52,
+        "size": 3,
+        "type": "UNKNOWN",
+        "pic": "pic x(3)",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 55,
+        "size": 2,
+        "type": "PIC X",
+        "pic": "pic x(2)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 57,
+        "size": 4,
+        "type": "COMP-3",
+        "pic": "pic s9(5)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 61,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 77,
+        "size": 1,
+        "type": "BINARY-CHAR",
+        "pic": "binary-char",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 78,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 79,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 95,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 111,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 127,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 143,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 159,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 175,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 191,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 207,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 223,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 239,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 255,
+        "size": 1,
+        "type": "BINARY-CHAR",
+        "pic": "binary-char",
+        "confidence": "LOW"
+      }
+    ],
+    "field_count": 27,
+    "report_strings_found": 1251,
+    "status": "success"
+  },
+  {
+    "file": "delivery.dat",
+    "size": 8192,
+    "isam": {
+      "format": "VBISAM",
+      "header_rec_hint": 1
+    },
+    "record_size": 256,
+    "records_found": 2,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 4,
+        "size": 2,
+        "type": "BINARY-SHORT",
+        "pic": "binary-short",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 6,
+        "size": 2,
+        "type": "PIC 9",
+        "pic": "pic 9(2)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 8,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 12,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 16,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 20,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 24,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 28,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 32,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 36,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 40,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 44,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 48,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 52,
+        "size": 2,
+        "type": "BINARY-SHORT",
+        "pic": "binary-short",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 54,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 55,
+        "size": 1,
+        "type": "BINARY-CHAR",
+        "pic": "binary-char",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 56,
+        "size": 1,
+        "type": "PIC X",
+        "pic": "pic x(1)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 57,
+        "size": 3,
+        "type": "UNKNOWN",
+        "pic": "pic x(3)",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 60,
+        "size": 1,
+        "type": "PIC X",
+        "pic": "pic x(1)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 61,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 77,
+        "size": 1,
+        "type": "BINARY-CHAR",
+        "pic": "binary-char",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 78,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 79,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 95,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 111,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 127,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 143,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 159,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 175,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 191,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 207,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 223,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 239,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 255,
+        "size": 1,
+        "type": "BINARY-CHAR",
+        "pic": "binary-char",
+        "confidence": "LOW"
+      }
+    ],
+    "field_count": 35,
+    "report_strings_found": 1251,
+    "status": "success"
+  },
+  {
+    "file": "invoice.dat",
+    "size": 8192,
+    "isam": {
+      "format": "VBISAM",
+      "header_rec_hint": 1
+    },
+    "record_size": 137,
+    "records_found": 5,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 17,
+        "type": "PIC 9",
+        "pic": "pic 9(17)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 17,
+        "size": 1,
+        "type": "BINARY-CHAR",
+        "pic": "binary-char",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 18,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 19,
+        "size": 2,
+        "type": "BINARY-SHORT",
+        "pic": "binary-short",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 21,
+        "size": 10,
+        "type": "PIC 9",
+        "pic": "pic 9(10)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 31,
+        "size": 29,
+        "type": "PIC 9",
+        "pic": "pic 9(29)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 60,
+        "size": 14,
+        "type": "PIC 9",
+        "pic": "pic 9(14)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 74,
+        "size": 5,
+        "type": "COMP-3",
+        "pic": "pic s9(6)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 79,
+        "size": 3,
+        "type": "UNKNOWN",
+        "pic": "pic x(3)",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 82,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 83,
+        "size": 6,
+        "type": "COMP-3",
+        "pic": "pic s9(8)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 89,
+        "size": 5,
+        "type": "COMP-3",
+        "pic": "pic s9(6)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 94,
+        "size": 3,
+        "type": "UNKNOWN",
+        "pic": "pic x(3)",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 97,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 98,
+        "size": 6,
+        "type": "COMP-3",
+        "pic": "pic s9(8)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 104,
+        "size": 5,
+        "type": "COMP-3",
+        "pic": "pic s9(6)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 109,
+        "size": 5,
+        "type": "COMP-3",
+        "pic": "pic s9(6)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 114,
+        "size": 6,
+        "type": "PIC 9",
+        "pic": "pic 9(6)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 120,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 124,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 128,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 132,
+        "size": 3,
+        "type": "UNKNOWN",
+        "pic": "pic x(3)",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 135,
+        "size": 2,
+        "type": "PIC 9",
+        "pic": "pic 9(2)",
+        "confidence": "HIGH"
+      }
+    ],
+    "field_count": 23,
+    "report_strings_found": 1251,
+    "status": "success"
+  },
+  {
+    "file": "irsacnts.dat",
+    "size": 40960,
+    "isam": {
+      "format": "VBISAM",
+      "header_rec_hint": 9
+    },
+    "record_size": 116,
+    "records_found": 243,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 10,
+        "type": "PIC 9",
+        "pic": "pic 9(10)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 10,
+        "size": 25,
+        "type": "PIC X",
+        "pic": "pic x(25)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 35,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 51,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 67,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 83,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 99,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 115,
+        "size": 1,
+        "type": "PIC X",
+        "pic": "pic x(1)",
+        "confidence": "HIGH"
+      }
+    ],
+    "field_count": 8,
+    "report_strings_found": 484,
+    "status": "success"
+  },
+  {
+    "file": "irsdflt.dat",
+    "size": 262,
+    "isam": {
+      "format": "unknown"
+    },
+    "status": "no_records_found",
+    "note": "Could not find valid data records with consistent length prefix"
+  },
+  {
+    "file": "irsfinal.dat",
+    "size": 608,
+    "isam": {
+      "format": "unknown"
+    },
+    "status": "no_records_found",
+    "note": "Could not find valid data records with consistent length prefix"
+  },
+  {
+    "file": "irspost.dat",
+    "size": 36864,
+    "isam": {
+      "format": "VBISAM",
+      "header_rec_hint": 8
+    },
+    "record_size": 79,
+    "records_found": 333,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 34,
+        "type": "PIC X",
+        "pic": "pic x(34)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 34,
+        "size": 32,
+        "type": "PIC X",
+        "pic": "pic x(32)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 66,
+        "size": 4,
+        "type": "PIC X",
+        "pic": "pic x(4)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 70,
+        "size": 9,
+        "type": "PIC 9",
+        "pic": "pic 9(9)",
+        "confidence": "HIGH"
+      }
+    ],
+    "field_count": 4,
+    "report_strings_found": 484,
+    "status": "success"
+  },
+  {
+    "file": "ledger.dat",
+    "size": 20480,
+    "isam": {
+      "format": "VBISAM",
+      "header_rec_hint": 4
+    },
+    "record_size": 126,
+    "records_found": 80,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 16,
+        "type": "PIC X",
+        "pic": "pic x(16)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 16,
+        "size": 24,
+        "type": "PIC X",
+        "pic": "pic x(24)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 40,
+        "size": 36,
+        "type": "COMP-3-ARRAY",
+        "pic": "pic s9(8)v99 comp-3 occurs 6",
+        "confidence": "MEDIUM",
+        "occurs": 6,
+        "element_size": 6
+      },
+      {
+        "offset": 76,
+        "size": 50,
+        "type": "PIC 9",
+        "pic": "pic 9(50)",
+        "confidence": "HIGH"
+      }
+    ],
+    "field_count": 4,
+    "report_strings_found": 564,
+    "status": "success"
+  },
+  {
+    "file": "openitm3.dat",
+    "size": 8192,
+    "isam": {
+      "format": "VBISAM",
+      "header_rec_hint": 1
+    },
+    "record_size": 118,
+    "records_found": 6,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 2,
+        "type": "PIC X",
+        "pic": "pic x(2)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 2,
+        "size": 13,
+        "type": "PIC 9",
+        "pic": "pic 9(13)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 15,
+        "size": 1,
+        "type": "BINARY-CHAR",
+        "pic": "binary-char",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 16,
+        "size": 1,
+        "type": "PIC X",
+        "pic": "pic x(1)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 17,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 21,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 25,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 26,
+        "size": 27,
+        "type": "PIC X",
+        "pic": "pic x(27)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 53,
+        "size": 5,
+        "type": "COMP-3",
+        "pic": "pic s9(6)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 58,
+        "size": 3,
+        "type": "UNKNOWN",
+        "pic": "pic x(3)",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 61,
+        "size": 1,
+        "type": "PIC X",
+        "pic": "pic x(1)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 62,
+        "size": 6,
+        "type": "COMP-3",
+        "pic": "pic s9(8)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 68,
+        "size": 5,
+        "type": "COMP-3",
+        "pic": "pic s9(6)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 73,
+        "size": 3,
+        "type": "UNKNOWN",
+        "pic": "pic x(3)",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 76,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 77,
+        "size": 6,
+        "type": "COMP-3",
+        "pic": "pic s9(8)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 83,
+        "size": 5,
+        "type": "COMP-3",
+        "pic": "pic s9(6)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 88,
+        "size": 5,
+        "type": "COMP-3",
+        "pic": "pic s9(6)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 93,
+        "size": 5,
+        "type": "COMP-3",
+        "pic": "pic s9(6)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 98,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 99,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 103,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 107,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 111,
+        "size": 2,
+        "type": "BINARY-SHORT",
+        "pic": "binary-short",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 113,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 114,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      }
+    ],
+    "field_count": 26,
+    "report_strings_found": 1251,
+    "status": "success"
+  },
+  {
+    "file": "openitm5.dat",
+    "size": 8192,
+    "isam": {
+      "format": "VBISAM",
+      "header_rec_hint": 1
+    },
+    "record_size": 113,
+    "records_found": 5,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 2,
+        "type": "PIC X",
+        "pic": "pic x(2)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 2,
+        "size": 13,
+        "type": "PIC 9",
+        "pic": "pic 9(13)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 15,
+        "size": 1,
+        "type": "BINARY-CHAR",
+        "pic": "binary-char",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 16,
+        "size": 1,
+        "type": "PIC X",
+        "pic": "pic x(1)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 17,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 21,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 25,
+        "size": 11,
+        "type": "PIC 9",
+        "pic": "pic 9(11)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 36,
+        "size": 10,
+        "type": "PIC X",
+        "pic": "pic x(10)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 46,
+        "size": 2,
+        "type": "PIC 9",
+        "pic": "pic 9(2)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 48,
+        "size": 20,
+        "type": "COMP-3-ARRAY",
+        "pic": "pic s9(6)v99 comp-3 occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 5
+      },
+      {
+        "offset": 68,
+        "size": 3,
+        "type": "UNKNOWN",
+        "pic": "pic x(3)",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 71,
+        "size": 1,
+        "type": "PIC X",
+        "pic": "pic x(1)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 72,
+        "size": 6,
+        "type": "COMP-3",
+        "pic": "pic s9(8)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 78,
+        "size": 5,
+        "type": "COMP-3",
+        "pic": "pic s9(6)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 83,
+        "size": 5,
+        "type": "COMP-3",
+        "pic": "pic s9(6)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 88,
+        "size": 5,
+        "type": "COMP-3",
+        "pic": "pic s9(6)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 93,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 94,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 98,
+        "size": 6,
+        "type": "COMP-3",
+        "pic": "pic s9(8)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 104,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 108,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 109,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      }
+    ],
+    "field_count": 22,
+    "report_strings_found": 1068,
+    "status": "success"
+  },
+  {
+    "file": "pay.dat",
+    "size": 8192,
+    "isam": {
+      "format": "VBISAM",
+      "header_rec_hint": 1
+    },
+    "record_size": 32,
+    "records_found": 4,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 4,
+        "size": 4,
+        "type": "COMP-3",
+        "pic": "pic s9(5)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 8,
+        "size": 3,
+        "type": "COMP-3",
+        "pic": "pic s9(5) comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 11,
+        "size": 10,
+        "type": "PIC 9",
+        "pic": "pic 9(10)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 21,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 25,
+        "size": 6,
+        "type": "COMP-3",
+        "pic": "pic s9(8)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 31,
+        "size": 1,
+        "type": "BINARY-CHAR",
+        "pic": "binary-char",
+        "confidence": "LOW"
+      }
+    ],
+    "field_count": 7,
+    "report_strings_found": 1068,
+    "status": "success"
+  },
+  {
+    "file": "pinvoice.dat",
+    "size": 8192,
+    "isam": {
+      "format": "VBISAM",
+      "header_rec_hint": 1
+    },
+    "record_size": 100,
+    "records_found": 13,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 27,
+        "type": "PIC X",
+        "pic": "pic x(27)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 27,
+        "size": 2,
+        "type": "BINARY-SHORT",
+        "pic": "binary-short",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 29,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 30,
+        "size": 26,
+        "type": "PIC X",
+        "pic": "pic x(26)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 56,
+        "size": 6,
+        "type": "COMP-3",
+        "pic": "pic s9(8)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 62,
+        "size": 5,
+        "type": "COMP-3",
+        "pic": "pic s9(6)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 67,
+        "size": 6,
+        "type": "COMP-3",
+        "pic": "pic s9(8)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 73,
+        "size": 27,
+        "type": "PIC 9",
+        "pic": "pic 9(27)",
+        "confidence": "HIGH"
+      }
+    ],
+    "field_count": 8,
+    "report_strings_found": 1068,
+    "status": "success"
+  },
+  {
+    "file": "posting.dat",
+    "size": 8192,
+    "isam": {
+      "format": "VBISAM",
+      "header_rec_hint": 1
+    },
+    "record_size": 103,
+    "records_found": 11,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 55,
+        "type": "PIC X",
+        "pic": "pic x(55)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 55,
+        "size": 4,
+        "type": "PIC X",
+        "pic": "pic x(4)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 59,
+        "size": 3,
+        "type": "PIC X",
+        "pic": "pic x(3)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 62,
+        "size": 21,
+        "type": "PIC X",
+        "pic": "pic x(21)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 83,
+        "size": 10,
+        "type": "PIC X",
+        "pic": "pic x(10)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 93,
+        "size": 10,
+        "type": "PIC 9",
+        "pic": "pic 9(10)",
+        "confidence": "HIGH"
+      }
+    ],
+    "field_count": 6,
+    "report_strings_found": 564,
+    "status": "success"
+  },
+  {
+    "file": "postings2irs.dat",
+    "size": 8192,
+    "isam": {
+      "format": "VBISAM",
+      "header_rec_hint": 1
+    },
+    "record_size": 256,
+    "records_found": 2,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 4,
+        "size": 2,
+        "type": "BINARY-SHORT",
+        "pic": "binary-short",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 6,
+        "size": 2,
+        "type": "PIC 9",
+        "pic": "pic 9(2)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 8,
+        "size": 48,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 12",
+        "confidence": "MEDIUM",
+        "occurs": 12,
+        "element_size": 4
+      },
+      {
+        "offset": 56,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 57,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 61,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 65,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 69,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 73,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 77,
+        "size": 1,
+        "type": "BINARY-CHAR",
+        "pic": "binary-char",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 78,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 79,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 95,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 111,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 127,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 143,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 159,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 175,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 191,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 207,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 223,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 239,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 255,
+        "size": 1,
+        "type": "BINARY-CHAR",
+        "pic": "binary-char",
+        "confidence": "LOW"
+      }
+    ],
+    "field_count": 24,
+    "report_strings_found": 1048,
+    "status": "success"
+  },
+  {
+    "file": "postsort.dat",
+    "size": 22160,
+    "isam": {
+      "format": "unknown"
+    },
+    "status": "no_records_found",
+    "note": "Could not find valid data records with consistent length prefix"
+  },
+  {
+    "file": "purchled.dat",
+    "size": 421888,
+    "isam": {
+      "format": "VBISAM",
+      "header_rec_hint": 102
+    },
+    "record_size": 300,
+    "records_found": 1217,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 2,
+        "type": "PIC X",
+        "pic": "pic x(2)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 2,
+        "size": 7,
+        "type": "PIC 9",
+        "pic": "pic 9(7)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 9,
+        "size": 30,
+        "type": "PIC X",
+        "pic": "pic x(30)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 39,
+        "size": 96,
+        "type": "PIC X",
+        "pic": "pic x(96)",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 135,
+        "size": 60,
+        "type": "PIC 9",
+        "pic": "pic 9(60)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 195,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 199,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 203,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 207,
+        "size": 1,
+        "type": "PIC X",
+        "pic": "pic x(1)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 208,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 224,
+        "size": 3,
+        "type": "UNKNOWN",
+        "pic": "pic x(3)",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 227,
+        "size": 1,
+        "type": "PIC X",
+        "pic": "pic x(1)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 228,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 244,
+        "size": 4,
+        "type": "COMP-3",
+        "pic": "pic s9(5)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 248,
+        "size": 36,
+        "type": "COMP-3-ARRAY",
+        "pic": "pic s9(8)v99 comp-3 occurs 6",
+        "confidence": "MEDIUM",
+        "occurs": 6,
+        "element_size": 6
+      },
+      {
+        "offset": 284,
+        "size": 16,
+        "type": "PIC 9",
+        "pic": "pic 9(16)",
+        "confidence": "HIGH"
+      }
+    ],
+    "field_count": 16,
+    "report_strings_found": 1068,
+    "status": "success"
+  },
+  {
+    "file": "salesled.dat",
+    "size": 622592,
+    "isam": {
+      "format": "VBISAM",
+      "header_rec_hint": 151
+    },
+    "record_size": 300,
+    "records_found": 1779,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 2,
+        "type": "PIC X",
+        "pic": "pic x(2)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 2,
+        "size": 5,
+        "type": "PIC 9",
+        "pic": "pic 9(5)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 7,
+        "size": 30,
+        "type": "PIC X",
+        "pic": "pic x(30)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 37,
+        "size": 96,
+        "type": "PIC X",
+        "pic": "pic x(96)",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 133,
+        "size": 60,
+        "type": "PIC 9",
+        "pic": "pic 9(60)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 193,
+        "size": 13,
+        "type": "PIC 9",
+        "pic": "pic 9(13)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 206,
+        "size": 12,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 3",
+        "confidence": "MEDIUM",
+        "occurs": 3,
+        "element_size": 4
+      },
+      {
+        "offset": 218,
+        "size": 12,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 3",
+        "confidence": "MEDIUM",
+        "occurs": 3,
+        "element_size": 4
+      },
+      {
+        "offset": 230,
+        "size": 12,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 3",
+        "confidence": "MEDIUM",
+        "occurs": 3,
+        "element_size": 4
+      },
+      {
+        "offset": 242,
+        "size": 3,
+        "type": "UNKNOWN",
+        "pic": "pic x(3)",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 245,
+        "size": 1,
+        "type": "PIC X",
+        "pic": "pic x(1)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 246,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 250,
+        "size": 4,
+        "type": "COMP-3",
+        "pic": "pic s9(5)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 254,
+        "size": 36,
+        "type": "COMP-3-ARRAY",
+        "pic": "pic s9(8)v99 comp-3 occurs 6",
+        "confidence": "MEDIUM",
+        "occurs": 6,
+        "element_size": 6
+      },
+      {
+        "offset": 290,
+        "size": 10,
+        "type": "PIC X",
+        "pic": "pic x(10)",
+        "confidence": "HIGH"
+      }
+    ],
+    "field_count": 15,
+    "report_strings_found": 1251,
+    "status": "success"
+  },
+  {
+    "file": "slautogen.dat",
+    "size": 8192,
+    "isam": {
+      "format": "VBISAM",
+      "header_rec_hint": 1
+    },
+    "record_size": 256,
+    "records_found": 2,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 4,
+        "size": 2,
+        "type": "BINARY-SHORT",
+        "pic": "binary-short",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 6,
+        "size": 2,
+        "type": "PIC 9",
+        "pic": "pic 9(2)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 8,
+        "size": 12,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 3",
+        "confidence": "MEDIUM",
+        "occurs": 3,
+        "element_size": 4
+      },
+      {
+        "offset": 20,
+        "size": 12,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 3",
+        "confidence": "MEDIUM",
+        "occurs": 3,
+        "element_size": 4
+      },
+      {
+        "offset": 32,
+        "size": 12,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 3",
+        "confidence": "MEDIUM",
+        "occurs": 3,
+        "element_size": 4
+      },
+      {
+        "offset": 44,
+        "size": 2,
+        "type": "BINARY-SHORT",
+        "pic": "binary-short",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 46,
+        "size": 2,
+        "type": "PIC X",
+        "pic": "pic x(2)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 48,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 52,
+        "size": 2,
+        "type": "BINARY-SHORT",
+        "pic": "binary-short",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 54,
+        "size": 1,
+        "type": "PIC X",
+        "pic": "pic x(1)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 55,
+        "size": 1,
+        "type": "BINARY-CHAR",
+        "pic": "binary-char",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 56,
+        "size": 2,
+        "type": "PIC X",
+        "pic": "pic x(2)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 58,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 62,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 66,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 70,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 74,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 78,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 79,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 95,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 111,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 127,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 143,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 159,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 175,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 191,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 207,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 223,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 239,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 255,
+        "size": 1,
+        "type": "BINARY-CHAR",
+        "pic": "binary-char",
+        "confidence": "LOW"
+      }
+    ],
+    "field_count": 31,
+    "report_strings_found": 1251,
+    "status": "success"
+  },
+  {
+    "file": "staudit.dat",
+    "size": 416,
+    "isam": {
+      "format": "unknown"
+    },
+    "status": "no_records_found",
+    "note": "Could not find valid data records with consistent length prefix"
+  },
+  {
+    "file": "stockctl.dat",
+    "size": 20480,
+    "isam": {
+      "format": "VBISAM",
+      "header_rec_hint": 4
+    },
+    "record_size": 400,
+    "records_found": 35,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 13,
+        "type": "PIC X",
+        "pic": "pic x(13)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 13,
+        "size": 9,
+        "type": "PIC X",
+        "pic": "pic x(9)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 22,
+        "size": 19,
+        "type": "PIC 9",
+        "pic": "pic 9(19)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 41,
+        "size": 45,
+        "type": "PIC X",
+        "pic": "pic x(45)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 86,
+        "size": 10,
+        "type": "PIC X",
+        "pic": "pic x(10)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 96,
+        "size": 7,
+        "type": "PIC X",
+        "pic": "pic x(7)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 103,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 107,
+        "size": 1,
+        "type": "BINARY-CHAR",
+        "pic": "binary-char",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 108,
+        "size": 4,
+        "type": "PIC 9",
+        "pic": "pic 9(4)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 112,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 128,
+        "size": 3,
+        "type": "UNKNOWN",
+        "pic": "pic x(3)",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 131,
+        "size": 1,
+        "type": "PIC X",
+        "pic": "pic x(1)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 132,
+        "size": 3,
+        "type": "UNKNOWN",
+        "pic": "pic x(3)",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 135,
+        "size": 1,
+        "type": "PIC X",
+        "pic": "pic x(1)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 136,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 152,
+        "size": 2,
+        "type": "BINARY-SHORT",
+        "pic": "binary-short",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 154,
+        "size": 2,
+        "type": "PIC X",
+        "pic": "pic x(2)",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 156,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 160,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 161,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 165,
+        "size": 1,
+        "type": "BINARY-CHAR",
+        "pic": "binary-char",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 166,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 167,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 171,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 175,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 179,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 183,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 187,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 191,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 195,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 199,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 203,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 207,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 211,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 215,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 219,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 223,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 227,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 231,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 235,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 239,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 243,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 247,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 251,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 255,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 259,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 263,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 267,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 271,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 275,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 279,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 283,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 287,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 291,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 295,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 299,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 303,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 307,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 311,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 315,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 319,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 323,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 327,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 331,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 335,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 339,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 343,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 347,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 351,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 355,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 359,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 363,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 367,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 371,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 375,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 379,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 383,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 387,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 391,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 395,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 399,
+        "size": 1,
+        "type": "BINARY-CHAR",
+        "pic": "binary-char",
+        "confidence": "LOW"
+      }
+    ],
+    "field_count": 81,
+    "report_strings_found": 234,
+    "status": "success"
+  },
+  {
+    "file": "system.dat",
+    "size": 4128,
+    "isam": {
+      "format": "unknown"
+    },
+    "record_size": 1024,
+    "records_found": 3,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 4,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 8,
+        "size": 3,
+        "type": "COMP-3",
+        "pic": "pic s9(5) comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 11,
+        "size": 6,
+        "type": "COMP-3",
+        "pic": "pic s9(8)v99 comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 17,
+        "size": 2,
+        "type": "BINARY-SHORT",
+        "pic": "binary-short",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 19,
+        "size": 4,
+        "type": "PIC X",
+        "pic": "pic x(4)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 23,
+        "size": 2,
+        "type": "BINARY-SHORT",
+        "pic": "binary-short",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 25,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 26,
+        "size": 3,
+        "type": "COMP-3",
+        "pic": "pic s9(5) comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 29,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 30,
+        "size": 2,
+        "type": "BINARY-SHORT",
+        "pic": "binary-short",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 32,
+        "size": 2,
+        "type": "PIC 9",
+        "pic": "pic 9(2)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 34,
+        "size": 2,
+        "type": "BINARY-SHORT",
+        "pic": "binary-short",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 36,
+        "size": 112,
+        "type": "PIC X",
+        "pic": "pic x(112)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 148,
+        "size": 48,
+        "type": "PIC 9",
+        "pic": "pic 9(48)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 196,
+        "size": 12,
+        "type": "PIC 9",
+        "pic": "pic 9(12)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 208,
+        "size": 24,
+        "type": "PIC 9",
+        "pic": "pic 9(24)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 232,
+        "size": 80,
+        "type": "PIC 9",
+        "pic": "pic 9(80)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 312,
+        "size": 58,
+        "type": "PIC 9",
+        "pic": "pic 9(58)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 370,
+        "size": 113,
+        "type": "PIC 9",
+        "pic": "pic 9(113)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 483,
+        "size": 43,
+        "type": "PIC 9",
+        "pic": "pic 9(43)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 526,
+        "size": 6,
+        "type": "PIC 9",
+        "pic": "pic 9(6)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 532,
+        "size": 65,
+        "type": "PIC 9",
+        "pic": "pic 9(65)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 597,
+        "size": 88,
+        "type": "PIC 9",
+        "pic": "pic 9(88)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 685,
+        "size": 104,
+        "type": "PIC 9",
+        "pic": "pic 9(104)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 789,
+        "size": 30,
+        "type": "PIC 9",
+        "pic": "pic 9(30)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 819,
+        "size": 82,
+        "type": "PIC 9",
+        "pic": "pic 9(82)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 901,
+        "size": 24,
+        "type": "PIC 9",
+        "pic": "pic 9(24)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 925,
+        "size": 99,
+        "type": "PIC 9",
+        "pic": "pic 9(99)",
+        "confidence": "HIGH"
+      }
+    ],
+    "field_count": 29,
+    "report_strings_found": 601,
+    "status": "success"
+  },
+  {
+    "file": "value.dat",
+    "size": 8192,
+    "isam": {
+      "format": "VBISAM",
+      "header_rec_hint": 1
+    },
+    "record_size": 256,
+    "records_found": 2,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 4,
+        "size": 2,
+        "type": "BINARY-SHORT",
+        "pic": "binary-short",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 6,
+        "size": 2,
+        "type": "PIC 9",
+        "pic": "pic 9(2)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 8,
+        "size": 12,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 3",
+        "confidence": "MEDIUM",
+        "occurs": 3,
+        "element_size": 4
+      },
+      {
+        "offset": 20,
+        "size": 12,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 3",
+        "confidence": "MEDIUM",
+        "occurs": 3,
+        "element_size": 4
+      },
+      {
+        "offset": 32,
+        "size": 12,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 3",
+        "confidence": "MEDIUM",
+        "occurs": 3,
+        "element_size": 4
+      },
+      {
+        "offset": 44,
+        "size": 3,
+        "type": "UNKNOWN",
+        "pic": "pic x(3)",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 47,
+        "size": 1,
+        "type": "PIC X",
+        "pic": "pic x(1)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 48,
+        "size": 4,
+        "type": "BINARY-LONG",
+        "pic": "binary-long",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 52,
+        "size": 3,
+        "type": "COMP-3",
+        "pic": "pic s9(5) comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 55,
+        "size": 2,
+        "type": "BINARY-SHORT",
+        "pic": "binary-short",
+        "confidence": "MEDIUM"
+      },
+      {
+        "offset": 57,
+        "size": 1,
+        "type": "PIC X",
+        "pic": "pic x(1)",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 58,
+        "size": 3,
+        "type": "COMP-3",
+        "pic": "pic s9(5) comp-3",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 61,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 77,
+        "size": 1,
+        "type": "BINARY-CHAR",
+        "pic": "binary-char",
+        "confidence": "LOW"
+      },
+      {
+        "offset": 78,
+        "size": 1,
+        "type": "PIC 9",
+        "pic": "pic 9",
+        "confidence": "HIGH"
+      },
+      {
+        "offset": 79,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 95,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 111,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 127,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 143,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 159,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 175,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 191,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 207,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 223,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 239,
+        "size": 16,
+        "type": "BINARY-LONG-ARRAY",
+        "pic": "binary-long occurs 4",
+        "confidence": "MEDIUM",
+        "occurs": 4,
+        "element_size": 4
+      },
+      {
+        "offset": 255,
+        "size": 1,
+        "type": "BINARY-CHAR",
+        "pic": "binary-char",
+        "confidence": "LOW"
+      }
+    ],
+    "field_count": 28,
+    "report_strings_found": 2319,
+    "status": "success"
+  }
+]

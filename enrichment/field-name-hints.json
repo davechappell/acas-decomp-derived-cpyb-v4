@@ -1,0 +1,3173 @@
+{
+  "invoice": [
+    {
+      "name": "Agen-Invoice-File",
+      "source_program": "acas004",
+      "source_file": "common_acas004.c",
+      "col_position": -1,
+      "col_width": 17
+    },
+    {
+      "name": "Invoice-File",
+      "source_program": "acas016",
+      "source_file": "common_acas016.c",
+      "col_position": -1,
+      "col_width": 12
+    },
+    {
+      "name": "Old-Invoice-File",
+      "source_program": "acasconvert3",
+      "source_file": "common_acasconvert3.c",
+      "col_position": -1,
+      "col_width": 16
+    },
+    {
+      "name": "Agen-Invoice-File-Seq",
+      "source_program": "slautogenRES",
+      "source_file": "common_slautogenRES.c",
+      "col_position": -1,
+      "col_width": 21
+    },
+    {
+      "name": "Invoice-File-Seq",
+      "source_program": "slinvoiceRES",
+      "source_file": "common_slinvoiceRES.c",
+      "col_position": -1,
+      "col_width": 16
+    },
+    {
+      "name": "Temp-Invoice-File",
+      "source_program": "xl150",
+      "source_file": "common_xl150.c",
+      "col_position": -1,
+      "col_width": 17
+    },
+    {
+      "name": "Receipt <<<",
+      "col_position": 0,
+      "col_width": 11,
+      "source_program": "pl020",
+      "source_file": "pl020.c"
+    },
+    {
+      "name": "Account <<<",
+      "col_position": 15,
+      "col_width": 11,
+      "source_program": "pl020",
+      "source_file": "pl020.c"
+    },
+    {
+      "name": "Credit Note <<<",
+      "col_position": 30,
+      "col_width": 15,
+      "source_program": "pl020",
+      "source_file": "pl020.c"
+    },
+    {
+      "name": "Goods",
+      "col_position": 0,
+      "col_width": 5,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Carriage",
+      "col_position": 9,
+      "col_width": 8,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Net",
+      "col_position": 26,
+      "col_width": 3,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Vat",
+      "col_position": 38,
+      "col_width": 3,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Gross",
+      "col_position": 48,
+      "col_width": 5,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Prompt Pay",
+      "col_position": 55,
+      "col_width": 10,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "V.A.T. Reconciliation",
+      "col_position": 0,
+      "col_width": 21,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Receipts",
+      "col_position": 28,
+      "col_width": 8,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Invoices",
+      "col_position": 43,
+      "col_width": 8,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Credit Notes",
+      "col_position": 54,
+      "col_width": 12,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "PLA12 Error on analMT processing",
+      "col_position": 0,
+      "col_width": 32,
+      "source_program": "pl070",
+      "source_file": "pl070.c"
+    },
+    {
+      "name": "PLA14 Error on valueMT processing",
+      "col_position": 0,
+      "col_width": 33,
+      "source_program": "pl070",
+      "source_file": "pl070.c"
+    },
+    {
+      "name": "Old Balance",
+      "col_position": 0,
+      "col_width": 11,
+      "source_program": "pl100",
+      "source_file": "pl100.c"
+    },
+    {
+      "name": "New Balance",
+      "col_position": 15,
+      "col_width": 11,
+      "source_program": "pl100",
+      "source_file": "pl100.c"
+    },
+    {
+      "name": "Payment",
+      "col_position": 30,
+      "col_width": 7,
+      "source_program": "pl100",
+      "source_file": "pl100.c"
+    },
+    {
+      "name": "Deduction",
+      "col_position": 40,
+      "col_width": 9,
+      "source_program": "pl100",
+      "source_file": "pl100.c"
+    },
+    {
+      "name": "Apportioned",
+      "col_position": 52,
+      "col_width": 11,
+      "source_program": "pl100",
+      "source_file": "pl100.c"
+    },
+    {
+      "name": "Code",
+      "source_program": "pl130",
+      "source_file": "pl130.c",
+      "col_position": -1,
+      "col_width": 4
+    },
+    {
+      "name": "Current",
+      "col_position": 0,
+      "col_width": 7,
+      "source_program": "pl130",
+      "source_file": "pl130.c"
+    },
+    {
+      "name": "Previous",
+      "col_position": 10,
+      "col_width": 8,
+      "source_program": "pl130",
+      "source_file": "pl130.c"
+    },
+    {
+      "name": "Y. to D",
+      "col_position": 21,
+      "col_width": 7,
+      "source_program": "pl130",
+      "source_file": "pl130.c"
+    },
+    {
+      "name": "Year to Date",
+      "col_position": 60,
+      "col_width": 12,
+      "source_program": "pl130",
+      "source_file": "pl130.c"
+    },
+    {
+      "name": "Trans. Amount",
+      "col_position": 74,
+      "col_width": 13,
+      "source_program": "pl130",
+      "source_file": "pl130.c"
+    },
+    {
+      "name": "Credit Terms",
+      "col_position": 0,
+      "col_width": 12,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "<------------- T u r n o v e r ------------> <--Purchases-->",
+      "col_position": 14,
+      "col_width": 60,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "<--Date of Last-->",
+      "col_position": 76,
+      "col_width": 18,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Acct No          Name",
+      "source_program": "pl170",
+      "source_file": "pl170.c",
+      "col_position": -1,
+      "col_width": 21
+    },
+    {
+      "name": "Days",
+      "col_position": 0,
+      "col_width": 4,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Limit",
+      "col_position": 7,
+      "col_width": 5,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Mvmt Average",
+      "col_position": 14,
+      "col_width": 12,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Qtr 1",
+      "col_position": 29,
+      "col_width": 5,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Qtr 2",
+      "col_position": 37,
+      "col_width": 5,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Qtr 3",
+      "col_position": 45,
+      "col_width": 5,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Qtr 4 Current",
+      "col_position": 53,
+      "col_width": 13,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Last",
+      "col_position": 70,
+      "col_width": 4,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Invoice",
+      "col_position": 76,
+      "col_width": 7,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Enter characters in positions to match",
+      "col_position": 0,
+      "col_width": 38,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Enter number of invoices & operator",
+      "col_position": 0,
+      "col_width": 35,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Purchase Ledger Dump",
+      "source_program": "pl190",
+      "source_file": "pl190.c",
+      "col_position": -1,
+      "col_width": 20
+    },
+    {
+      "name": "Number   Supplier",
+      "source_program": "pl910",
+      "source_file": "pl910.c",
+      "col_position": -1,
+      "col_width": 17
+    },
+    {
+      "name": "Folio M",
+      "col_position": 0,
+      "col_width": 7,
+      "source_program": "pl910",
+      "source_file": "pl910.c"
+    },
+    {
+      "name": "Date",
+      "col_position": 11,
+      "col_width": 4,
+      "source_program": "pl910",
+      "source_file": "pl910.c"
+    },
+    {
+      "name": "30 +",
+      "col_position": 47,
+      "col_width": 4,
+      "source_program": "pl910",
+      "source_file": "pl910.c"
+    },
+    {
+      "name": "60 +",
+      "col_position": 59,
+      "col_width": 4,
+      "source_program": "pl910",
+      "source_file": "pl910.c"
+    },
+    {
+      "name": "90 +",
+      "col_position": 71,
+      "col_width": 4,
+      "source_program": "pl910",
+      "source_file": "pl910.c"
+    },
+    {
+      "name": "Total to Pay",
+      "col_position": 82,
+      "col_width": 12,
+      "source_program": "pl910",
+      "source_file": "pl910.c"
+    },
+    {
+      "name": "Total",
+      "source_program": "pl910",
+      "source_file": "pl910.c",
+      "col_position": -1,
+      "col_width": 5
+    },
+    {
+      "name": "Cheque Nos",
+      "col_position": 0,
+      "col_width": 10,
+      "source_program": "pl950",
+      "source_file": "pl950.c"
+    },
+    {
+      "name": "<------------ Payee ------------->",
+      "col_position": 15,
+      "col_width": 34,
+      "source_program": "pl950",
+      "source_file": "pl950.c"
+    },
+    {
+      "name": "<--Value-->",
+      "col_position": 55,
+      "col_width": 11,
+      "source_program": "pl950",
+      "source_file": "pl950.c"
+    },
+    {
+      "name": "Anal Vat",
+      "col_position": 8,
+      "col_width": 8,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "<---Net-->",
+      "col_position": 22,
+      "col_width": 10,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "<---Vat-->",
+      "col_position": 34,
+      "col_width": 10,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "<--Gross->",
+      "col_position": 46,
+      "col_width": 10,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Discount",
+      "col_position": 9,
+      "col_width": 8,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Proformas",
+      "col_position": 70,
+      "col_width": 9,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Year To Date",
+      "col_position": 59,
+      "col_width": 12,
+      "source_program": "sl130",
+      "source_file": "sales_sl130.c"
+    },
+    {
+      "name": "<---Net-->  <---Vat-->  <--Gross->",
+      "source_program": "sl140",
+      "source_file": "sales_sl140.c",
+      "col_position": -1,
+      "col_width": 34
+    },
+    {
+      "name": "Credit Note <<<Pro-Forma <<<",
+      "col_position": 30,
+      "col_width": 28,
+      "source_program": "sl910",
+      "source_file": "sales_sl910.c"
+    },
+    {
+      "name": "Process Back Orders as there are nnn to Invoice ? [ ]",
+      "col_position": 0,
+      "col_width": 53,
+      "source_program": "sl910",
+      "source_file": "sales_sl910.c"
+    },
+    {
+      "name": "Would you like to see a list of BO items ? [ ]",
+      "col_position": 0,
+      "col_width": 46,
+      "source_program": "sl910",
+      "source_file": "sales_sl910.c"
+    },
+    {
+      "name": "There are nnn / nnn items that need to be processed in DATE order",
+      "col_position": 0,
+      "col_width": 65,
+      "source_program": "sl910",
+      "source_file": "sales_sl910.c"
+    },
+    {
+      "name": "Do you wish to force processing in Customer / item order Only (Y/N) ?",
+      "col_position": 0,
+      "col_width": 69,
+      "source_program": "sl910",
+      "source_file": "sales_sl910.c"
+    },
+    {
+      "name": "Email-Print-File",
+      "source_program": "sl930",
+      "source_file": "sales_sl930.c",
+      "col_position": -1,
+      "col_width": 16
+    },
+    {
+      "name": "Item Description",
+      "source_program": "sl950",
+      "source_file": "sales_sl950.c",
+      "col_position": -1,
+      "col_width": 16
+    }
+  ],
+  "slautogen": [
+    {
+      "name": "Agen-Invoice-File",
+      "source_program": "acas004",
+      "source_file": "common_acas004.c",
+      "col_position": -1,
+      "col_width": 17
+    },
+    {
+      "name": "Agen-Invoice-File-Seq",
+      "source_program": "slautogenRES",
+      "source_file": "common_slautogenRES.c",
+      "col_position": -1,
+      "col_width": 21
+    }
+  ],
+  "ledger": [
+    {
+      "name": "Ledger-File",
+      "source_program": "acas005",
+      "source_file": "common_acas005.c",
+      "col_position": -1,
+      "col_width": 11
+    },
+    {
+      "name": "GL03A Requested account already exists",
+      "col_position": 0,
+      "col_width": 38,
+      "source_program": "gl030",
+      "source_file": "general_gl030.c"
+    },
+    {
+      "name": "GL03B Got error on writing new GL record, reply=",
+      "col_position": 0,
+      "col_width": 48,
+      "source_program": "gl030",
+      "source_file": "general_gl030.c"
+    },
+    {
+      "name": "Number        Name",
+      "source_program": "gl030",
+      "source_file": "general_gl030.c",
+      "col_position": -1,
+      "col_width": 18
+    },
+    {
+      "name": "Number",
+      "col_position": 0,
+      "col_width": 6,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "Code",
+      "col_position": 8,
+      "col_width": 4,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "---Date--- --Debit--",
+      "col_position": 14,
+      "col_width": 20,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "--Credit-",
+      "col_position": 37,
+      "col_width": 9,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "Net Amount",
+      "col_position": 50,
+      "col_width": 10,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "VAT Amount",
+      "col_position": 64,
+      "col_width": 10,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "VAT Account",
+      "col_position": 76,
+      "col_width": 11,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "VAT Side",
+      "col_position": 89,
+      "col_width": 8,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "----------",
+      "col_position": 100,
+      "col_width": 10,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "Ledger",
+      "col_position": 0,
+      "col_width": 6,
+      "source_program": "gl060",
+      "source_file": "general_gl060.c"
+    },
+    {
+      "name": "Batch",
+      "col_position": 8,
+      "col_width": 5,
+      "source_program": "gl060",
+      "source_file": "general_gl060.c"
+    },
+    {
+      "name": "Status",
+      "col_position": 15,
+      "col_width": 6,
+      "source_program": "gl060",
+      "source_file": "general_gl060.c"
+    },
+    {
+      "name": "Last",
+      "col_position": 28,
+      "col_width": 4,
+      "source_program": "gl060",
+      "source_file": "general_gl060.c"
+    },
+    {
+      "name": "Account",
+      "col_position": 0,
+      "col_width": 7,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "Br/P C",
+      "col_position": 10,
+      "col_width": 6,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "--Balance--",
+      "col_position": 20,
+      "col_width": 11,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "Trans",
+      "col_position": 34,
+      "col_width": 5,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "--Date--",
+      "col_position": 41,
+      "col_width": 8,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "---Debit---",
+      "col_position": 53,
+      "col_width": 11,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "---Credit--",
+      "col_position": 68,
+      "col_width": 11,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "-------------Legend------------",
+      "col_position": 86,
+      "col_width": 31,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "Debit",
+      "col_position": 0,
+      "col_width": 5,
+      "source_program": "gl090a",
+      "source_file": "general_gl090a.c"
+    },
+    {
+      "name": "Credit",
+      "col_position": 13,
+      "col_width": 6,
+      "source_program": "gl090a",
+      "source_file": "general_gl090a.c"
+    },
+    {
+      "name": "C",
+      "col_position": 37,
+      "col_width": 1,
+      "source_program": "gl090a",
+      "source_file": "general_gl090a.c"
+    },
+    {
+      "name": "Redit",
+      "col_position": 0,
+      "col_width": 5,
+      "source_program": "gl090a",
+      "source_file": "general_gl090a.c"
+    },
+    {
+      "name": "Ledger - Print",
+      "source_program": "gl105",
+      "source_file": "general_gl105.c",
+      "col_position": -1,
+      "col_width": 14
+    },
+    {
+      "name": "Profit & Loss Account",
+      "col_position": 0,
+      "col_width": 21,
+      "source_program": "gl120",
+      "source_file": "general_gl120.c"
+    },
+    {
+      "name": "For the period to",
+      "col_position": 25,
+      "col_width": 17,
+      "source_program": "gl120",
+      "source_file": "general_gl120.c"
+    },
+    {
+      "name": "<--------This  Year-------->",
+      "source_program": "gl120",
+      "source_file": "general_gl120.c",
+      "col_position": -1,
+      "col_width": 28
+    }
+  ],
+  "staudit": [
+    {
+      "name": "Stock-Audit",
+      "source_program": "acas010",
+      "source_file": "common_acas010.c",
+      "col_position": -1,
+      "col_width": 11
+    },
+    {
+      "name": "Stock Number",
+      "col_position": 0,
+      "col_width": 12,
+      "source_program": "st020",
+      "source_file": "stock_st020.c"
+    },
+    {
+      "name": "Description",
+      "col_position": 14,
+      "col_width": 11,
+      "source_program": "st020",
+      "source_file": "stock_st020.c"
+    },
+    {
+      "name": "Qty",
+      "col_position": 50,
+      "col_width": 3,
+      "source_program": "st020",
+      "source_file": "stock_st020.c"
+    },
+    {
+      "name": "Order Date",
+      "col_position": 0,
+      "col_width": 10,
+      "source_program": "st020",
+      "source_file": "stock_st020.c"
+    },
+    {
+      "name": "Date Due",
+      "col_position": 14,
+      "col_width": 8,
+      "source_program": "st020",
+      "source_file": "stock_st020.c"
+    },
+    {
+      "name": "Order Status",
+      "col_position": 27,
+      "col_width": 12,
+      "source_program": "st020",
+      "source_file": "stock_st020.c"
+    }
+  ],
+  "stockctl": [
+    {
+      "name": "Stock-File",
+      "source_program": "acas011",
+      "source_file": "common_acas011.c",
+      "col_position": -1,
+      "col_width": 10
+    },
+    {
+      "name": "Stock-File-Seq",
+      "source_program": "stockRES",
+      "source_file": "common_stockRES.c",
+      "col_position": -1,
+      "col_width": 14
+    },
+    {
+      "name": "Stock Number",
+      "col_position": 0,
+      "col_width": 12,
+      "source_program": "st020",
+      "source_file": "stock_st020.c"
+    },
+    {
+      "name": "Description",
+      "col_position": 14,
+      "col_width": 11,
+      "source_program": "st020",
+      "source_file": "stock_st020.c"
+    },
+    {
+      "name": "Qty",
+      "col_position": 50,
+      "col_width": 3,
+      "source_program": "st020",
+      "source_file": "stock_st020.c"
+    },
+    {
+      "name": "Order Date",
+      "col_position": 0,
+      "col_width": 10,
+      "source_program": "st020",
+      "source_file": "stock_st020.c"
+    },
+    {
+      "name": "Date Due",
+      "col_position": 14,
+      "col_width": 8,
+      "source_program": "st020",
+      "source_file": "stock_st020.c"
+    },
+    {
+      "name": "Order Status",
+      "col_position": 27,
+      "col_width": 12,
+      "source_program": "st020",
+      "source_file": "stock_st020.c"
+    },
+    {
+      "name": "Temp-Stock-File",
+      "source_program": "st050",
+      "source_file": "stock_st050.c",
+      "col_position": -1,
+      "col_width": 15
+    },
+    {
+      "name": "Old-Stock-File",
+      "source_program": "stockconvert2",
+      "source_file": "stock_stockconvert2.c",
+      "col_position": -1,
+      "col_width": 14
+    }
+  ],
+  "system": [
+    {
+      "name": "Stock-Audit",
+      "source_program": "auditLD2",
+      "source_file": "common_auditLD2.c",
+      "col_position": -1,
+      "col_width": 11
+    },
+    {
+      "name": "StockLD",
+      "source_program": "stockLD",
+      "source_file": "common_stockLD.c",
+      "col_position": -1,
+      "col_width": 7
+    }
+  ],
+  "salesled": [
+    {
+      "name": "Temp-Invoice-File",
+      "source_program": "xl150",
+      "source_file": "common_xl150.c",
+      "col_position": -1,
+      "col_width": 17
+    },
+    {
+      "name": "Goods",
+      "col_position": 0,
+      "col_width": 5,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Anal Vat",
+      "col_position": 8,
+      "col_width": 8,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "<---Net-->",
+      "col_position": 22,
+      "col_width": 10,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "<---Vat-->",
+      "col_position": 34,
+      "col_width": 10,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "<--Gross->",
+      "col_position": 46,
+      "col_width": 10,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Discount",
+      "col_position": 9,
+      "col_width": 8,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Prompt Pay",
+      "col_position": 19,
+      "col_width": 10,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Carriage",
+      "col_position": 33,
+      "col_width": 8,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Net",
+      "col_position": 50,
+      "col_width": 3,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Vat",
+      "col_position": 62,
+      "col_width": 3,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Gross",
+      "col_position": 72,
+      "col_width": 5,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "V.A.T. Reconciliation",
+      "col_position": 0,
+      "col_width": 21,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Receipts",
+      "col_position": 28,
+      "col_width": 8,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Invoices",
+      "col_position": 43,
+      "col_width": 8,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Credit Notes",
+      "col_position": 54,
+      "col_width": 12,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Proformas",
+      "col_position": 70,
+      "col_width": 9,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Old Balance",
+      "col_position": 0,
+      "col_width": 11,
+      "source_program": "sl100",
+      "source_file": "sales_sl100.c"
+    },
+    {
+      "name": "New Balance",
+      "col_position": 15,
+      "col_width": 11,
+      "source_program": "sl100",
+      "source_file": "sales_sl100.c"
+    },
+    {
+      "name": "Payment",
+      "col_position": 30,
+      "col_width": 7,
+      "source_program": "sl100",
+      "source_file": "sales_sl100.c"
+    },
+    {
+      "name": "Deduction",
+      "col_position": 40,
+      "col_width": 9,
+      "source_program": "sl100",
+      "source_file": "sales_sl100.c"
+    },
+    {
+      "name": "Apportioned",
+      "col_position": 52,
+      "col_width": 11,
+      "source_program": "sl100",
+      "source_file": "sales_sl100.c"
+    },
+    {
+      "name": "Code",
+      "source_program": "sl130",
+      "source_file": "sales_sl130.c",
+      "col_position": -1,
+      "col_width": 4
+    },
+    {
+      "name": "Current",
+      "col_position": 0,
+      "col_width": 7,
+      "source_program": "sl130",
+      "source_file": "sales_sl130.c"
+    },
+    {
+      "name": "Previous",
+      "col_position": 10,
+      "col_width": 8,
+      "source_program": "sl130",
+      "source_file": "sales_sl130.c"
+    },
+    {
+      "name": "Y. to D",
+      "col_position": 21,
+      "col_width": 7,
+      "source_program": "sl130",
+      "source_file": "sales_sl130.c"
+    },
+    {
+      "name": "Year To Date",
+      "col_position": 59,
+      "col_width": 12,
+      "source_program": "sl130",
+      "source_file": "sales_sl130.c"
+    },
+    {
+      "name": "Trans. Amount",
+      "col_position": 73,
+      "col_width": 13,
+      "source_program": "sl130",
+      "source_file": "sales_sl130.c"
+    },
+    {
+      "name": "<---Net-->  <---Vat-->  <--Gross->",
+      "source_program": "sl140",
+      "source_file": "sales_sl140.c",
+      "col_position": -1,
+      "col_width": 34
+    },
+    {
+      "name": "Receipt <<<",
+      "col_position": 0,
+      "col_width": 11,
+      "source_program": "sl910",
+      "source_file": "sales_sl910.c"
+    },
+    {
+      "name": "Account <<<",
+      "col_position": 15,
+      "col_width": 11,
+      "source_program": "sl910",
+      "source_file": "sales_sl910.c"
+    },
+    {
+      "name": "Credit Note <<<Pro-Forma <<<",
+      "col_position": 30,
+      "col_width": 28,
+      "source_program": "sl910",
+      "source_file": "sales_sl910.c"
+    },
+    {
+      "name": "Process Back Orders as there are nnn to Invoice ? [ ]",
+      "col_position": 0,
+      "col_width": 53,
+      "source_program": "sl910",
+      "source_file": "sales_sl910.c"
+    },
+    {
+      "name": "Would you like to see a list of BO items ? [ ]",
+      "col_position": 0,
+      "col_width": 46,
+      "source_program": "sl910",
+      "source_file": "sales_sl910.c"
+    },
+    {
+      "name": "There are nnn / nnn items that need to be processed in DATE order",
+      "col_position": 0,
+      "col_width": 65,
+      "source_program": "sl910",
+      "source_file": "sales_sl910.c"
+    },
+    {
+      "name": "Do you wish to force processing in Customer / item order Only (Y/N) ?",
+      "col_position": 0,
+      "col_width": 69,
+      "source_program": "sl910",
+      "source_file": "sales_sl910.c"
+    },
+    {
+      "name": "Email-Print-File",
+      "source_program": "sl930",
+      "source_file": "sales_sl930.c",
+      "col_position": -1,
+      "col_width": 16
+    },
+    {
+      "name": "Item Description",
+      "source_program": "sl950",
+      "source_file": "sales_sl950.c",
+      "col_position": -1,
+      "col_width": 16
+    }
+  ],
+  "purchled": [
+    {
+      "name": "Temp-Invoice-File",
+      "source_program": "xl150",
+      "source_file": "common_xl150.c",
+      "col_position": -1,
+      "col_width": 17
+    },
+    {
+      "name": "Receipt <<<",
+      "col_position": 0,
+      "col_width": 11,
+      "source_program": "pl020",
+      "source_file": "pl020.c"
+    },
+    {
+      "name": "Account <<<",
+      "col_position": 15,
+      "col_width": 11,
+      "source_program": "pl020",
+      "source_file": "pl020.c"
+    },
+    {
+      "name": "Credit Note <<<",
+      "col_position": 30,
+      "col_width": 15,
+      "source_program": "pl020",
+      "source_file": "pl020.c"
+    },
+    {
+      "name": "Goods",
+      "col_position": 0,
+      "col_width": 5,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Carriage",
+      "col_position": 9,
+      "col_width": 8,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Net",
+      "col_position": 26,
+      "col_width": 3,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Vat",
+      "col_position": 38,
+      "col_width": 3,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Gross",
+      "col_position": 48,
+      "col_width": 5,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Prompt Pay",
+      "col_position": 55,
+      "col_width": 10,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "V.A.T. Reconciliation",
+      "col_position": 0,
+      "col_width": 21,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Receipts",
+      "col_position": 28,
+      "col_width": 8,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Invoices",
+      "col_position": 43,
+      "col_width": 8,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Credit Notes",
+      "col_position": 54,
+      "col_width": 12,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "PLA12 Error on analMT processing",
+      "col_position": 0,
+      "col_width": 32,
+      "source_program": "pl070",
+      "source_file": "pl070.c"
+    },
+    {
+      "name": "PLA14 Error on valueMT processing",
+      "col_position": 0,
+      "col_width": 33,
+      "source_program": "pl070",
+      "source_file": "pl070.c"
+    },
+    {
+      "name": "Old Balance",
+      "col_position": 0,
+      "col_width": 11,
+      "source_program": "pl100",
+      "source_file": "pl100.c"
+    },
+    {
+      "name": "New Balance",
+      "col_position": 15,
+      "col_width": 11,
+      "source_program": "pl100",
+      "source_file": "pl100.c"
+    },
+    {
+      "name": "Payment",
+      "col_position": 30,
+      "col_width": 7,
+      "source_program": "pl100",
+      "source_file": "pl100.c"
+    },
+    {
+      "name": "Deduction",
+      "col_position": 40,
+      "col_width": 9,
+      "source_program": "pl100",
+      "source_file": "pl100.c"
+    },
+    {
+      "name": "Apportioned",
+      "col_position": 52,
+      "col_width": 11,
+      "source_program": "pl100",
+      "source_file": "pl100.c"
+    },
+    {
+      "name": "Code",
+      "source_program": "pl130",
+      "source_file": "pl130.c",
+      "col_position": -1,
+      "col_width": 4
+    },
+    {
+      "name": "Current",
+      "col_position": 0,
+      "col_width": 7,
+      "source_program": "pl130",
+      "source_file": "pl130.c"
+    },
+    {
+      "name": "Previous",
+      "col_position": 10,
+      "col_width": 8,
+      "source_program": "pl130",
+      "source_file": "pl130.c"
+    },
+    {
+      "name": "Y. to D",
+      "col_position": 21,
+      "col_width": 7,
+      "source_program": "pl130",
+      "source_file": "pl130.c"
+    },
+    {
+      "name": "Year to Date",
+      "col_position": 60,
+      "col_width": 12,
+      "source_program": "pl130",
+      "source_file": "pl130.c"
+    },
+    {
+      "name": "Trans. Amount",
+      "col_position": 74,
+      "col_width": 13,
+      "source_program": "pl130",
+      "source_file": "pl130.c"
+    },
+    {
+      "name": "Credit Terms",
+      "col_position": 0,
+      "col_width": 12,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "<------------- T u r n o v e r ------------> <--Purchases-->",
+      "col_position": 14,
+      "col_width": 60,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "<--Date of Last-->",
+      "col_position": 76,
+      "col_width": 18,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Acct No          Name",
+      "source_program": "pl170",
+      "source_file": "pl170.c",
+      "col_position": -1,
+      "col_width": 21
+    },
+    {
+      "name": "Days",
+      "col_position": 0,
+      "col_width": 4,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Limit",
+      "col_position": 7,
+      "col_width": 5,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Mvmt Average",
+      "col_position": 14,
+      "col_width": 12,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Qtr 1",
+      "col_position": 29,
+      "col_width": 5,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Qtr 2",
+      "col_position": 37,
+      "col_width": 5,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Qtr 3",
+      "col_position": 45,
+      "col_width": 5,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Qtr 4 Current",
+      "col_position": 53,
+      "col_width": 13,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Last",
+      "col_position": 70,
+      "col_width": 4,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Invoice",
+      "col_position": 76,
+      "col_width": 7,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Enter characters in positions to match",
+      "col_position": 0,
+      "col_width": 38,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Enter number of invoices & operator",
+      "col_position": 0,
+      "col_width": 35,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Purchase Ledger Dump",
+      "source_program": "pl190",
+      "source_file": "pl190.c",
+      "col_position": -1,
+      "col_width": 20
+    },
+    {
+      "name": "Number   Supplier",
+      "source_program": "pl910",
+      "source_file": "pl910.c",
+      "col_position": -1,
+      "col_width": 17
+    },
+    {
+      "name": "Folio M",
+      "col_position": 0,
+      "col_width": 7,
+      "source_program": "pl910",
+      "source_file": "pl910.c"
+    },
+    {
+      "name": "Date",
+      "col_position": 11,
+      "col_width": 4,
+      "source_program": "pl910",
+      "source_file": "pl910.c"
+    },
+    {
+      "name": "30 +",
+      "col_position": 47,
+      "col_width": 4,
+      "source_program": "pl910",
+      "source_file": "pl910.c"
+    },
+    {
+      "name": "60 +",
+      "col_position": 59,
+      "col_width": 4,
+      "source_program": "pl910",
+      "source_file": "pl910.c"
+    },
+    {
+      "name": "90 +",
+      "col_position": 71,
+      "col_width": 4,
+      "source_program": "pl910",
+      "source_file": "pl910.c"
+    },
+    {
+      "name": "Total to Pay",
+      "col_position": 82,
+      "col_width": 12,
+      "source_program": "pl910",
+      "source_file": "pl910.c"
+    },
+    {
+      "name": "Total",
+      "source_program": "pl910",
+      "source_file": "pl910.c",
+      "col_position": -1,
+      "col_width": 5
+    },
+    {
+      "name": "Cheque Nos",
+      "col_position": 0,
+      "col_width": 10,
+      "source_program": "pl950",
+      "source_file": "pl950.c"
+    },
+    {
+      "name": "<------------ Payee ------------->",
+      "col_position": 15,
+      "col_width": 34,
+      "source_program": "pl950",
+      "source_file": "pl950.c"
+    },
+    {
+      "name": "<--Value-->",
+      "col_position": 55,
+      "col_width": 11,
+      "source_program": "pl950",
+      "source_file": "pl950.c"
+    }
+  ],
+  "openitm3": [
+    {
+      "name": "Temp-Invoice-File",
+      "source_program": "xl150",
+      "source_file": "common_xl150.c",
+      "col_position": -1,
+      "col_width": 17
+    },
+    {
+      "name": "Batch",
+      "col_position": 0,
+      "col_width": 5,
+      "source_program": "pl095",
+      "source_file": "pl095.c"
+    },
+    {
+      "name": "TP Pay Date <-------------Supplier------------->",
+      "col_position": 7,
+      "col_width": 48,
+      "source_program": "pl095",
+      "source_file": "pl095.c"
+    },
+    {
+      "name": "A/C               Name",
+      "source_program": "pl095",
+      "source_file": "pl095.c",
+      "col_position": -1,
+      "col_width": 22
+    },
+    {
+      "name": "Supplier",
+      "col_position": 0,
+      "col_width": 8,
+      "source_program": "pl120",
+      "source_file": "pl120.c"
+    },
+    {
+      "name": "Name",
+      "col_position": 22,
+      "col_width": 4,
+      "source_program": "pl120",
+      "source_file": "pl120.c"
+    },
+    {
+      "name": "Telephone",
+      "col_position": 43,
+      "col_width": 9,
+      "source_program": "pl120",
+      "source_file": "pl120.c"
+    },
+    {
+      "name": "Folio",
+      "col_position": 57,
+      "col_width": 5,
+      "source_program": "pl120",
+      "source_file": "pl120.c"
+    },
+    {
+      "name": "Date",
+      "col_position": 68,
+      "col_width": 4,
+      "source_program": "pl120",
+      "source_file": "pl120.c"
+    },
+    {
+      "name": "Current",
+      "col_position": 79,
+      "col_width": 7,
+      "source_program": "pl120",
+      "source_file": "pl120.c"
+    },
+    {
+      "name": "30",
+      "col_position": 95,
+      "col_width": 2,
+      "source_program": "pl120",
+      "source_file": "pl120.c"
+    },
+    {
+      "name": "60",
+      "col_position": 106,
+      "col_width": 2,
+      "source_program": "pl120",
+      "source_file": "pl120.c"
+    },
+    {
+      "name": "90 & over",
+      "col_position": 112,
+      "col_width": 9,
+      "source_program": "pl120",
+      "source_file": "pl120.c"
+    },
+    {
+      "name": "Payments",
+      "col_position": 124,
+      "col_width": 8,
+      "source_program": "pl120",
+      "source_file": "pl120.c"
+    },
+    {
+      "name": "Total",
+      "col_position": 0,
+      "col_width": 5,
+      "source_program": "pl120",
+      "source_file": "pl120.c"
+    },
+    {
+      "name": "Goods",
+      "col_position": 0,
+      "col_width": 5,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Anal Vat",
+      "col_position": 8,
+      "col_width": 8,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "<---Net-->",
+      "col_position": 22,
+      "col_width": 10,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "<---Vat-->",
+      "col_position": 34,
+      "col_width": 10,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "<--Gross->",
+      "col_position": 46,
+      "col_width": 10,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Discount",
+      "col_position": 9,
+      "col_width": 8,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Prompt Pay",
+      "col_position": 19,
+      "col_width": 10,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Carriage",
+      "col_position": 33,
+      "col_width": 8,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Net",
+      "col_position": 50,
+      "col_width": 3,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Vat",
+      "col_position": 62,
+      "col_width": 3,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Gross",
+      "col_position": 72,
+      "col_width": 5,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "V.A.T. Reconciliation",
+      "col_position": 0,
+      "col_width": 21,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Receipts",
+      "col_position": 28,
+      "col_width": 8,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Invoices",
+      "col_position": 43,
+      "col_width": 8,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Credit Notes",
+      "col_position": 54,
+      "col_width": 12,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Proformas",
+      "col_position": 70,
+      "col_width": 9,
+      "source_program": "sl050",
+      "source_file": "sales_sl050.c"
+    },
+    {
+      "name": "Tp",
+      "col_position": 7,
+      "col_width": 2,
+      "source_program": "sl095",
+      "source_file": "sales_sl095.c"
+    },
+    {
+      "name": "Pay Date",
+      "col_position": 11,
+      "col_width": 8,
+      "source_program": "sl095",
+      "source_file": "sales_sl095.c"
+    },
+    {
+      "name": "<-------------Customer------------->",
+      "col_position": 21,
+      "col_width": 36,
+      "source_program": "sl095",
+      "source_file": "sales_sl095.c"
+    },
+    {
+      "name": "Old Balance",
+      "col_position": 0,
+      "col_width": 11,
+      "source_program": "sl100",
+      "source_file": "sales_sl100.c"
+    },
+    {
+      "name": "New Balance",
+      "col_position": 15,
+      "col_width": 11,
+      "source_program": "sl100",
+      "source_file": "sales_sl100.c"
+    },
+    {
+      "name": "Payment",
+      "col_position": 30,
+      "col_width": 7,
+      "source_program": "sl100",
+      "source_file": "sales_sl100.c"
+    },
+    {
+      "name": "Deduction",
+      "col_position": 40,
+      "col_width": 9,
+      "source_program": "sl100",
+      "source_file": "sales_sl100.c"
+    },
+    {
+      "name": "Apportioned",
+      "col_position": 52,
+      "col_width": 11,
+      "source_program": "sl100",
+      "source_file": "sales_sl100.c"
+    },
+    {
+      "name": "PLEASE RETURN A COPY OF STATEMENT WITH YOUR PAYMENT",
+      "col_position": 0,
+      "col_width": 51,
+      "source_program": "sl110",
+      "source_file": "sales_sl110.c"
+    },
+    {
+      "name": "Customer",
+      "col_position": 0,
+      "col_width": 8,
+      "source_program": "sl120",
+      "source_file": "sales_sl120.c"
+    },
+    {
+      "name": "Invoice",
+      "col_position": 55,
+      "col_width": 7,
+      "source_program": "sl120",
+      "source_file": "sales_sl120.c"
+    },
+    {
+      "name": "90 & Over",
+      "col_position": 111,
+      "col_width": 9,
+      "source_program": "sl120",
+      "source_file": "sales_sl120.c"
+    },
+    {
+      "name": "Code",
+      "source_program": "sl130",
+      "source_file": "sales_sl130.c",
+      "col_position": -1,
+      "col_width": 4
+    },
+    {
+      "name": "Previous",
+      "col_position": 10,
+      "col_width": 8,
+      "source_program": "sl130",
+      "source_file": "sales_sl130.c"
+    },
+    {
+      "name": "Y. to D",
+      "col_position": 21,
+      "col_width": 7,
+      "source_program": "sl130",
+      "source_file": "sales_sl130.c"
+    },
+    {
+      "name": "Year To Date",
+      "col_position": 59,
+      "col_width": 12,
+      "source_program": "sl130",
+      "source_file": "sales_sl130.c"
+    },
+    {
+      "name": "Trans. Amount",
+      "col_position": 73,
+      "col_width": 13,
+      "source_program": "sl130",
+      "source_file": "sales_sl130.c"
+    },
+    {
+      "name": "<---Net-->  <---Vat-->  <--Gross->",
+      "source_program": "sl140",
+      "source_file": "sales_sl140.c",
+      "col_position": -1,
+      "col_width": 34
+    },
+    {
+      "name": "Receipt <<<",
+      "col_position": 0,
+      "col_width": 11,
+      "source_program": "sl910",
+      "source_file": "sales_sl910.c"
+    },
+    {
+      "name": "Account <<<",
+      "col_position": 15,
+      "col_width": 11,
+      "source_program": "sl910",
+      "source_file": "sales_sl910.c"
+    },
+    {
+      "name": "Credit Note <<<Pro-Forma <<<",
+      "col_position": 30,
+      "col_width": 28,
+      "source_program": "sl910",
+      "source_file": "sales_sl910.c"
+    },
+    {
+      "name": "Process Back Orders as there are nnn to Invoice ? [ ]",
+      "col_position": 0,
+      "col_width": 53,
+      "source_program": "sl910",
+      "source_file": "sales_sl910.c"
+    },
+    {
+      "name": "Would you like to see a list of BO items ? [ ]",
+      "col_position": 0,
+      "col_width": 46,
+      "source_program": "sl910",
+      "source_file": "sales_sl910.c"
+    },
+    {
+      "name": "There are nnn / nnn items that need to be processed in DATE order",
+      "col_position": 0,
+      "col_width": 65,
+      "source_program": "sl910",
+      "source_file": "sales_sl910.c"
+    },
+    {
+      "name": "Do you wish to force processing in Customer / item order Only (Y/N) ?",
+      "col_position": 0,
+      "col_width": 69,
+      "source_program": "sl910",
+      "source_file": "sales_sl910.c"
+    },
+    {
+      "name": "Email-Print-File",
+      "source_program": "sl930",
+      "source_file": "sales_sl930.c",
+      "col_position": -1,
+      "col_width": 16
+    },
+    {
+      "name": "Item Description",
+      "source_program": "sl950",
+      "source_file": "sales_sl950.c",
+      "col_position": -1,
+      "col_width": 16
+    }
+  ],
+  "posting": [
+    {
+      "name": "GL03A Requested account already exists",
+      "col_position": 0,
+      "col_width": 38,
+      "source_program": "gl030",
+      "source_file": "general_gl030.c"
+    },
+    {
+      "name": "GL03B Got error on writing new GL record, reply=",
+      "col_position": 0,
+      "col_width": 48,
+      "source_program": "gl030",
+      "source_file": "general_gl030.c"
+    },
+    {
+      "name": "Number        Name",
+      "source_program": "gl030",
+      "source_file": "general_gl030.c",
+      "col_position": -1,
+      "col_width": 18
+    },
+    {
+      "name": "Number",
+      "col_position": 0,
+      "col_width": 6,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "Code",
+      "col_position": 8,
+      "col_width": 4,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "---Date--- --Debit--",
+      "col_position": 14,
+      "col_width": 20,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "--Credit-",
+      "col_position": 37,
+      "col_width": 9,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "Net Amount",
+      "col_position": 50,
+      "col_width": 10,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "VAT Amount",
+      "col_position": 64,
+      "col_width": 10,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "VAT Account",
+      "col_position": 76,
+      "col_width": 11,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "VAT Side",
+      "col_position": 89,
+      "col_width": 8,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "----------",
+      "col_position": 100,
+      "col_width": 10,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "Ledger",
+      "col_position": 0,
+      "col_width": 6,
+      "source_program": "gl060",
+      "source_file": "general_gl060.c"
+    },
+    {
+      "name": "Batch",
+      "col_position": 8,
+      "col_width": 5,
+      "source_program": "gl060",
+      "source_file": "general_gl060.c"
+    },
+    {
+      "name": "Status",
+      "col_position": 15,
+      "col_width": 6,
+      "source_program": "gl060",
+      "source_file": "general_gl060.c"
+    },
+    {
+      "name": "Last",
+      "col_position": 28,
+      "col_width": 4,
+      "source_program": "gl060",
+      "source_file": "general_gl060.c"
+    },
+    {
+      "name": "Account",
+      "col_position": 0,
+      "col_width": 7,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "Br/P C",
+      "col_position": 10,
+      "col_width": 6,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "--Balance--",
+      "col_position": 20,
+      "col_width": 11,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "Trans",
+      "col_position": 34,
+      "col_width": 5,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "--Date--",
+      "col_position": 41,
+      "col_width": 8,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "---Debit---",
+      "col_position": 53,
+      "col_width": 11,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "---Credit--",
+      "col_position": 68,
+      "col_width": 11,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "-------------Legend------------",
+      "col_position": 86,
+      "col_width": 31,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "Debit",
+      "col_position": 0,
+      "col_width": 5,
+      "source_program": "gl090a",
+      "source_file": "general_gl090a.c"
+    },
+    {
+      "name": "Credit",
+      "col_position": 13,
+      "col_width": 6,
+      "source_program": "gl090a",
+      "source_file": "general_gl090a.c"
+    },
+    {
+      "name": "C",
+      "col_position": 37,
+      "col_width": 1,
+      "source_program": "gl090a",
+      "source_file": "general_gl090a.c"
+    },
+    {
+      "name": "Redit",
+      "col_position": 0,
+      "col_width": 5,
+      "source_program": "gl090a",
+      "source_file": "general_gl090a.c"
+    },
+    {
+      "name": "Ledger - Print",
+      "source_program": "gl105",
+      "source_file": "general_gl105.c",
+      "col_position": -1,
+      "col_width": 14
+    },
+    {
+      "name": "Profit & Loss Account",
+      "col_position": 0,
+      "col_width": 21,
+      "source_program": "gl120",
+      "source_file": "general_gl120.c"
+    },
+    {
+      "name": "For the period to",
+      "col_position": 25,
+      "col_width": 17,
+      "source_program": "gl120",
+      "source_file": "general_gl120.c"
+    },
+    {
+      "name": "<--------This  Year-------->",
+      "source_program": "gl120",
+      "source_file": "general_gl120.c",
+      "col_position": -1,
+      "col_width": 28
+    }
+  ],
+  "batch": [
+    {
+      "name": "GL03A Requested account already exists",
+      "col_position": 0,
+      "col_width": 38,
+      "source_program": "gl030",
+      "source_file": "general_gl030.c"
+    },
+    {
+      "name": "GL03B Got error on writing new GL record, reply=",
+      "col_position": 0,
+      "col_width": 48,
+      "source_program": "gl030",
+      "source_file": "general_gl030.c"
+    },
+    {
+      "name": "Number        Name",
+      "source_program": "gl030",
+      "source_file": "general_gl030.c",
+      "col_position": -1,
+      "col_width": 18
+    },
+    {
+      "name": "Number",
+      "col_position": 0,
+      "col_width": 6,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "Code",
+      "col_position": 8,
+      "col_width": 4,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "---Date--- --Debit--",
+      "col_position": 14,
+      "col_width": 20,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "--Credit-",
+      "col_position": 37,
+      "col_width": 9,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "Net Amount",
+      "col_position": 50,
+      "col_width": 10,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "VAT Amount",
+      "col_position": 64,
+      "col_width": 10,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "VAT Account",
+      "col_position": 76,
+      "col_width": 11,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "VAT Side",
+      "col_position": 89,
+      "col_width": 8,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "----------",
+      "col_position": 100,
+      "col_width": 10,
+      "source_program": "gl051",
+      "source_file": "general_gl051.c"
+    },
+    {
+      "name": "Ledger",
+      "col_position": 0,
+      "col_width": 6,
+      "source_program": "gl060",
+      "source_file": "general_gl060.c"
+    },
+    {
+      "name": "Batch",
+      "col_position": 8,
+      "col_width": 5,
+      "source_program": "gl060",
+      "source_file": "general_gl060.c"
+    },
+    {
+      "name": "Status",
+      "col_position": 15,
+      "col_width": 6,
+      "source_program": "gl060",
+      "source_file": "general_gl060.c"
+    },
+    {
+      "name": "Last",
+      "col_position": 28,
+      "col_width": 4,
+      "source_program": "gl060",
+      "source_file": "general_gl060.c"
+    },
+    {
+      "name": "Account",
+      "col_position": 0,
+      "col_width": 7,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "Br/P C",
+      "col_position": 10,
+      "col_width": 6,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "--Balance--",
+      "col_position": 20,
+      "col_width": 11,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "Trans",
+      "col_position": 34,
+      "col_width": 5,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "--Date--",
+      "col_position": 41,
+      "col_width": 8,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "---Debit---",
+      "col_position": 53,
+      "col_width": 11,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "---Credit--",
+      "col_position": 68,
+      "col_width": 11,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "-------------Legend------------",
+      "col_position": 86,
+      "col_width": 31,
+      "source_program": "gl072",
+      "source_file": "general_gl072.c"
+    },
+    {
+      "name": "Debit",
+      "col_position": 0,
+      "col_width": 5,
+      "source_program": "gl090a",
+      "source_file": "general_gl090a.c"
+    },
+    {
+      "name": "Credit",
+      "col_position": 13,
+      "col_width": 6,
+      "source_program": "gl090a",
+      "source_file": "general_gl090a.c"
+    },
+    {
+      "name": "C",
+      "col_position": 37,
+      "col_width": 1,
+      "source_program": "gl090a",
+      "source_file": "general_gl090a.c"
+    },
+    {
+      "name": "Redit",
+      "col_position": 0,
+      "col_width": 5,
+      "source_program": "gl090a",
+      "source_file": "general_gl090a.c"
+    },
+    {
+      "name": "Ledger - Print",
+      "source_program": "gl105",
+      "source_file": "general_gl105.c",
+      "col_position": -1,
+      "col_width": 14
+    },
+    {
+      "name": "Profit & Loss Account",
+      "col_position": 0,
+      "col_width": 21,
+      "source_program": "gl120",
+      "source_file": "general_gl120.c"
+    },
+    {
+      "name": "For the period to",
+      "col_position": 25,
+      "col_width": 17,
+      "source_program": "gl120",
+      "source_file": "general_gl120.c"
+    },
+    {
+      "name": "<--------This  Year-------->",
+      "source_program": "gl120",
+      "source_file": "general_gl120.c",
+      "col_position": -1,
+      "col_width": 28
+    }
+  ],
+  "irsacnts": [
+    {
+      "name": "Account     ----------Name----------",
+      "source_program": "irs040",
+      "source_file": "irs_irs040.c",
+      "col_position": -1,
+      "col_width": 36
+    },
+    {
+      "name": "Press return to continue or Esc to quit",
+      "col_position": 0,
+      "col_width": 39,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "Return for next screen or <X> to exit....[ ]",
+      "col_position": 0,
+      "col_width": 44,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "Transaction",
+      "col_position": 0,
+      "col_width": 11,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "Date",
+      "col_position": 15,
+      "col_width": 4,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "Code",
+      "col_position": 23,
+      "col_width": 4,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "---Account---",
+      "col_position": 30,
+      "col_width": 13,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "Net Amount",
+      "col_position": 0,
+      "col_width": 10,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "VAT Amount",
+      "col_position": 14,
+      "col_width": 10,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "Type",
+      "col_position": 28,
+      "col_width": 4,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "Transaction    Date     Code",
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c",
+      "col_position": -1,
+      "col_width": 28
+    },
+    {
+      "name": "Net",
+      "col_position": 0,
+      "col_width": 3,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "VAT",
+      "col_position": 11,
+      "col_width": 3,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "is a Sub-nominal account, you must specify a Main account only",
+      "col_position": 0,
+      "col_width": 62,
+      "source_program": "irs060",
+      "source_file": "irs_irs060.c"
+    },
+    {
+      "name": "JAN",
+      "col_position": 0,
+      "col_width": 3,
+      "source_program": "irs090",
+      "source_file": "irs_irs090.c"
+    },
+    {
+      "name": "FEB MARCHAPRIL MAY",
+      "col_position": 5,
+      "col_width": 18,
+      "source_program": "irs090",
+      "source_file": "irs_irs090.c"
+    },
+    {
+      "name": "JUNEJULY",
+      "col_position": 25,
+      "col_width": 8,
+      "source_program": "irs090",
+      "source_file": "irs_irs090.c"
+    },
+    {
+      "name": "AUG SEPT",
+      "col_position": 35,
+      "col_width": 8,
+      "source_program": "irs090",
+      "source_file": "irs_irs090.c"
+    },
+    {
+      "name": "OCT",
+      "col_position": 45,
+      "col_width": 3,
+      "source_program": "irs090",
+      "source_file": "irs_irs090.c"
+    },
+    {
+      "name": "NOV",
+      "col_position": 50,
+      "col_width": 3,
+      "source_program": "irs090",
+      "source_file": "irs_irs090.c"
+    },
+    {
+      "name": "DEC",
+      "col_position": 55,
+      "col_width": 3,
+      "source_program": "irs090",
+      "source_file": "irs_irs090.c"
+    },
+    {
+      "name": "Note that above values are subject to rounding",
+      "col_position": 0,
+      "col_width": 46,
+      "source_program": "irs090",
+      "source_file": "irs_irs090.c"
+    }
+  ],
+  "irspost": [
+    {
+      "name": "Account     ----------Name----------",
+      "source_program": "irs040",
+      "source_file": "irs_irs040.c",
+      "col_position": -1,
+      "col_width": 36
+    },
+    {
+      "name": "Press return to continue or Esc to quit",
+      "col_position": 0,
+      "col_width": 39,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "Return for next screen or <X> to exit....[ ]",
+      "col_position": 0,
+      "col_width": 44,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "Transaction",
+      "col_position": 0,
+      "col_width": 11,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "Date",
+      "col_position": 15,
+      "col_width": 4,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "Code",
+      "col_position": 23,
+      "col_width": 4,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "---Account---",
+      "col_position": 30,
+      "col_width": 13,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "Net Amount",
+      "col_position": 0,
+      "col_width": 10,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "VAT Amount",
+      "col_position": 14,
+      "col_width": 10,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "Type",
+      "col_position": 28,
+      "col_width": 4,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "Transaction    Date     Code",
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c",
+      "col_position": -1,
+      "col_width": 28
+    },
+    {
+      "name": "Net",
+      "col_position": 0,
+      "col_width": 3,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "VAT",
+      "col_position": 11,
+      "col_width": 3,
+      "source_program": "irs050",
+      "source_file": "irs_irs050.c"
+    },
+    {
+      "name": "is a Sub-nominal account, you must specify a Main account only",
+      "col_position": 0,
+      "col_width": 62,
+      "source_program": "irs060",
+      "source_file": "irs_irs060.c"
+    },
+    {
+      "name": "JAN",
+      "col_position": 0,
+      "col_width": 3,
+      "source_program": "irs090",
+      "source_file": "irs_irs090.c"
+    },
+    {
+      "name": "FEB MARCHAPRIL MAY",
+      "col_position": 5,
+      "col_width": 18,
+      "source_program": "irs090",
+      "source_file": "irs_irs090.c"
+    },
+    {
+      "name": "JUNEJULY",
+      "col_position": 25,
+      "col_width": 8,
+      "source_program": "irs090",
+      "source_file": "irs_irs090.c"
+    },
+    {
+      "name": "AUG SEPT",
+      "col_position": 35,
+      "col_width": 8,
+      "source_program": "irs090",
+      "source_file": "irs_irs090.c"
+    },
+    {
+      "name": "OCT",
+      "col_position": 45,
+      "col_width": 3,
+      "source_program": "irs090",
+      "source_file": "irs_irs090.c"
+    },
+    {
+      "name": "NOV",
+      "col_position": 50,
+      "col_width": 3,
+      "source_program": "irs090",
+      "source_file": "irs_irs090.c"
+    },
+    {
+      "name": "DEC",
+      "col_position": 55,
+      "col_width": 3,
+      "source_program": "irs090",
+      "source_file": "irs_irs090.c"
+    },
+    {
+      "name": "Note that above values are subject to rounding",
+      "col_position": 0,
+      "col_width": 46,
+      "source_program": "irs090",
+      "source_file": "irs_irs090.c"
+    }
+  ],
+  "openitm5": [
+    {
+      "name": "Receipt <<<",
+      "col_position": 0,
+      "col_width": 11,
+      "source_program": "pl020",
+      "source_file": "pl020.c"
+    },
+    {
+      "name": "Account <<<",
+      "col_position": 15,
+      "col_width": 11,
+      "source_program": "pl020",
+      "source_file": "pl020.c"
+    },
+    {
+      "name": "Credit Note <<<",
+      "col_position": 30,
+      "col_width": 15,
+      "source_program": "pl020",
+      "source_file": "pl020.c"
+    },
+    {
+      "name": "Goods",
+      "col_position": 0,
+      "col_width": 5,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Carriage",
+      "col_position": 9,
+      "col_width": 8,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Net",
+      "col_position": 26,
+      "col_width": 3,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Vat",
+      "col_position": 38,
+      "col_width": 3,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Gross",
+      "col_position": 48,
+      "col_width": 5,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Prompt Pay",
+      "col_position": 55,
+      "col_width": 10,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "V.A.T. Reconciliation",
+      "col_position": 0,
+      "col_width": 21,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Receipts",
+      "col_position": 28,
+      "col_width": 8,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Invoices",
+      "col_position": 43,
+      "col_width": 8,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Credit Notes",
+      "col_position": 54,
+      "col_width": 12,
+      "source_program": "pl050",
+      "source_file": "pl050.c"
+    },
+    {
+      "name": "Number",
+      "col_position": 0,
+      "col_width": 6,
+      "source_program": "pl060",
+      "source_file": "pl060.c"
+    },
+    {
+      "name": "Date",
+      "col_position": 11,
+      "col_width": 4,
+      "source_program": "pl060",
+      "source_file": "pl060.c"
+    },
+    {
+      "name": "<------------Supplier------------>",
+      "col_position": 19,
+      "col_width": 34,
+      "source_program": "pl060",
+      "source_file": "pl060.c"
+    },
+    {
+      "name": "Type",
+      "col_position": 57,
+      "col_width": 4,
+      "source_program": "pl060",
+      "source_file": "pl060.c"
+    },
+    {
+      "name": "Old Balance",
+      "col_position": 0,
+      "col_width": 11,
+      "source_program": "pl060",
+      "source_file": "pl060.c"
+    },
+    {
+      "name": "New Balance",
+      "col_position": 13,
+      "col_width": 11,
+      "source_program": "pl060",
+      "source_file": "pl060.c"
+    },
+    {
+      "name": "--Supplier--",
+      "col_position": 0,
+      "col_width": 12,
+      "source_program": "pl060",
+      "source_file": "pl060.c"
+    },
+    {
+      "name": "Invoice",
+      "col_position": 15,
+      "col_width": 7,
+      "source_program": "pl060",
+      "source_file": "pl060.c"
+    },
+    {
+      "name": "Bal C/F",
+      "col_position": 28,
+      "col_width": 7,
+      "source_program": "pl060",
+      "source_file": "pl060.c"
+    },
+    {
+      "name": "Applied",
+      "col_position": 43,
+      "col_width": 7,
+      "source_program": "pl060",
+      "source_file": "pl060.c"
+    },
+    {
+      "name": "Cr. Note",
+      "col_position": 56,
+      "col_width": 8,
+      "source_program": "pl060",
+      "source_file": "pl060.c"
+    },
+    {
+      "name": "PLA12 Error on analMT processing",
+      "col_position": 0,
+      "col_width": 32,
+      "source_program": "pl070",
+      "source_file": "pl070.c"
+    },
+    {
+      "name": "PLA14 Error on valueMT processing",
+      "col_position": 0,
+      "col_width": 33,
+      "source_program": "pl070",
+      "source_file": "pl070.c"
+    },
+    {
+      "name": "Payment",
+      "col_position": 30,
+      "col_width": 7,
+      "source_program": "pl100",
+      "source_file": "pl100.c"
+    },
+    {
+      "name": "Deduction",
+      "col_position": 40,
+      "col_width": 9,
+      "source_program": "pl100",
+      "source_file": "pl100.c"
+    },
+    {
+      "name": "Apportioned",
+      "col_position": 52,
+      "col_width": 11,
+      "source_program": "pl100",
+      "source_file": "pl100.c"
+    },
+    {
+      "name": "Code",
+      "source_program": "pl130",
+      "source_file": "pl130.c",
+      "col_position": -1,
+      "col_width": 4
+    },
+    {
+      "name": "Current",
+      "col_position": 0,
+      "col_width": 7,
+      "source_program": "pl130",
+      "source_file": "pl130.c"
+    },
+    {
+      "name": "Previous",
+      "col_position": 10,
+      "col_width": 8,
+      "source_program": "pl130",
+      "source_file": "pl130.c"
+    },
+    {
+      "name": "Y. to D",
+      "col_position": 21,
+      "col_width": 7,
+      "source_program": "pl130",
+      "source_file": "pl130.c"
+    },
+    {
+      "name": "Year to Date",
+      "col_position": 60,
+      "col_width": 12,
+      "source_program": "pl130",
+      "source_file": "pl130.c"
+    },
+    {
+      "name": "Trans. Amount",
+      "col_position": 74,
+      "col_width": 13,
+      "source_program": "pl130",
+      "source_file": "pl130.c"
+    },
+    {
+      "name": "Credit Terms",
+      "col_position": 0,
+      "col_width": 12,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "<------------- T u r n o v e r ------------> <--Purchases-->",
+      "col_position": 14,
+      "col_width": 60,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "<--Date of Last-->",
+      "col_position": 76,
+      "col_width": 18,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Acct No          Name",
+      "source_program": "pl170",
+      "source_file": "pl170.c",
+      "col_position": -1,
+      "col_width": 21
+    },
+    {
+      "name": "Days",
+      "col_position": 0,
+      "col_width": 4,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Limit",
+      "col_position": 7,
+      "col_width": 5,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Mvmt Average",
+      "col_position": 14,
+      "col_width": 12,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Qtr 1",
+      "col_position": 29,
+      "col_width": 5,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Qtr 2",
+      "col_position": 37,
+      "col_width": 5,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Qtr 3",
+      "col_position": 45,
+      "col_width": 5,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Qtr 4 Current",
+      "col_position": 53,
+      "col_width": 13,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Last",
+      "col_position": 70,
+      "col_width": 4,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Enter characters in positions to match",
+      "col_position": 0,
+      "col_width": 38,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Enter number of invoices & operator",
+      "col_position": 0,
+      "col_width": 35,
+      "source_program": "pl170",
+      "source_file": "pl170.c"
+    },
+    {
+      "name": "Purchase Ledger Dump",
+      "source_program": "pl190",
+      "source_file": "pl190.c",
+      "col_position": -1,
+      "col_width": 20
+    },
+    {
+      "name": "Number   Supplier",
+      "source_program": "pl910",
+      "source_file": "pl910.c",
+      "col_position": -1,
+      "col_width": 17
+    },
+    {
+      "name": "Folio M",
+      "col_position": 0,
+      "col_width": 7,
+      "source_program": "pl910",
+      "source_file": "pl910.c"
+    },
+    {
+      "name": "30 +",
+      "col_position": 47,
+      "col_width": 4,
+      "source_program": "pl910",
+      "source_file": "pl910.c"
+    },
+    {
+      "name": "60 +",
+      "col_position": 59,
+      "col_width": 4,
+      "source_program": "pl910",
+      "source_file": "pl910.c"
+    },
+    {
+      "name": "90 +",
+      "col_position": 71,
+      "col_width": 4,
+      "source_program": "pl910",
+      "source_file": "pl910.c"
+    },
+    {
+      "name": "Total to Pay",
+      "col_position": 82,
+      "col_width": 12,
+      "source_program": "pl910",
+      "source_file": "pl910.c"
+    },
+    {
+      "name": "Total",
+      "source_program": "pl910",
+      "source_file": "pl910.c",
+      "col_position": -1,
+      "col_width": 5
+    },
+    {
+      "name": "Cheque Nos",
+      "col_position": 0,
+      "col_width": 10,
+      "source_program": "pl950",
+      "source_file": "pl950.c"
+    },
+    {
+      "name": "<------------ Payee ------------->",
+      "col_position": 15,
+      "col_width": 34,
+      "source_program": "pl950",
+      "source_file": "pl950.c"
+    },
+    {
+      "name": "<--Value-->",
+      "col_position": 55,
+      "col_width": 11,
+      "source_program": "pl950",
+      "source_file": "pl950.c"
+    },
+    {
+      "name": "<------------Customer------------>",
+      "col_position": 19,
+      "col_width": 34,
+      "source_program": "sl060",
+      "source_file": "sales_sl060.c"
+    },
+    {
+      "name": "Dedn",
+      "col_position": 27,
+      "col_width": 4,
+      "source_program": "sl060",
+      "source_file": "sales_sl060.c"
+    },
+    {
+      "name": "--Customer--",
+      "col_position": 0,
+      "col_width": 12,
+      "source_program": "sl060",
+      "source_file": "sales_sl060.c"
+    }
+  ]
+}

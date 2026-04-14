@@ -1,0 +1,7752 @@
+{
+  "ACAS-Sysout": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "ACAS-Sysout.cbl",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "Screen-Output",
+        "category": "other",
+        "length": 13
+      },
+      {
+        "text": "CLOSE",
+        "category": "other",
+        "length": 5
+      },
+      {
+        "text": "ACAS-Sysout",
+        "category": "other",
+        "length": 11
+      },
+      {
+        "text": "Apr 06 2026 12:14:37",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "ACAS": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY010 Terminal program not set to length => 24",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "SY011 Error on systemMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "SY013 Terminal program not set to Columns => 80",
+        "category": "error_message",
+        "length": 47
+      },
+      {
+        "text": "ACAS.cbl",
+        "category": "other",
+        "length": 8
+      },
+      {
+        "text": "ACAS",
+        "category": "other",
+        "length": 4
+      },
+      {
+        "text": "Apr 06 2026 12:14:39",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas-get-params": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "ACAS-Params",
+        "category": "other",
+        "length": 11
+      },
+      {
+        "text": "DBHOST",
+        "category": "other",
+        "length": 6
+      },
+      {
+        "text": "DBUSER",
+        "category": "other",
+        "length": 6
+      },
+      {
+        "text": "DBPASS",
+        "category": "other",
+        "length": 6
+      },
+      {
+        "text": "DBNAME",
+        "category": "other",
+        "length": 6
+      },
+      {
+        "text": "DBPORT",
+        "category": "other",
+        "length": 6
+      },
+      {
+        "text": "DBSOCK",
+        "category": "other",
+        "length": 6
+      },
+      {
+        "text": "Apr 06 2026 12:14:37",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas-test-takeon-1": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SL004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SL011 Error on salesMT processing",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "SL012 Error opening sales File =",
+        "category": "error_message",
+        "length": 32
+      },
+      {
+        "text": "SL015 Error opening sales Table =",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "SL096 SL Delimiter not set - Aborting",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "Apr 06 2026 12:14:38",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas-test-takeon-2": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SL004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SL011 Error on purchMT processing",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "SL012 Error opening purch File =",
+        "category": "error_message",
+        "length": 32
+      },
+      {
+        "text": "SL015 Error opening purch Table =",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "SL096 SL Delimiter not set - Aborting",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "Apr 06 2026 12:14:38",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas000": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:14:39",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas004": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Agen-Invoice-File",
+        "category": "field_label",
+        "length": 17
+      },
+      {
+        "text": "Apr 06 2026 12:14:40",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas005": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Ledger-File",
+        "category": "field_label",
+        "length": 11
+      },
+      {
+        "text": "Apr 06 2026 12:14:40",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas006": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:14:40",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas007": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:14:41",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas008": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:14:41",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas010": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Stock-Audit",
+        "category": "field_label",
+        "length": 11
+      },
+      {
+        "text": "Apr 06 2026 12:14:42",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas011": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Stock-File",
+        "category": "field_label",
+        "length": 10
+      },
+      {
+        "text": "Apr 06 2026 12:14:42",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas012": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Sales-File",
+        "category": "other",
+        "length": 10
+      },
+      {
+        "text": "Apr 06 2026 12:14:42",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas013": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:14:43",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas014": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:14:43",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas015": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Analysis-File",
+        "category": "report_title",
+        "length": 13
+      },
+      {
+        "text": "Apr 06 2026 12:14:44",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas016": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Invoice-File",
+        "category": "field_label",
+        "length": 12
+      },
+      {
+        "text": "Apr 06 2026 12:14:44",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas017": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Del-Inv-Nos-File",
+        "category": "other",
+        "length": 16
+      },
+      {
+        "text": "Apr 06 2026 12:14:44",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas019": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Open-Item-File-3",
+        "category": "other",
+        "length": 16
+      },
+      {
+        "text": "Apr 06 2026 12:14:45",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas022": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Purchase-File",
+        "category": "other",
+        "length": 13
+      },
+      {
+        "text": "Apr 06 2026 12:14:45",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas026": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Invoice-File",
+        "category": "field_label",
+        "length": 12
+      },
+      {
+        "text": "Apr 06 2026 12:14:46",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas029": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:14:47",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas030": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Agen-Invoice-File",
+        "category": "field_label",
+        "length": 17
+      },
+      {
+        "text": "Apr 06 2026 12:14:47",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acas032": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Pay-File",
+        "category": "other",
+        "length": 8
+      },
+      {
+        "text": "Apr 06 2026 12:14:48",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acasconvert1": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Old-Default-File",
+        "category": "other",
+        "length": 16
+      },
+      {
+        "text": "New-Default-File",
+        "category": "other",
+        "length": 16
+      },
+      {
+        "text": "Apr 06 2026 12:14:48",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acasconvert3": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Invoice-File",
+        "category": "field_label",
+        "length": 12
+      },
+      {
+        "text": "Old-Invoice-File",
+        "category": "field_label",
+        "length": 16
+      },
+      {
+        "text": "Apr 06 2026 12:14:48",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acasirsub1": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "IR906 Link/record exists on owning write",
+        "category": "error_message",
+        "length": 40
+      },
+      {
+        "text": "IR907 Link/record exists on rewrite (S->O)",
+        "category": "error_message",
+        "length": 42
+      },
+      {
+        "text": "IR908 link/record exists on sub write",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "IR909 Link/record exists on owning write, rewriting",
+        "category": "error_message",
+        "length": 51
+      },
+      {
+        "text": "Apr 06 2026 12:14:49",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acasirsub3": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "IR917 Failure to read Default File",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "IR918 Failure to open o/p Default File",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "IR919 Failure to write Default File",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "Default-File",
+        "category": "other",
+        "length": 12
+      },
+      {
+        "text": "Apr 06 2026 12:14:49",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acasirsub4": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Posting-File",
+        "category": "other",
+        "length": 12
+      },
+      {
+        "text": "Apr 06 2026 12:14:50",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "acasirsub5": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "IR921 Failure to read Final File rec. !",
+        "category": "error_message",
+        "length": 39
+      },
+      {
+        "text": "IR923 Failure to open o/p Final File",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "IR924 Failure to write Final File",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "Final-File",
+        "category": "other",
+        "length": 10
+      },
+      {
+        "text": "Apr 06 2026 12:14:50",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "analLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SL011 Error on analMT processing",
+        "category": "error_message",
+        "length": 32
+      },
+      {
+        "text": "SL012 Error opening analysis File =",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "SL015 Error opening Analysis Table =",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "Apr 06 2026 12:14:51",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "analMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:14:51",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "analRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading Analysis file =",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Analysis-File",
+        "category": "report_title",
+        "length": 13
+      },
+      {
+        "text": "Analysis-File-Seq",
+        "category": "report_title",
+        "length": 17
+      },
+      {
+        "text": "Apr 06 2026 12:14:52",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "analUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading Analysis file =",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Analysis-File",
+        "category": "report_title",
+        "length": 13
+      },
+      {
+        "text": "Analysis-File-Seq",
+        "category": "report_title",
+        "length": 17
+      },
+      {
+        "text": "Apr 06 2026 12:14:53",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "auditLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SL011 Error on auditMT processing",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "SL012 Error opening Audit File =",
+        "category": "error_message",
+        "length": 32
+      },
+      {
+        "text": "SL015 Error opening Audit Table =",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "Apr 06 2026 12:14:53",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "auditLD2": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SL004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SL009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SL011 Error on auditMT processing",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "SL012 Error opening Audit File =",
+        "category": "error_message",
+        "length": 32
+      },
+      {
+        "text": "SL015 Error opening Audit Table =",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "Stock-Audit",
+        "category": "field_label",
+        "length": 11
+      },
+      {
+        "text": "Apr 06 2026 12:14:53",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "auditMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:14:54",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "auditRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading Audit file =",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Stock-Audit",
+        "category": "field_label",
+        "length": 11
+      },
+      {
+        "text": "Audit-File-Seq",
+        "category": "other",
+        "length": 14
+      },
+      {
+        "text": "Apr 06 2026 12:14:54",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "auditUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading Audit file =",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Stock-Audit",
+        "category": "field_label",
+        "length": 11
+      },
+      {
+        "text": "Audit-File-Seq",
+        "category": "other",
+        "length": 14
+      },
+      {
+        "text": "Apr 06 2026 12:14:55",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "cbl_oc_dump": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "CBL_OC_DUMP",
+        "category": "other",
+        "length": 11
+      },
+      {
+        "text": "Apr 06 2026 12:14:55",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "cobdump": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "<-Addr-> Byte <---------------- Hexadecimal ----------------> <---- Char ---->",
+        "category": "column_header",
+        "length": 78
+      },
+      {
+        "text": "======== ==== =============================================== ================",
+        "category": "other",
+        "length": 78
+      },
+      {
+        "text": "Apr 06 2026 12:14:55",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "delfolioLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "PL011 Error on DelFolioMT processing",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "PL012 Error opening DelFolio File =",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "PL015 Error opening DelFolio Table =",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "DelFolioLD",
+        "category": "other",
+        "length": 10
+      },
+      {
+        "text": "Apr 06 2026 12:14:56",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "delfolioMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:14:56",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "delfolioRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading delfolio file =",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Del-Inv-Nos-File-Seq",
+        "category": "other",
+        "length": 20
+      },
+      {
+        "text": "Apr 06 2026 12:14:57",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "delfolioUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading delfolio file =",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Del-Inv-Nos-File-Seq",
+        "category": "other",
+        "length": 20
+      },
+      {
+        "text": "Apr 06 2026 12:14:57",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "deliveryLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SY011 Error on deliveryMT processing",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "SY012 Error opening Delivery File =",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "SY015 Error opening Delivery Table =",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "Apr 06 2026 12:14:57",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "deliveryMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:14:58",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "deliveryRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading batch file =",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Apr 06 2026 12:14:58",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "deliveryUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading batch file =",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Apr 06 2026 12:14:59",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "dfltLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SL015 Error opening Dflt Table =",
+        "category": "error_message",
+        "length": 32
+      },
+      {
+        "text": "Apr 06 2026 12:14:59",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "dfltMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:00",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "dummy-rdbmsMT": {
+    "module": "Stock Control",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:16:18",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "fhlogger": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "FH903 Write failure on Log File =",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "Log-File",
+        "category": "other",
+        "length": 8
+      },
+      {
+        "text": "Apr 06 2026 12:15:00",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "finalLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SL004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SL011 Error on finalMT processing",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "Apr 06 2026 12:15:01",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "finalMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:01",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "glbatchLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "GL011 Error on glbatchMT processing",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "GL012 Error opening Batch File =",
+        "category": "error_message",
+        "length": 32
+      },
+      {
+        "text": "GL015 Error opening GLBatch Table =",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "Apr 06 2026 12:15:02",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "glbatchMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:02",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "glbatchRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading batch file =",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Apr 06 2026 12:15:03",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "glbatchUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading batch file =",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Apr 06 2026 12:15:03",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "glpostingLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "GL011 Error on glpostingMT processing",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "GL012 Error opening GL Posting File =",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "GL015 Error opening GL Posting Table =",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "Apr 06 2026 12:15:03",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "glpostingMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:04",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "glpostingRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading posting file =",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Apr 06 2026 12:15:04",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "glpostingUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading posting file =",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Apr 06 2026 12:15:05",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irsdfltLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "IR004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "IR011 Error on irsdfltMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 47
+      },
+      {
+        "text": "IR012 Error opening default  File =",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "IR015 Error opening Default Table =",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "Apr 06 2026 12:15:05",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irsdfltMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:05",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irsdfltRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading irsdflt file =",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Default-File",
+        "category": "other",
+        "length": 12
+      },
+      {
+        "text": "Apr 06 2026 12:15:06",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irsdfltUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading irsdflt file =",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Default-File",
+        "category": "other",
+        "length": 12
+      },
+      {
+        "text": "Apr 06 2026 12:15:06",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irsfinalLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "IR004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "IR011 Error on irsfinalMT processing",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "IR012 Error opening IRS Final File =",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "IR015 Error opening irsFinal Table =",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "Apr 06 2026 12:15:07",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irsfinalMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:07",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irsfinalRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading irsfinal file =",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Final-File",
+        "category": "other",
+        "length": 10
+      },
+      {
+        "text": "Apr 06 2026 12:15:08",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irsfinalUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading irsfinal file =",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Final-File",
+        "category": "other",
+        "length": 10
+      },
+      {
+        "text": "Apr 06 2026 12:15:08",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irsnominalLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "IR011 Error on irsnominalMT processing",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "IR012 Error opening Nominal File =",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "IR015 Error opening irsnominal Table =",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "Apr 06 2026 12:15:08",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irsnominalMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:09",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irsnominalRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading irsnominal file =",
+        "category": "error_message",
+        "length": 39
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Apr 06 2026 12:15:09",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irsnominalUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading irsnominal file =",
+        "category": "error_message",
+        "length": 39
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Apr 06 2026 12:15:10",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irsnominalUNL2": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading irsnominal file =",
+        "category": "error_message",
+        "length": 39
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Apr 06 2026 12:15:10",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irspostingLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "IR011 Error on irsPostingMT processing",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "IR012 Error opening Posting File =",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "IR015 Error opening Posting Table =",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "Apr 06 2026 12:15:11",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irspostingMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:11",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irspostingRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading irsposting file =",
+        "category": "error_message",
+        "length": 39
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Posting-File",
+        "category": "other",
+        "length": 12
+      },
+      {
+        "text": "Apr 06 2026 12:15:11",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irspostingUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading irsposting file =",
+        "category": "error_message",
+        "length": 39
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Posting-File",
+        "category": "other",
+        "length": 12
+      },
+      {
+        "text": "Apr 06 2026 12:15:12",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "makesqltable-free": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "MAKESQLTABLE",
+        "category": "other",
+        "length": 12
+      },
+      {
+        "text": "Apr 06 2026 12:15:12",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "makesqltable-original": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "INPUT-FILE",
+        "category": "other",
+        "length": 10
+      },
+      {
+        "text": "OUTPUT-FILE",
+        "category": "other",
+        "length": 11
+      },
+      {
+        "text": "MAKESQLTABLE",
+        "category": "other",
+        "length": 12
+      },
+      {
+        "text": "Apr 06 2026 12:15:13",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "maps01": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:13",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "maps04": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:13",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "maps09": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ-",
+        "category": "other",
+        "length": 37
+      },
+      {
+        "text": "Apr 06 2026 12:15:14",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "nominalLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "GL011 Error on nominalMT processing",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "GL012 Error opening Nominal File =",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "GL015 Error opening Nominal Table =",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "Apr 06 2026 12:15:14",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "nominalMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:15",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "nominalRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading ledger file =",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Ledger-File",
+        "category": "field_label",
+        "length": 11
+      },
+      {
+        "text": "Apr 06 2026 12:15:15",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "nominalUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading ledger file =",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Ledger-File",
+        "category": "field_label",
+        "length": 11
+      },
+      {
+        "text": "Apr 06 2026 12:15:16",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "otm3LD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SL911 Error on otm3MT processing",
+        "category": "error_message",
+        "length": 32
+      },
+      {
+        "text": "SL912 Error opening OTM3 File =",
+        "category": "error_message",
+        "length": 31
+      },
+      {
+        "text": "SL915 Error opening OTM3 Table =",
+        "category": "error_message",
+        "length": 32
+      },
+      {
+        "text": "Apr 06 2026 12:15:16",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "otm3MT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:16",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "otm3RES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading otm3 file =",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Open-Item-File-3",
+        "category": "other",
+        "length": 16
+      },
+      {
+        "text": "Apr 06 2026 12:15:17",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "otm3UNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading otm3 file =",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Open-Item-File-3",
+        "category": "other",
+        "length": 16
+      },
+      {
+        "text": "Apr 06 2026 12:15:17",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "otm5LD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "PL911 Error on otm5MT processing",
+        "category": "error_message",
+        "length": 32
+      },
+      {
+        "text": "PL912 Error opening OTM5 File =",
+        "category": "error_message",
+        "length": 31
+      },
+      {
+        "text": "PL915 Error opening OTM5 Table =",
+        "category": "error_message",
+        "length": 32
+      },
+      {
+        "text": "Apr 06 2026 12:15:18",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "otm5MT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:18",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "otm5RES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading otm5 file =",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Apr 06 2026 12:15:19",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "otm5UNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading otm5 file =",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Apr 06 2026 12:15:19",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "paymentsLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "PL011 Error on paymentsMT processing",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "PL012 Error opening Payments File =",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "PL015 Error opening Payment Table =",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "Apr 06 2026 12:15:19",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "paymentsMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:20",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "paymentsRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading payments file =",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Pay-File",
+        "category": "other",
+        "length": 8
+      },
+      {
+        "text": "Apr 06 2026 12:15:20",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "paymentsUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading payments file =",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Pay-File",
+        "category": "other",
+        "length": 8
+      },
+      {
+        "text": "Apr 06 2026 12:15:21",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "plautogenLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "PL911 Error on PLautogenMT processing",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "PL912 Error opening PLautogen File =",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "PL915 Error opening PLautogen Table =",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "Apr 06 2026 12:15:21",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "plautogenMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:22",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "plautogenRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading plautogen file =",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Agen-Invoice-File",
+        "category": "field_label",
+        "length": 17
+      },
+      {
+        "text": "Apr 06 2026 12:15:22",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "plautogenUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading plautogen file =",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Agen-Invoice-File",
+        "category": "field_label",
+        "length": 17
+      },
+      {
+        "text": "Apr 06 2026 12:15:23",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "plinvoiceLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "PL911 Error on InvoiceMT processing",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "PL912 Error opening Invoice File =",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "PL915 Error opening Invoice Table =",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "Apr 06 2026 12:15:23",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "plinvoiceMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:23",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "plinvoiceRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading pInvoice file =",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Invoice-File",
+        "category": "field_label",
+        "length": 12
+      },
+      {
+        "text": "Apr 06 2026 12:15:24",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "plinvoiceUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading pInvoice file =",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Invoice-File",
+        "category": "field_label",
+        "length": 12
+      },
+      {
+        "text": "Apr 06 2026 12:15:24",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "purchLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "PL011 Error on purchMT processing",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "PL012 Error opening Purch File =",
+        "category": "error_message",
+        "length": 32
+      },
+      {
+        "text": "PL015 Error opening Purch Table =",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "Apr 06 2026 12:15:25",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "purchMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:25",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "purchRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading Purchase file =",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Purchase-File",
+        "category": "other",
+        "length": 13
+      },
+      {
+        "text": "Purchase-File-Seq",
+        "category": "other",
+        "length": 17
+      },
+      {
+        "text": "PurchaseRES",
+        "category": "other",
+        "length": 11
+      },
+      {
+        "text": "Apr 06 2026 12:15:26",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "purchUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading Purchase file =",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Purchase-File",
+        "category": "other",
+        "length": 13
+      },
+      {
+        "text": "Purchase-File-Seq",
+        "category": "other",
+        "length": 17
+      },
+      {
+        "text": "PurchaseUNL",
+        "category": "other",
+        "length": 11
+      },
+      {
+        "text": "Apr 06 2026 12:15:26",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "salesLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SL004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SL011 Error on salesMT processing",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "SL012 Error opening sales File =",
+        "category": "error_message",
+        "length": 32
+      },
+      {
+        "text": "SL015 Error opening sales Table =",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "Apr 06 2026 12:15:26",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "salesMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:27",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "salesRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading Sales file =",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Sales-File",
+        "category": "other",
+        "length": 10
+      },
+      {
+        "text": "Sales-File-Seq",
+        "category": "other",
+        "length": 14
+      },
+      {
+        "text": "Apr 06 2026 12:15:27",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "salesUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading Sales file =",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Sales-File",
+        "category": "other",
+        "length": 10
+      },
+      {
+        "text": "Sales-File-Seq",
+        "category": "other",
+        "length": 14
+      },
+      {
+        "text": "Apr 06 2026 12:15:28",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "slautogenLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SL911 Error on SLautogenMT processing",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "SL912 Error opening SLautogen File =",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "SL015 Error opening SLautogen Table =",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "Apr 06 2026 12:15:28",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "slautogenMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:29",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "slautogenRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading slautogen file =",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Agen-Invoice-File",
+        "category": "field_label",
+        "length": 17
+      },
+      {
+        "text": "Agen-Invoice-File-Seq",
+        "category": "field_label",
+        "length": 21
+      },
+      {
+        "text": "Apr 06 2026 12:15:29",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "slautogenUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading slautogen file =",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Agen-Invoice-File",
+        "category": "field_label",
+        "length": 17
+      },
+      {
+        "text": "Agen-Invoice-File-Seq",
+        "category": "field_label",
+        "length": 21
+      },
+      {
+        "text": "Apr 06 2026 12:15:30",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sldelinvnosLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SL011 Error on sldelinvnosMT processing",
+        "category": "error_message",
+        "length": 39
+      },
+      {
+        "text": "SL012 Error opening Delinvnos File =",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "Apr 06 2026 12:15:30",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sldelinvnosMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:30",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sldelinvnosRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading sldelinvnos file =",
+        "category": "error_message",
+        "length": 40
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Del-Inv-Nos-File",
+        "category": "other",
+        "length": 16
+      },
+      {
+        "text": "Del-Inv-Nos-File-Seq",
+        "category": "other",
+        "length": 20
+      },
+      {
+        "text": "Apr 06 2026 12:15:31",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sldelinvnosUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading sldelinvnos file =",
+        "category": "error_message",
+        "length": 40
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Del-Inv-Nos-File",
+        "category": "other",
+        "length": 16
+      },
+      {
+        "text": "Del-Inv-Nos-File-Seq",
+        "category": "other",
+        "length": 20
+      },
+      {
+        "text": "Apr 06 2026 12:15:31",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "slinvoiceLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SL911 Error on InvoiceMT processing",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "SL912 Error opening Invoice File =",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SL015 Error opening Invoice Table =",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "Apr 06 2026 12:15:32",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "slinvoiceMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:32",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "slinvoiceRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading Invoice file =",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Invoice-File",
+        "category": "field_label",
+        "length": 12
+      },
+      {
+        "text": "Invoice-File-Seq",
+        "category": "field_label",
+        "length": 16
+      },
+      {
+        "text": "Apr 06 2026 12:15:33",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "slinvoiceUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading Invoice file =",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Invoice-File",
+        "category": "field_label",
+        "length": 12
+      },
+      {
+        "text": "Invoice-File-Seq",
+        "category": "field_label",
+        "length": 16
+      },
+      {
+        "text": "Apr 06 2026 12:15:33",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "slpostingLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "IR011 Error on slpostingMT processing",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "IR012 Error opening Posting File =",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "Apr 06 2026 12:15:33",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "slpostingMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:34",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "slpostingRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading slposting file =",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "IRS-Post-File-Seq",
+        "category": "other",
+        "length": 17
+      },
+      {
+        "text": "Apr 06 2026 12:15:34",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "slpostingUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading slposting file =",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "IRS-Post-File-Seq",
+        "category": "other",
+        "length": 17
+      },
+      {
+        "text": "Apr 06 2026 12:15:35",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "stockLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "ST011 Error on stockMT processing",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "ST012 Error opening Stock File =",
+        "category": "error_message",
+        "length": 32
+      },
+      {
+        "text": "ST015 Error opening Stock Table =",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "StockLD",
+        "category": "field_label",
+        "length": 7
+      },
+      {
+        "text": "Apr 06 2026 12:15:35",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "stockMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:35",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "stockRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading stock file =",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Stock-File",
+        "category": "field_label",
+        "length": 10
+      },
+      {
+        "text": "Stock-File-Seq",
+        "category": "field_label",
+        "length": 14
+      },
+      {
+        "text": "Apr 06 2026 12:15:36",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "stockUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading stock file =",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Stock-File",
+        "category": "field_label",
+        "length": 10
+      },
+      {
+        "text": "Stock-File-Seq",
+        "category": "field_label",
+        "length": 14
+      },
+      {
+        "text": "Apr 06 2026 12:15:36",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sys002": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:37",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sys4LD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SL011 Error on sys4MT processing",
+        "category": "error_message",
+        "length": 32
+      },
+      {
+        "text": "SL015 Error opening Sys4 Table =",
+        "category": "error_message",
+        "length": 32
+      },
+      {
+        "text": "SL098 Forcing Rewrite as reqested",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "Apr 06 2026 12:15:38",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sys4MT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:38",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "systemLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY011 Error on SystemMT processing",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY015 Error on Rewriting table =",
+        "category": "error_message",
+        "length": 32
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SystemLD",
+        "category": "other",
+        "length": 8
+      },
+      {
+        "text": "Apr 06 2026 12:15:38",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "systemMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:39",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "systemRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is NOT set up in Param file.",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "SY020 DB IS set up in Param file :",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "System-File-Seq",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "SystemRES",
+        "category": "other",
+        "length": 9
+      },
+      {
+        "text": "Apr 06 2026 12:15:40",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "systemUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is NOT set up in Param file.",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "SY020 DB IS set up in Param file :",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "System-File-Seq",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "SystemUNL",
+        "category": "other",
+        "length": 9
+      },
+      {
+        "text": "Apr 06 2026 12:15:40",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "valueLD": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY004 Problem with opening system file. Hit return to clear",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY019 DB is not set up in Param file :",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SL011 Error on valueMT processing",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "SL012 Error opening value File =",
+        "category": "error_message",
+        "length": 32
+      },
+      {
+        "text": "SL015 Error opening Value Table =",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "Apr 06 2026 12:15:40",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "valueMT": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:41",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "valueRES": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading value file =",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Apr 06 2026 12:15:41",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "valueUNL": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY003 Problem reading value file =",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "Apr 06 2026 12:15:42",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "xl150": {
+    "module": "Common/Shared",
+    "strings": [
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "XL101 Proofed but NOT posted invoices",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "XL102 Proofed but NOT posted payments",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "XL103 Sales/Purchase Analysis NOT run",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "XL104 I\\'m confused: You appear to have rejected the run, aborted",
+        "category": "error_message",
+        "length": 65
+      },
+      {
+        "text": "XL106 Purchase Transactions Not Posted",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "XL107 Sales Transactions Not Posted",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "XL108 Running Sales/Purchase Analysis reports",
+        "category": "error_message",
+        "length": 45
+      },
+      {
+        "text": "XL116 End of year; VALUE Data reset",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "XL119 Error/s when running Analysis Report.",
+        "category": "error_message",
+        "length": 43
+      },
+      {
+        "text": "Temp-Sales-File",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "Temp-Purchase-File",
+        "category": "other",
+        "length": 18
+      },
+      {
+        "text": "Temp-Invoice-File",
+        "category": "field_label",
+        "length": 17
+      },
+      {
+        "text": "Apr 06 2026 12:15:42",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "general": {
+    "module": "General Ledger",
+    "strings": [
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY010 Terminal program not set to length => 24",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "SY011 Error on systemMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "SY013 Terminal program not set to Columns => 80",
+        "category": "error_message",
+        "length": 47
+      },
+      {
+        "text": "GL005 No Archive File found, Aborted",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "Apr 06 2026 12:16:02",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "gl000": {
+    "module": "General Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:16:03",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "gl020": {
+    "module": "General Ledger",
+    "strings": [
+      {
+        "text": "GL021 Chart of Accounts not set up",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "Apr 06 2026 12:16:03",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "gl030": {
+    "module": "General Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "SY010 Terminal program not set to length => 24",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "GL031 A code for Establishment must be input",
+        "category": "error_message",
+        "length": 44
+      },
+      {
+        "text": "GL032 Error! Ledger Code must be not less than 1000",
+        "category": "error_message",
+        "length": 51
+      },
+      {
+        "text": "GL034 Rewrite Error-01. Hit return to finish",
+        "category": "error_message",
+        "length": 44
+      },
+      {
+        "text": "GL035 Deletion Request Denied! Current Balance Not Zero",
+        "category": "error_message",
+        "length": 55
+      },
+      {
+        "text": "GL037 Account has postings - Request rejected",
+        "category": "error_message",
+        "length": 45
+      },
+      {
+        "text": "GL038 Invalid! Code must be numeric or <n*>",
+        "category": "error_message",
+        "length": 43
+      },
+      {
+        "text": "GL03A Requested account already exists",
+        "category": "column_header",
+        "length": 38
+      },
+      {
+        "text": "GL03B Got error on writing new GL record, reply=",
+        "category": "column_header",
+        "length": 48
+      },
+      {
+        "text": "---Level---   Header       Detail",
+        "category": "other",
+        "length": 33
+      },
+      {
+        "text": "---Level---   Header       Detail",
+        "category": "other",
+        "length": 33
+      },
+      {
+        "text": "--Placement--      ----------Name----------",
+        "category": "other",
+        "length": 43
+      },
+      {
+        "text": "Number        Name",
+        "category": "field_label",
+        "length": 18
+      },
+      {
+        "text": "Saved-CoA",
+        "category": "other",
+        "length": 9
+      },
+      {
+        "text": "Apr 06 2026 12:16:04",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "gl050": {
+    "module": "General Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:16:05",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "gl051": {
+    "module": "General Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "Number  Code  ---Date--- --Debit--   --Credit-    Net Amount    VAT Amount  VAT Account  VAT Side   ----------",
+        "category": "column_header",
+        "length": 110
+      },
+      {
+        "text": "------  ----              A/C  P/C    A/C  P/C    ----------    ----------    A/C  P/C   --------",
+        "category": "file_path",
+        "length": 97
+      },
+      {
+        "text": "Batch              ----Net----    ----VAT----",
+        "category": "other",
+        "length": 45
+      },
+      {
+        "text": "Apr 06 2026 12:16:05",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "gl060": {
+    "module": "General Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=3 page-left=36 page-top=24 page-right=24 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "Batch Status Report",
+        "category": "report_title",
+        "length": 19
+      },
+      {
+        "text": "Ledger  Batch  Status       Last",
+        "category": "column_header",
+        "length": 32
+      },
+      {
+        "text": "------  -----  ------     Activity",
+        "category": "other",
+        "length": 34
+      },
+      {
+        "text": "Apr 06 2026 12:16:06",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "gl070": {
+    "module": "General Ledger",
+    "strings": [
+      {
+        "text": "Batch Status Report",
+        "category": "report_title",
+        "length": 19
+      },
+      {
+        "text": "Ledger  Batch  Status       Last",
+        "category": "column_header",
+        "length": 32
+      },
+      {
+        "text": "------  -----  ------     Activity",
+        "category": "other",
+        "length": 34
+      },
+      {
+        "text": "Apr 06 2026 12:16:06",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "gl071": {
+    "module": "General Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:16:07",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "gl072": {
+    "module": "General Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "Transaction  Posting",
+        "category": "other",
+        "length": 20
+      },
+      {
+        "text": "Account   Br/P C    --Balance--   Trans  --Date--    ---Debit---    ---Credit--       -------------Legend------------",
+        "category": "column_header",
+        "length": 117
+      },
+      {
+        "text": "-------",
+        "category": "other",
+        "length": 7
+      },
+      {
+        "text": "Apr 06 2026 12:16:07",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "gl080": {
+    "module": "General Ledger",
+    "strings": [
+      {
+        "text": "GL081 File Error On Writing Work/Post. Aborting Phase.",
+        "category": "error_message",
+        "length": 54
+      },
+      {
+        "text": "GL082 Post record size not same as Work file",
+        "category": "error_message",
+        "length": 44
+      },
+      {
+        "text": "GL083 You need to fix this before continuing",
+        "category": "error_message",
+        "length": 44
+      },
+      {
+        "text": "GL084 Enter <0> to signify change made or <9> to abort this run :- [ ]",
+        "category": "error_message",
+        "length": 70
+      },
+      {
+        "text": "GL085 Ensure Archive USB Memory Stick is in path",
+        "category": "error_message",
+        "length": 48
+      },
+      {
+        "text": "GL086 Ensure you have done a file backup prior to running!!!",
+        "category": "error_message",
+        "length": 60
+      },
+      {
+        "text": "GL087 Hit Escape or press A to abort",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "GL088 Batches present that have NOT been proofed or posted !",
+        "category": "error_message",
+        "length": 60
+      },
+      {
+        "text": "Apr 06 2026 12:16:08",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "gl090": {
+    "module": "General Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:16:08",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "gl090a": {
+    "module": "General Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "Account      <----Detail   Level----><-------Level",
+        "category": "other",
+        "length": 50
+      },
+      {
+        "text": "4-------><-------Level  3-------><-------Level  2---",
+        "category": "other",
+        "length": 52
+      },
+      {
+        "text": "Debit        Credit      Debit       C",
+        "category": "column_header",
+        "length": 38
+      },
+      {
+        "text": "Redit      Debit       Credit      Debit       Credit",
+        "category": "column_header",
+        "length": 53
+      },
+      {
+        "text": "t o t a l",
+        "category": "other",
+        "length": 9
+      },
+      {
+        "text": "Apr 06 2026 12:16:09",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "gl090b": {
+    "module": "General Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "<---------Name--------->      <---Current Balance--->    <--Last Year Balance->     <-Quarter",
+        "category": "other",
+        "length": 93
+      },
+      {
+        "text": "Debit      Credit          Debit     Credit",
+        "category": "column_header",
+        "length": 43
+      },
+      {
+        "text": "=========== ===========    =========== ===========",
+        "category": "other",
+        "length": 50
+      },
+      {
+        "text": "Apr 06 2026 12:16:09",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "gl100": {
+    "module": "General Ledger",
+    "strings": [
+      {
+        "text": "GL101 Enter <0> to signify change made or <9> to abort this run :- [ ]",
+        "category": "error_message",
+        "length": 70
+      },
+      {
+        "text": "GL105 Ensure Archive USB Memory Stick is in path",
+        "category": "error_message",
+        "length": 48
+      },
+      {
+        "text": "Apr 06 2026 12:16:10",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "gl105": {
+    "module": "General Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "GL101 Enter <0> to signify change made or <9> to abort this run :- [ ]",
+        "category": "error_message",
+        "length": 70
+      },
+      {
+        "text": "GL102 Ensure Archive USB Memory Stick is in path",
+        "category": "error_message",
+        "length": 48
+      },
+      {
+        "text": "Ledger - Print",
+        "category": "field_label",
+        "length": 14
+      },
+      {
+        "text": "Transaction     Code    <--Date-->    <------------Legend------------>",
+        "category": "other",
+        "length": 70
+      },
+      {
+        "text": "<--Contra-->   <--Debit-->   <-Credit-->    <--Balance-->",
+        "category": "report_title",
+        "length": 57
+      },
+      {
+        "text": "Apr 06 2026 12:16:10",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "gl120": {
+    "module": "General Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "GL121 Ledger File/Table Does Not Exist",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "Profit & Loss Account    For the period to",
+        "category": "column_header",
+        "length": 42
+      },
+      {
+        "text": "<--------This  Year-------->",
+        "category": "field_label",
+        "length": 28
+      },
+      {
+        "text": "Final-Output-file",
+        "category": "other",
+        "length": 17
+      },
+      {
+        "text": "Apr 06 2026 12:16:10",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irs000": {
+    "module": "Irish Tax",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:16:11",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irs010": {
+    "module": "Irish Tax",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:16:12",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irs020": {
+    "module": "Irish Tax",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:16:12",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irs030": {
+    "module": "Irish Tax",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:16:13",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irs040": {
+    "module": "Irish Tax",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=3 page-left=48 page-top=24 page-right=24 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "HPLJ4TCP",
+        "category": "other",
+        "length": 8
+      },
+      {
+        "text": "Account     ----------Name----------",
+        "category": "field_label",
+        "length": 36
+      },
+      {
+        "text": "IR911 Error on systemMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "IR912 Error on irsnominalMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 50
+      },
+      {
+        "text": "IR913 Error on irsdfltMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 47
+      },
+      {
+        "text": "IR914 Error on irspostingMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 50
+      },
+      {
+        "text": "IR915 Error on irsfinalMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 48
+      },
+      {
+        "text": "IR916 Error on slpostingMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 49
+      },
+      {
+        "text": "IR040 End of listing. Hit return for Menu.",
+        "category": "error_message",
+        "length": 42
+      },
+      {
+        "text": "Apr 06 2026 12:16:13",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irs050": {
+    "module": "Irish Tax",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=3 page-left=48 page-top=24 page-right=24 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "HPLJ4TCP",
+        "category": "other",
+        "length": 8
+      },
+      {
+        "text": "Press return to continue or Esc to quit",
+        "category": "column_header",
+        "length": 39
+      },
+      {
+        "text": "Return for next screen or <X> to exit....[ ]",
+        "category": "column_header",
+        "length": 44
+      },
+      {
+        "text": "Transaction    Date    Code   ---Account---",
+        "category": "column_header",
+        "length": 43
+      },
+      {
+        "text": "Net Amount    VAT Amount    Type",
+        "category": "column_header",
+        "length": 32
+      },
+      {
+        "text": "-----------    ----    ----   Debit  Credit",
+        "category": "other",
+        "length": 43
+      },
+      {
+        "text": "----------    ----------    ----",
+        "category": "other",
+        "length": 32
+      },
+      {
+        "text": "Transaction    Date     Code",
+        "category": "field_label",
+        "length": 28
+      },
+      {
+        "text": "-----Input Tax-----   ----Output Tax------",
+        "category": "other",
+        "length": 42
+      },
+      {
+        "text": "-----------    ----     ----",
+        "category": "other",
+        "length": 28
+      },
+      {
+        "text": "Net        VAT        Net        VAT",
+        "category": "column_header",
+        "length": 36
+      },
+      {
+        "text": "Code/Nos  --Date--  ------------Legend------------- Contra --Debit--  -Credit--",
+        "category": "file_path",
+        "length": 79
+      },
+      {
+        "text": "IR911 Error on systemMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "IR912 Error on irsnominalMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 50
+      },
+      {
+        "text": "IR913 Error on irsdfltMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 47
+      },
+      {
+        "text": "IR915 Error on irsfinalMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 48
+      },
+      {
+        "text": "IR916 Error on slpostingMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 49
+      },
+      {
+        "text": "Apr 06 2026 12:16:14",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irs055": {
+    "module": "Irish Tax",
+    "strings": [
+      {
+        "text": "IR911 Error on systemMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "IR912 Error on irsnominalMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 50
+      },
+      {
+        "text": "IR913 Error on irsdfltMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 47
+      },
+      {
+        "text": "IR915 Error on irsfinalMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 48
+      },
+      {
+        "text": "IR916 Error on slpostingMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 49
+      },
+      {
+        "text": "Apr 06 2026 12:16:14",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irs060": {
+    "module": "Irish Tax",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=3 page-left=48 page-top=24 page-right=24 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "HPLJ4TCP",
+        "category": "other",
+        "length": 8
+      },
+      {
+        "text": "IR911 Error on systemMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "IR912 Error on irsnominalMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 50
+      },
+      {
+        "text": "IR913 Error on irsdfltMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 47
+      },
+      {
+        "text": "IR915 Error on irsfinalMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 48
+      },
+      {
+        "text": "IR916 Error on slpostingMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 49
+      },
+      {
+        "text": "IR060 Aborting End of year processing. Fix and rerun",
+        "category": "error_message",
+        "length": 52
+      },
+      {
+        "text": "IR061 Default A/C 30 or 31 Not setup",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "IR062 Failure to open Work File!!!!",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "IR063 Ledgers Incorrectly Coded! Aborting",
+        "category": "error_message",
+        "length": 41
+      },
+      {
+        "text": "IR064 Does not exist. Hit return, then Check & re-enter",
+        "category": "error_message",
+        "length": 55
+      },
+      {
+        "text": "is a Sub-nominal account, you must specify a Main account only",
+        "category": "column_header",
+        "length": 62
+      },
+      {
+        "text": "Apr 06 2026 12:16:15",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irs065": {
+    "module": "Irish Tax",
+    "strings": [
+      {
+        "text": "IR911 Error on systemMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "IR912 Error on irsnominalMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 50
+      },
+      {
+        "text": "IR913 Error on irsdfltMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 47
+      },
+      {
+        "text": "IR914 Error on irspostingMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 50
+      },
+      {
+        "text": "IR915 Error on irsfinalMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 48
+      },
+      {
+        "text": "IR916 Error on slpostingMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 49
+      },
+      {
+        "text": "Apr 06 2026 12:16:15",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irs070": {
+    "module": "Irish Tax",
+    "strings": [
+      {
+        "text": "IR911 Error on systemMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "IR912 Error on irsnominalMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 50
+      },
+      {
+        "text": "IR913 Error on irsdfltMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 47
+      },
+      {
+        "text": "IR914 Error on irspostingMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 50
+      },
+      {
+        "text": "IR915 Error on irsfinalMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 48
+      },
+      {
+        "text": "IR916 Error on slpostingMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 49
+      },
+      {
+        "text": "Apr 06 2026 12:16:16",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irs080": {
+    "module": "Irish Tax",
+    "strings": [
+      {
+        "text": "IR911 Error on systemMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "IR912 Error on irsnominalMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 50
+      },
+      {
+        "text": "IR913 Error on irsdfltMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 47
+      },
+      {
+        "text": "IR914 Error on irspostingMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 50
+      },
+      {
+        "text": "IR915 Error on irsfinalMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 48
+      },
+      {
+        "text": "IR916 Error on slpostingMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 49
+      },
+      {
+        "text": "IR982 Make sure that you have backed up your data",
+        "category": "error_message",
+        "length": 49
+      },
+      {
+        "text": "IR983 Clearing Nominal Ledger of totals",
+        "category": "error_message",
+        "length": 39
+      },
+      {
+        "text": "Apr 06 2026 12:16:16",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irs085": {
+    "module": "Irish Tax",
+    "strings": [
+      {
+        "text": "IR911 Error on systemMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "IR912 Error on irsnominalMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 50
+      },
+      {
+        "text": "IR913 Error on irsdfltMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 47
+      },
+      {
+        "text": "IR914 Error on irspostingMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 50
+      },
+      {
+        "text": "IR915 Error on irsfinalMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 48
+      },
+      {
+        "text": "IR916 Error on slpostingMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 49
+      },
+      {
+        "text": "Apr 06 2026 12:16:17",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irs090": {
+    "module": "Irish Tax",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=18 page-top=48 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "HPLJ4TCP",
+        "category": "other",
+        "length": 8
+      },
+      {
+        "text": "JAN  FEB MARCHAPRIL MAY  JUNEJULY  AUG SEPT  OCT  NOV  DEC",
+        "category": "column_header",
+        "length": 58
+      },
+      {
+        "text": "Note that above values are subject to rounding",
+        "category": "column_header",
+        "length": 46
+      },
+      {
+        "text": "IR911 Error on systemMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "IR912 Error on irsnominalMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 50
+      },
+      {
+        "text": "IR913 Error on irsdfltMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 47
+      },
+      {
+        "text": "IR914 Error on irspostingMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 50
+      },
+      {
+        "text": "IR915 Error on irsfinalMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 48
+      },
+      {
+        "text": "IR916 Error on slpostingMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 49
+      },
+      {
+        "text": "IR990       Does not exist..Aborting (  )",
+        "category": "error_message",
+        "length": 41
+      },
+      {
+        "text": "IR991 Error on writing work file. Reply (  )",
+        "category": "error_message",
+        "length": 44
+      },
+      {
+        "text": "Apr 06 2026 12:16:17",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "irsubp": {
+    "module": "Irish Tax",
+    "strings": [
+      {
+        "text": "Sorted-Posting-File",
+        "category": "other",
+        "length": 19
+      },
+      {
+        "text": "Apr 06 2026 12:16:17",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl000": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 11:26:35",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl010": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 11:26:35",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl015": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=3 page-left=36 page-top=24 page-right=24 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "PL111 Error On Writing Work File. Hit Return To Abort",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "PL116 Note: and hit return to continue",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "PL117 No Work File Created..No Data",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "PL120 Purchase Transactions Not Posted",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "Apr 06 2026 11:26:36",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl020": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "Receipt <<<    Account <<<    Credit Note <<<",
+        "category": "column_header",
+        "length": 45
+      },
+      {
+        "text": "PL006 Note Details & Hit Return to continue",
+        "category": "error_message",
+        "length": 43
+      },
+      {
+        "text": "PL180 Err on Invoice Rec. write :",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "PL181 Invoice To Credit Does Not Exist On ITM5",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "PL183 Invoice To Credit Has Query Flag Set",
+        "category": "error_message",
+        "length": 42
+      },
+      {
+        "text": "PL184 You Can Only Credit Invoices. Not Receipts, Credit Notes",
+        "category": "error_message",
+        "length": 62
+      },
+      {
+        "text": "PL185 Credit of Prompt Pay/Late Charge will be Automatic",
+        "category": "error_message",
+        "length": 56
+      },
+      {
+        "text": "PL190 You can only credit an invoice with the same account number",
+        "category": "error_message",
+        "length": 65
+      },
+      {
+        "text": "Apr 06 2026 11:26:36",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl025": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 11:26:37",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl030": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "Receipt <<<    Account <<<    Credit Note <<<",
+        "category": "column_header",
+        "length": 45
+      },
+      {
+        "text": "PL006 Note Details & Hit Return to continue",
+        "category": "error_message",
+        "length": 43
+      },
+      {
+        "text": "PL180 Err on Invoice Rec. Write :",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "PL181 Invoice To Credit Does Not Exist On ITM5",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "PL183 Invoice To Credit Has Query Flag Set",
+        "category": "error_message",
+        "length": 42
+      },
+      {
+        "text": "PL184 You Can Only Credit Invoices. Not Receipts, Credit Notes",
+        "category": "error_message",
+        "length": 62
+      },
+      {
+        "text": "PL186 Err on Invoice Rec. Rewrite :",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "PL188 Invoice Already Passed To Purchase Ledger!",
+        "category": "error_message",
+        "length": 48
+      },
+      {
+        "text": "PL190 You Can Only Credit An Invoice With The Same Account Number",
+        "category": "error_message",
+        "length": 65
+      },
+      {
+        "text": "Apr 06 2026 11:26:38",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl040": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "PL188 Invoice Details Already Passed To Purchase Ledger!",
+        "category": "error_message",
+        "length": 56
+      },
+      {
+        "text": "Apr 06 2026 11:26:38",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl050": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "PL120 No Transactions to proof! ...Press return for menu.",
+        "category": "error_message",
+        "length": 57
+      },
+      {
+        "text": "Unapplied Purchase Transaction Report",
+        "category": "report_title",
+        "length": 37
+      },
+      {
+        "text": "Number  ---Date--- <------------Supplier------------>    --Type--",
+        "category": "other",
+        "length": 65
+      },
+      {
+        "text": "Goods                 <---Net-->  <---Vat-->  <--Gross->",
+        "category": "other",
+        "length": 56
+      },
+      {
+        "text": "Goods    Carriage         Net         Vat       Gross  Prompt Pay",
+        "category": "column_header",
+        "length": 65
+      },
+      {
+        "text": "V.A.T. Reconciliation       Receipts       Invoices   Credit Notes",
+        "category": "column_header",
+        "length": 66
+      },
+      {
+        "text": "Apr 06 2026 11:26:39",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl055": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "PL006 Note Details & Hit Return to continue",
+        "category": "error_message",
+        "length": 43
+      },
+      {
+        "text": "PL201 Analyst records with desc, \\'Emergency Name\\' created",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "PL202 You will need to update these",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "Apr 06 2026 11:26:39",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl060": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "PL130 Error writing Open Item 5 Record",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "PL131 PE - CR SWOP: Return to continue",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "PL133 Warning Record/s missing in Purchase File",
+        "category": "error_message",
+        "length": 47
+      },
+      {
+        "text": "PL133 Warning Record/s missing in Purchase Table",
+        "category": "error_message",
+        "length": 48
+      },
+      {
+        "text": "Invoice Posting Report",
+        "category": "report_title",
+        "length": 22
+      },
+      {
+        "text": "Number     Date    <------------Supplier------------>    Type",
+        "category": "column_header",
+        "length": 61
+      },
+      {
+        "text": "Old Balance  New Balance            Net         Vat       Gross",
+        "category": "column_header",
+        "length": 63
+      },
+      {
+        "text": "--Supplier--   Invoice      Bal C/F        Applied      Cr. Note          Type",
+        "category": "column_header",
+        "length": 78
+      },
+      {
+        "text": "Apr 06 2026 11:26:40",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl070": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=3 page-left=36 page-top=24 page-right=24 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "PL009 P.A. Group Code Does Not Exist!!",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "PL010 P.A. Group Code Used As Analysis Code!!",
+        "category": "error_message",
+        "length": 45
+      },
+      {
+        "text": "PLA12 Error on analMT processing",
+        "category": "column_header",
+        "length": 32
+      },
+      {
+        "text": "PLA14 Error on valueMT processing",
+        "category": "column_header",
+        "length": 33
+      },
+      {
+        "text": "Product Analysis Codes",
+        "category": "report_title",
+        "length": 22
+      },
+      {
+        "text": "Code    GL.No.      <-----Description------>   Print",
+        "category": "other",
+        "length": 52
+      },
+      {
+        "text": "Apr 06 2026 11:26:40",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl080": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "PL116 Note: and hit return to continue",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "PL119 Purchase Transactions Not Posted",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "PL121 Invoices Not Posted; Payment Entry Not Allowed",
+        "category": "error_message",
+        "length": 52
+      },
+      {
+        "text": "Apr 06 2026 11:26:41",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl085": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "PL140 Not Yet Supporting Corrections",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "PL141 Amount Approp Or Deduct Amt Not Zero",
+        "category": "error_message",
+        "length": 42
+      },
+      {
+        "text": "PL142 No Payments To Correct/Proof/Post",
+        "category": "error_message",
+        "length": 39
+      },
+      {
+        "text": "Apr 06 2026 11:26:41",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl090": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "PL116 Note: and hit return to continue",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "PL142 No Payments To Correct/Proof/Post",
+        "category": "error_message",
+        "length": 39
+      },
+      {
+        "text": "PL143 System Error - OTM5 and OTMS not the same -",
+        "category": "error_message",
+        "length": 49
+      },
+      {
+        "text": "Apr 06 2026 11:26:42",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl095": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "Payment and Journal Proof Report",
+        "category": "report_title",
+        "length": 32
+      },
+      {
+        "text": "Batch  TP Pay Date <-------------Supplier------------->",
+        "category": "column_header",
+        "length": 55
+      },
+      {
+        "text": "Value    Approp.  Ded\\'N    <--------Payment Appropriation--------->",
+        "category": "other",
+        "length": 68
+      },
+      {
+        "text": "A/C               Name",
+        "category": "field_label",
+        "length": 22
+      },
+      {
+        "text": "Folio     Date      Approp.     Balance",
+        "category": "report_title",
+        "length": 39
+      },
+      {
+        "text": "Apr 06 2026 11:26:42",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl100": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "Cash Posting Report",
+        "category": "report_title",
+        "length": 19
+      },
+      {
+        "text": "Number   ---Date--- <-----------Supplier------------>  --Type--",
+        "category": "other",
+        "length": 63
+      },
+      {
+        "text": "Old Balance    New Balance    Payment   Deduction   Apportioned",
+        "category": "column_header",
+        "length": 63
+      },
+      {
+        "text": "Apr 06 2026 11:26:43",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl115": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "PL151 Purchase Transactions Not Posted",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "Apr 06 2026 11:26:43",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl120": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "PL151 Purchase Transactions Not Posted",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "PL152 Payments Proofed Not Posted",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "PL153 No Open invoice records present",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "Supplier              Name                 Telephone     Folio      Date       Current         30         60    90 & over   Payments",
+        "category": "column_header",
+        "length": 132
+      },
+      {
+        "text": "Total       Current         30           60       90 & over",
+        "category": "column_header",
+        "length": 59
+      },
+      {
+        "text": "Apr 06 2026 11:26:43",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl130": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "PL160 Error reading value records -",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "PL161 No data, nothing to do - exiting",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "Purchase  Analysis",
+        "category": "report_title",
+        "length": 18
+      },
+      {
+        "text": "Analysis  Type    <-----Description------>   <------",
+        "category": "report_title",
+        "length": 52
+      },
+      {
+        "text": "-Transactions------->   <----------------A",
+        "category": "other",
+        "length": 42
+      },
+      {
+        "text": "mount----------------->  % Period Mvmt",
+        "category": "other",
+        "length": 38
+      },
+      {
+        "text": "Code",
+        "category": "field_label",
+        "length": 4
+      },
+      {
+        "text": "Current   Previous   Y. to D      Current      Previous     Year to Date  Trans. Amount",
+        "category": "column_header",
+        "length": 87
+      },
+      {
+        "text": "Apr 06 2026 11:26:44",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl140": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "PL161 No data, nothing to do - exiting",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "Purchase Ledger Day Book",
+        "category": "other",
+        "length": 24
+      },
+      {
+        "text": "Number  ---Date--- <------------Supplier------------>",
+        "category": "other",
+        "length": 53
+      },
+      {
+        "text": "<---Net-->  <---Vat-->  <--Gross->       Prompt Pay",
+        "category": "other",
+        "length": 51
+      },
+      {
+        "text": "Goods     Carriage          Net          Vat        Gross   Prompt Pay",
+        "category": "column_header",
+        "length": 70
+      },
+      {
+        "text": "Apr 06 2026 11:26:44",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl160": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 11:26:45",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl165": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 11:26:45",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl170": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "Purchase Ledger Turnover Report",
+        "category": "report_title",
+        "length": 31
+      },
+      {
+        "text": "Credit Terms  <------------- T u r n o v e r ------------> <--Purchases-->  <--Date of Last-->",
+        "category": "column_header",
+        "length": 94
+      },
+      {
+        "text": "Acct No          Name",
+        "category": "field_label",
+        "length": 21
+      },
+      {
+        "text": "Days   Limit  Mvmt Average   Qtr 1   Qtr 2   Qtr 3   Qtr 4 Current    Last  Invoice    Payment",
+        "category": "column_header",
+        "length": 94
+      },
+      {
+        "text": "Enter characters in positions to match",
+        "category": "column_header",
+        "length": 38
+      },
+      {
+        "text": "Enter number of invoices & operator",
+        "category": "column_header",
+        "length": 35
+      },
+      {
+        "text": "Apr 06 2026 11:26:46",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl180": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 11:26:46",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl190": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "Purchase Ledger Dump",
+        "category": "field_label",
+        "length": 20
+      },
+      {
+        "text": "Enter characters in positions to match",
+        "category": "column_header",
+        "length": 38
+      },
+      {
+        "text": "Enter number of invoices & operator",
+        "category": "column_header",
+        "length": 35
+      },
+      {
+        "text": "Apr 06 2026 11:26:47",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl800": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 11:26:47",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl900": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 11:26:48",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl910": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "PL901 PE 910-01 LOGIC: Note and hit return",
+        "category": "error_message",
+        "length": 42
+      },
+      {
+        "text": "Number   Supplier",
+        "category": "field_label",
+        "length": 17
+      },
+      {
+        "text": "Folio M    Date     Invoice      Current       30 +        60 +        90 +       Total to Pay",
+        "category": "column_header",
+        "length": 94
+      },
+      {
+        "text": "Total",
+        "category": "field_label",
+        "length": 5
+      },
+      {
+        "text": "Apr 06 2026 11:26:48",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl920": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 11:26:49",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl930": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "Payments Due Proof Report",
+        "category": "report_title",
+        "length": 25
+      },
+      {
+        "text": "Folio M    Date     Invoice      Current       30 +        60 +        90 +       Total to Pay",
+        "category": "column_header",
+        "length": 94
+      },
+      {
+        "text": "Total",
+        "category": "field_label",
+        "length": 5
+      },
+      {
+        "text": "Apr 06 2026 11:26:49",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl940": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "PL903 No data to process. Hit return",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "Apr 06 2026 11:26:50",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl950": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=3 page-left=36 page-top=24 page-right=24 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "PL904 PE 950-01 Logic: Hit return to continue",
+        "category": "error_message",
+        "length": 45
+      },
+      {
+        "text": "PL905 PE 950-02 Logic: Hit return to continue",
+        "category": "error_message",
+        "length": 45
+      },
+      {
+        "text": "B2B / Cheque Register",
+        "category": "file_path",
+        "length": 21
+      },
+      {
+        "text": "Cheque Nos     <------------ Payee ------------->      <--Value-->",
+        "category": "column_header",
+        "length": 66
+      },
+      {
+        "text": "Apr 06 2026 11:26:50",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "pl960": {
+    "module": "Purchase Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "Apr 06 2026 11:26:51",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sales": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY010 Terminal program not set to length => 24",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "SY011 Error on systemMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "SY013 Terminal program not set to Columns => 80",
+        "category": "error_message",
+        "length": 47
+      },
+      {
+        "text": "Apr 06 2026 12:15:43",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl000": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:44",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl010": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:44",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl020": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=3 page-left=36 page-top=24 page-right=24 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "SL111 Error On Writing Work File. Hit Return To Abort",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SL116 Note: and hit return to continue",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SL117 No Work File Created..No Data",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "SL119 Sales Transactions Not Posted",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "Work-File",
+        "category": "other",
+        "length": 9
+      },
+      {
+        "text": "Apr 06 2026 12:15:45",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl050": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "SL120 No Transactions to proof! ...Press return for menu.",
+        "category": "error_message",
+        "length": 57
+      },
+      {
+        "text": "SL121 Sales Ledger file not found .. Press return for menu.",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "Unapplied Sales Transaction Report",
+        "category": "report_title",
+        "length": 34
+      },
+      {
+        "text": "Number ---Date--- <------------Customer------------>  --Type--",
+        "category": "other",
+        "length": 62
+      },
+      {
+        "text": "Goods   Anal Vat      <---Net-->  <---Vat-->  <--Gross->",
+        "category": "column_header",
+        "length": 56
+      },
+      {
+        "text": "Goods    Discount  Prompt Pay    Carriage         Net         Vat       Gross",
+        "category": "column_header",
+        "length": 77
+      },
+      {
+        "text": "V.A.T. Reconciliation       Receipts       Invoices   Credit Notes    Proformas",
+        "category": "column_header",
+        "length": 79
+      },
+      {
+        "text": "Apr 06 2026 12:15:46",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl055": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "SL121 Error writing to Open Item 2 File",
+        "category": "error_message",
+        "length": 39
+      },
+      {
+        "text": "SL122 Unprinted Invoices Exist. Correct & Run Again",
+        "category": "error_message",
+        "length": 51
+      },
+      {
+        "text": "Apr 06 2026 12:15:46",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl060": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "SL130 Error writing Open Item 3 Record",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SL131 PE - CR SWOP: Return to continue",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SL133 Warning Record/s missing in Sales File",
+        "category": "error_message",
+        "length": 44
+      },
+      {
+        "text": "SL133 Warning Record/s missing in Sales Table",
+        "category": "error_message",
+        "length": 45
+      },
+      {
+        "text": "Invoice Posting Report",
+        "category": "report_title",
+        "length": 22
+      },
+      {
+        "text": "Number     Date    <------------Customer------------>   Type",
+        "category": "column_header",
+        "length": 60
+      },
+      {
+        "text": "Old Balance  New Balance   Dedn     Net         Vat       Gross",
+        "category": "column_header",
+        "length": 63
+      },
+      {
+        "text": "--Customer--   Invoice      Bal C/F        Applied      Cr. Note          Type",
+        "category": "column_header",
+        "length": 78
+      },
+      {
+        "text": "Apr 06 2026 12:15:47",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl070": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=3 page-left=36 page-top=24 page-right=24 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "SL009 P.A. Group Code Does Not Exist",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "SL010 P.A. Group Code Used As Analysis Code",
+        "category": "error_message",
+        "length": 43
+      },
+      {
+        "text": "Product Analysis Codes",
+        "category": "report_title",
+        "length": 22
+      },
+      {
+        "text": "Code    Gl.Nos.      <-----Description------>   Print",
+        "category": "other",
+        "length": 53
+      },
+      {
+        "text": "Apr 06 2026 12:15:47",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl080": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "SL116 Note: and hit return to continue",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SL119 Sales Transactions Not Posted",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "SL121 Invoices Not Posted; Payment Entry Not Allowed",
+        "category": "error_message",
+        "length": 52
+      },
+      {
+        "text": "Apr 06 2026 12:15:48",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl085": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "SL140 Not Yet Supporting Corrections",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "SL141 Amount Approp Or Deduct Amt Not Zero",
+        "category": "error_message",
+        "length": 42
+      },
+      {
+        "text": "SL142 No Payments To Correct/Proof/Post",
+        "category": "error_message",
+        "length": 39
+      },
+      {
+        "text": "Apr 06 2026 12:15:48",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl090": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "SL116 Note: and hit return to continue",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SL142 No Payments To Correct/Proof/Post",
+        "category": "error_message",
+        "length": 39
+      },
+      {
+        "text": "SL143 System Error - OTM3 and OTMS not the same -",
+        "category": "error_message",
+        "length": 49
+      },
+      {
+        "text": "Apr 06 2026 12:15:49",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl095": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "Payment And Journal Proof Report",
+        "category": "report_title",
+        "length": 32
+      },
+      {
+        "text": "Batch  Tp  Pay Date  <-------------Customer------------->",
+        "category": "column_header",
+        "length": 57
+      },
+      {
+        "text": "Value    Approp.    Ded\\'n    <--------Payment Appropriation--------->",
+        "category": "other",
+        "length": 70
+      },
+      {
+        "text": "A/C               Name",
+        "category": "field_label",
+        "length": 22
+      },
+      {
+        "text": "Invoice   Date      Approp.     Balance",
+        "category": "report_title",
+        "length": 39
+      },
+      {
+        "text": "Apr 06 2026 12:15:49",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl100": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "Cash Posting Report",
+        "category": "report_title",
+        "length": 19
+      },
+      {
+        "text": "Number   ---Date--  <------------Customer------------>  --Type--",
+        "category": "other",
+        "length": 64
+      },
+      {
+        "text": "Old Balance    New Balance    Payment   Deduction   Apportioned",
+        "category": "column_header",
+        "length": 63
+      },
+      {
+        "text": "Apr 06 2026 12:15:50",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl110": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=3 page-left=36 page-top=24 page-right=24 sides=one-sided cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 108
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "SL150 Re-align statement to top of form",
+        "category": "error_message",
+        "length": 39
+      },
+      {
+        "text": "SL151 Sales Transactions Not Posted",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "PLEASE RETURN A COPY OF STATEMENT WITH YOUR PAYMENT",
+        "category": "column_header",
+        "length": 51
+      },
+      {
+        "text": "Apr 06 2026 12:15:50",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl115": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "SL151 Sales Transactions Not Posted",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "Apr 06 2026 12:15:51",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl120": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "SL151 Sales Transactions Not Posted",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "SL152 Payments Proofed Not Posted",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "SL153 No Open invoice records present",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "Aged Debtors Report",
+        "category": "report_title",
+        "length": 19
+      },
+      {
+        "text": "Customer  Name                           Telephone     Invoice     Date       Current         30         60    90 & Over   Payments",
+        "category": "column_header",
+        "length": 131
+      },
+      {
+        "text": "Total       Current         30           60       90 & Over",
+        "category": "column_header",
+        "length": 59
+      },
+      {
+        "text": "Apr 06 2026 12:15:51",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl130": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "SL160 Error reading value records -",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "SL161 No data, nothing to do - exiting",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "Sales  Analysis",
+        "category": "report_title",
+        "length": 15
+      },
+      {
+        "text": "Analysis  Type    <-----Description------>   <------",
+        "category": "report_title",
+        "length": 52
+      },
+      {
+        "text": "-Transactions------->   <----------------A",
+        "category": "other",
+        "length": 42
+      },
+      {
+        "text": "mount----------------->  % Period Mvmt",
+        "category": "other",
+        "length": 38
+      },
+      {
+        "text": "Code",
+        "category": "field_label",
+        "length": 4
+      },
+      {
+        "text": "Current   Previous   Y. to D      Current      Previous    Year To Date  Trans. Amount",
+        "category": "column_header",
+        "length": 86
+      },
+      {
+        "text": "Apr 06 2026 12:15:52",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl140": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "SL161 No data, nothing to do - exiting",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "Day Book",
+        "category": "other",
+        "length": 8
+      },
+      {
+        "text": "Number   ---Date--- <------------Customer------------>",
+        "category": "other",
+        "length": 54
+      },
+      {
+        "text": "<---Net-->  <---Vat-->  <--Gross->",
+        "category": "field_label",
+        "length": 34
+      },
+      {
+        "text": "Goods     Discount   Prompt Pay     Carriage          Net          Vat        Gross",
+        "category": "column_header",
+        "length": 83
+      },
+      {
+        "text": "Apr 06 2026 12:15:52",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl160": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:53",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl165": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:53",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl170": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:54",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl180": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:54",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl190": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "SL120 Sales Transactions Not Posted",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "Apr 06 2026 12:15:55",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl200": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=3 page-left=36 page-top=24 page-right=24 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "Apr 06 2026 12:15:56",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl800": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:56",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl810": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "SL006 Note Details & Hit Return to continue",
+        "category": "error_message",
+        "length": 43
+      },
+      {
+        "text": "SL180 Err on Autogen Rec. write :",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "SL187 Autogen Record not found on file",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SL190 Error on Writing Audit record",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "SL191 Error on Stock rec. Rewrite",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "Apr 06 2026 12:15:56",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl820": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "SL120 No Autogen Transactions to report! .. Press return for menu.",
+        "category": "error_message",
+        "length": 66
+      },
+      {
+        "text": "SL121 Sales Ledger file not found .. Press return for menu.",
+        "category": "error_message",
+        "length": 59
+      },
+      {
+        "text": "Sales Autogen Report",
+        "category": "report_title",
+        "length": 20
+      },
+      {
+        "text": "Invoice  ---Date--- <------------Customer------------>  --Type--",
+        "category": "other",
+        "length": 64
+      },
+      {
+        "text": "Goods   Anal Vat      <---Net-->  <---Vat-->  <--Gross->",
+        "category": "column_header",
+        "length": 56
+      },
+      {
+        "text": "Goods    Discount  Prompt Pay    Carriage         Net         Vat       Gross",
+        "category": "column_header",
+        "length": 77
+      },
+      {
+        "text": "V.A.T. Reconciliation       Receipts       Invoices   Credit Notes   Proformas",
+        "category": "column_header",
+        "length": 78
+      },
+      {
+        "text": "Apr 06 2026 12:15:57",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl830": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "SL198 Failure to Rewrite Autogen record",
+        "category": "error_message",
+        "length": 39
+      },
+      {
+        "text": "SL199 Failure to Delete Autogen record",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SL200 Failure to Write Invoice record -",
+        "category": "error_message",
+        "length": 39
+      },
+      {
+        "text": "SL201 There has been failures writing Invoices",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "Apr 06 2026 12:15:58",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl900": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:15:58",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl910": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "Receipt <<<    Account <<<    Credit Note <<<Pro-Forma <<<",
+        "category": "column_header",
+        "length": 58
+      },
+      {
+        "text": "SL006 Note Details & Hit Return to continue",
+        "category": "error_message",
+        "length": 43
+      },
+      {
+        "text": "SL180 Err on Invoice Rec. write :",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "SL181 Invoice To Credit Does Not Exist On OTM3",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "SL183 Invoice To Credit Has Query Flag Set",
+        "category": "error_message",
+        "length": 42
+      },
+      {
+        "text": "SL184 You Can Only Credit Invoices. Not Receipts, Credit Notes Or Proformas",
+        "category": "error_message",
+        "length": 75
+      },
+      {
+        "text": "SL185 Credit of Prompt Pay/Late Charge will be Automatic",
+        "category": "error_message",
+        "length": 56
+      },
+      {
+        "text": "SL190 Error on Writing Audit record",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "SL191 Error on Stock rec. Rewrite",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "SL193 You Can Only Credit An Invoice With The Same Account Number",
+        "category": "error_message",
+        "length": 65
+      },
+      {
+        "text": "SL201 Customer BO (Back Order) Not Set",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SL202 Creating BO rec & Changed Qty to held on Invoice",
+        "category": "error_message",
+        "length": 54
+      },
+      {
+        "text": "SL205 Using Stock Held for quantity order",
+        "category": "error_message",
+        "length": 41
+      },
+      {
+        "text": "SL206 Computation overflow - Qty or cost too large",
+        "category": "error_message",
+        "length": 50
+      },
+      {
+        "text": "SL207 BO Table Exceeded - Increase and recompile sl910",
+        "category": "error_message",
+        "length": 54
+      },
+      {
+        "text": "SL208 Aborting BO Invoice build processing",
+        "category": "error_message",
+        "length": 42
+      },
+      {
+        "text": "SL209 BO Price not same as Stock-Price",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "SL210 Price to use ? B (BO) or S (Stock) -",
+        "category": "error_message",
+        "length": 42
+      },
+      {
+        "text": "SL211 No such Customer - BO entry ignored",
+        "category": "error_message",
+        "length": 41
+      },
+      {
+        "text": "SL212 WARNING BO records for customer are deleted",
+        "category": "error_message",
+        "length": 49
+      },
+      {
+        "text": "SL213 BO Item Table Exceeded - Increase & recompile sl910",
+        "category": "error_message",
+        "length": 57
+      },
+      {
+        "text": "Process Back Orders as there are nnn to Invoice ? [ ]",
+        "category": "column_header",
+        "length": 53
+      },
+      {
+        "text": "Would you like to see a list of BO items ? [ ]",
+        "category": "column_header",
+        "length": 46
+      },
+      {
+        "text": "There are nnn / nnn items that need to be processed in DATE order",
+        "category": "column_header",
+        "length": 65
+      },
+      {
+        "text": "Do you wish to force processing in Customer / item order Only (Y/N) ?",
+        "category": "column_header",
+        "length": 69
+      },
+      {
+        "text": "SL218 BO Invoiced table exceeded - Increase and recompile sl910",
+        "category": "error_message",
+        "length": 63
+      },
+      {
+        "text": "SL219 Delete failed for BO Record -",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "SL220 Quantity zero - Select D = Delete BO Rec, or S = Skip this time [ ]",
+        "category": "error_message",
+        "length": 73
+      },
+      {
+        "text": "SL221 Entering D, will delete the BO record so check you want this",
+        "category": "error_message",
+        "length": 66
+      },
+      {
+        "text": "BO-Stk-Itm-File",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "Apr 06 2026 12:15:59",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl920": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "Receipt <<<    Account <<<    Credit Note <<<Pro-Forma <<<",
+        "category": "column_header",
+        "length": 58
+      },
+      {
+        "text": "SL006 Note Details & Hit Return to continue",
+        "category": "error_message",
+        "length": 43
+      },
+      {
+        "text": "SL180 Err on Invoice Rec. Write :",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "SL181 Invoice To Credit Does Not Exist On OTM5",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "SL183 Invoice To Credit Has Query Flag Set",
+        "category": "error_message",
+        "length": 42
+      },
+      {
+        "text": "SL184 You Can Only Credit Invoices. Not Receipts, Credit Notes Or Proformas",
+        "category": "error_message",
+        "length": 75
+      },
+      {
+        "text": "SL185 Credit of Prompt Pay/Late Charge will be Automatic",
+        "category": "error_message",
+        "length": 56
+      },
+      {
+        "text": "SL190 Error on Writing Audit record",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "SL191 Error on Stock rec. Rewrite",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "SL192 Err on Invoice rec. Rewrite :",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "SL193 You Can Only Credit An Invoice With The Same Account Number",
+        "category": "error_message",
+        "length": 65
+      },
+      {
+        "text": "SL195 Invoice Details Already Passed To Sales Ledger",
+        "category": "error_message",
+        "length": 52
+      },
+      {
+        "text": "Apr 06 2026 12:15:59",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl930": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=3 page-left=21 page-top=24 page-right=10 sides=one-sided fit-to-page cpi=12 lpi=6\\' -P",
+        "category": "print_command",
+        "length": 120
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "SL200 Re-Align Invoice To Top Of Form",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "SL201 Error creating Email file -",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "Email-Print-File",
+        "category": "field_label",
+        "length": 16
+      },
+      {
+        "text": "FILE:",
+        "category": "other",
+        "length": 5
+      },
+      {
+        "text": "Apr 06 2026 12:16:00",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl940": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "SL006 Note Details & Hit Return to continue",
+        "category": "error_message",
+        "length": 43
+      },
+      {
+        "text": "SL190 Error on Writing Audit record",
+        "category": "error_message",
+        "length": 35
+      },
+      {
+        "text": "SL191 Error on Stock rec. Rewrite",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "SL195 Invoice Details Already Passed To Sales Ledger",
+        "category": "error_message",
+        "length": 52
+      },
+      {
+        "text": "SL196 Invoice File does Not yet Exist",
+        "category": "error_message",
+        "length": 37
+      },
+      {
+        "text": "Apr 06 2026 12:16:00",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl950": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=3 page-left=21 page-top=24 page-right=10 sides=one-sided fit-to-page cpi=12 lpi=6\\' -P",
+        "category": "print_command",
+        "length": 120
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "Item Description",
+        "category": "field_label",
+        "length": 16
+      },
+      {
+        "text": "Apr 06 2026 12:16:01",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "sl960": {
+    "module": "Sales Ledger",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:16:01",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "st000": {
+    "module": "Stock Control",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:16:18",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "st010": {
+    "module": "Stock Control",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:16:19",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "st020": {
+    "module": "Stock Control",
+    "strings": [
+      {
+        "text": "lpr -r -o \\'orientation-requested=4 page-left=21 page-top=24 page-right=10 sides=two-sided-long-edge cpi=12 lpi=8\\' -P",
+        "category": "print_command",
+        "length": 118
+      },
+      {
+        "text": "Smart_Tank_7300",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "Stock Addition Report",
+        "category": "report_title",
+        "length": 21
+      },
+      {
+        "text": "Stock Number  Description                         Qty",
+        "category": "column_header",
+        "length": 53
+      },
+      {
+        "text": "Order Date    Date Due     Order Status",
+        "category": "column_header",
+        "length": 39
+      },
+      {
+        "text": "ST000 Error on Writing to Stock Rec.",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "ST002 Error on Writing to Audit File",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "ST011 Error on stockMT processing",
+        "category": "error_message",
+        "length": 33
+      },
+      {
+        "text": "ST203 Abbreviated Stock number not present",
+        "category": "error_message",
+        "length": 42
+      },
+      {
+        "text": "ST204 Quantity cannot equal or exceed 999,999",
+        "category": "error_message",
+        "length": 45
+      },
+      {
+        "text": "ST205 Quantity in Stock cannot exceed 999,999",
+        "category": "error_message",
+        "length": 45
+      },
+      {
+        "text": "ST206 Quantity in Stock cannot be less than zero",
+        "category": "error_message",
+        "length": 48
+      },
+      {
+        "text": "ST207 Quantity can only end with space or -",
+        "category": "error_message",
+        "length": 43
+      },
+      {
+        "text": "ST208 CAUTION: Stock quantity will be zero",
+        "category": "error_message",
+        "length": 42
+      },
+      {
+        "text": "ST209 Stock Value set to Minimum. (Zero)",
+        "category": "error_message",
+        "length": 40
+      },
+      {
+        "text": "ST210 Current Deductions at Zero or < 0",
+        "category": "error_message",
+        "length": 39
+      },
+      {
+        "text": "ST211 To Date Deductions at Zero or < 0",
+        "category": "error_message",
+        "length": 39
+      },
+      {
+        "text": "ST212 Stock Value set to Maximum. (99,999,999.99)",
+        "category": "error_message",
+        "length": 49
+      },
+      {
+        "text": "ST215 Current Additions at Zero or < 0",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "ST216 To Date Additions at Zero or < 0",
+        "category": "error_message",
+        "length": 38
+      },
+      {
+        "text": "ST218 Services only product so only quantity accepted",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "BO-Stk-Itm-File",
+        "category": "other",
+        "length": 15
+      },
+      {
+        "text": "Apr 06 2026 12:16:19",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "st030": {
+    "module": "Stock Control",
+    "strings": [
+      {
+        "text": "Apr 06 2026 12:16:20",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "st040": {
+    "module": "Stock Control",
+    "strings": [
+      {
+        "text": "ST000 Error on Writing to Stock Rec.",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "Apr 06 2026 12:16:21",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "st050": {
+    "module": "Stock Control",
+    "strings": [
+      {
+        "text": "ST000 Error on Writing to Stock Rec.",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "ST505 Error: Length of Stock File not same as Temp File",
+        "category": "error_message",
+        "length": 55
+      },
+      {
+        "text": "ST507 Cobol Files not used, only RDB - Aborting",
+        "category": "error_message",
+        "length": 47
+      },
+      {
+        "text": "Temp-Stock-File",
+        "category": "field_label",
+        "length": 15
+      },
+      {
+        "text": "Apr 06 2026 12:16:21",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "st060": {
+    "module": "Stock Control",
+    "strings": [
+      {
+        "text": "ST000 Error on Writing to Stock Rec.",
+        "category": "error_message",
+        "length": 36
+      },
+      {
+        "text": "ST601 Error on Open/Reading Import File -",
+        "category": "error_message",
+        "length": 41
+      },
+      {
+        "text": "ST604 Note error and hit return to quit",
+        "category": "error_message",
+        "length": 39
+      },
+      {
+        "text": "Apr 06 2026 12:16:22",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "stock": {
+    "module": "Stock Control",
+    "strings": [
+      {
+        "text": "SY006 Program Arguments limited to two and you have specified",
+        "category": "error_message",
+        "length": 61
+      },
+      {
+        "text": "SY007 Program arguments incorrect:",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY009 Environment variables not yet set up : ABORTING",
+        "category": "error_message",
+        "length": 53
+      },
+      {
+        "text": "SY010 Terminal program not set to length => 24",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "SY011 Error on systemMT processing, Fs-reply =",
+        "category": "error_message",
+        "length": 46
+      },
+      {
+        "text": "SY012 Do not know that extra param",
+        "category": "error_message",
+        "length": 34
+      },
+      {
+        "text": "SY013 Terminal program not set to Columns => 80",
+        "category": "error_message",
+        "length": 47
+      },
+      {
+        "text": "Apr 06 2026 12:16:22",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  },
+  "stockconvert2": {
+    "module": "Stock Control",
+    "strings": [
+      {
+        "text": "Old-Stock-File",
+        "category": "field_label",
+        "length": 14
+      },
+      {
+        "text": "Temp-Stock-File",
+        "category": "field_label",
+        "length": 15
+      },
+      {
+        "text": "Stock-File",
+        "category": "field_label",
+        "length": 10
+      },
+      {
+        "text": "Apr 06 2026 12:16:23",
+        "category": "other",
+        "length": 20
+      }
+    ]
+  }
+}

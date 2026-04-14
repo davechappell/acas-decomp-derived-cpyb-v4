@@ -1,0 +1,5565 @@
+{
+  "ACAS-Sysout": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "fatal_error": 5,
+      "close": 4,
+      "move": 4,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "open": 3,
+      "write": 3,
+      "check_version": 2
+    }
+  },
+  "ACAS": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "maps04"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 21,
+      "move": 5,
+      "display_field": 5,
+      "set_environment": 4,
+      "accept_field": 4,
+      "screen_line_col": 3,
+      "cmp_numdisp": 3,
+      "get_environment": 3
+    }
+  },
+  "acas-get-params": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "fatal_error": 5,
+      "unstring_delimited": 4,
+      "get_global_ptr": 3,
+      "close": 3,
+      "cmp_numdisp": 3,
+      "unstring_into": 3,
+      "check_version": 2,
+      "file_free": 2
+    }
+  },
+  "acas-test-takeon-1": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "acas012",
+      "maps04",
+      "maps09"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 8,
+      "display_field": 5,
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas-test-takeon-2": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "acas022",
+      "maps04",
+      "maps09"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 8,
+      "display_field": 5,
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas000": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "dfltMT",
+      "fhlogger",
+      "finalMT",
+      "sys4MT",
+      "systemMT"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 14,
+      "resolve_cobol": 6,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas004": {
+    "module": "Common/Shared",
+    "data_files": [
+      "slautogen",
+      "invoice"
+    ],
+    "calls_to": [
+      "fhlogger",
+      "slautogenMT"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 11,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas005": {
+    "module": "Common/Shared",
+    "data_files": [
+      "ledger",
+      "ledger"
+    ],
+    "calls_to": [
+      "fhlogger",
+      "nominalMT"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 11,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas006": {
+    "module": "Common/Shared",
+    "data_files": [
+      "posting",
+      "posting"
+    ],
+    "calls_to": [
+      "fhlogger",
+      "glpostingMT"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 16,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas007": {
+    "module": "Common/Shared",
+    "data_files": [
+      "batch",
+      "batch"
+    ],
+    "calls_to": [
+      "fhlogger",
+      "glbatchMT"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 16,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas008": {
+    "module": "Common/Shared",
+    "data_files": [
+      "irspost",
+      "irspost"
+    ],
+    "calls_to": [
+      "fhlogger",
+      "slpostingMT"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 17,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "resolve_cobol": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas010": {
+    "module": "Common/Shared",
+    "data_files": [
+      "staudit",
+      "staudit"
+    ],
+    "calls_to": [
+      "auditMT",
+      "fhlogger"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 16,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas011": {
+    "module": "Common/Shared",
+    "data_files": [
+      "stockctl",
+      "stockctl"
+    ],
+    "calls_to": [
+      "fhlogger",
+      "stockMT"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 13,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "resolve_cobol": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas012": {
+    "module": "Common/Shared",
+    "data_files": [
+      "salesled",
+      "salesled"
+    ],
+    "calls_to": [
+      "fhlogger",
+      "salesMT"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 11,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas013": {
+    "module": "Common/Shared",
+    "data_files": [
+      "value",
+      "value"
+    ],
+    "calls_to": [
+      "fhlogger",
+      "valueMT"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 13,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas014": {
+    "module": "Common/Shared",
+    "data_files": [
+      "delivery",
+      "delivery"
+    ],
+    "calls_to": [
+      "deliveryMT",
+      "fhlogger"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 16,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas015": {
+    "module": "Common/Shared",
+    "data_files": [
+      "analysis",
+      "analysis"
+    ],
+    "calls_to": [
+      "analMT",
+      "fhlogger"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 11,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas016": {
+    "module": "Common/Shared",
+    "data_files": [
+      "invoice",
+      "invoice"
+    ],
+    "calls_to": [
+      "fhlogger",
+      "slinvoiceMT"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 11,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas017": {
+    "module": "Common/Shared",
+    "data_files": [
+      "delinvno",
+      "delinvno"
+    ],
+    "calls_to": [
+      "fhlogger",
+      "sldelinvnosMT"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 16,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas019": {
+    "module": "Common/Shared",
+    "data_files": [
+      "openitm5",
+      "openitm5"
+    ],
+    "calls_to": [
+      "fhlogger",
+      "otm3MT"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 11,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas022": {
+    "module": "Common/Shared",
+    "data_files": [
+      "purchled",
+      "purchled"
+    ],
+    "calls_to": [
+      "fhlogger",
+      "purchMT"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 11,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas023": {
+    "module": "Common/Shared",
+    "data_files": [
+      "delinvno",
+      "delinvno"
+    ],
+    "calls_to": [
+      "delfolioMT",
+      "fhlogger"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 16,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas026": {
+    "module": "Common/Shared",
+    "data_files": [
+      "invoice",
+      "invoice"
+    ],
+    "calls_to": [
+      "fhlogger",
+      "plinvoiceMT"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 11,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas029": {
+    "module": "Common/Shared",
+    "data_files": [
+      "openitm5",
+      "openitm5"
+    ],
+    "calls_to": [
+      "fhlogger",
+      "otm5MT"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 11,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas030": {
+    "module": "Common/Shared",
+    "data_files": [
+      "slautogen",
+      "invoice"
+    ],
+    "calls_to": [
+      "fhlogger",
+      "plautogenMT"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 11,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acas032": {
+    "module": "Common/Shared",
+    "data_files": [
+      "pay",
+      "pay"
+    ],
+    "calls_to": [
+      "fhlogger",
+      "paymentsMT"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 13,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acasconvert1": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "display": 11,
+      "close": 9,
+      "stop_run": 7,
+      "fatal_error": 5,
+      "accept": 5,
+      "display_field": 5,
+      "cmp_numdisp": 4,
+      "file_free": 3
+    }
+  },
+  "acasconvert3": {
+    "module": "Common/Shared",
+    "data_files": [
+      "invoice",
+      "invoice",
+      "invoice",
+      "invoice"
+    ],
+    "calls_to": [],
+    "runtime_profile": {
+      "set_packed_zero": 23,
+      "display": 11,
+      "close": 10,
+      "stop_run": 6,
+      "fatal_error": 5,
+      "accept": 5,
+      "cmp_numdisp": 5,
+      "move": 4
+    }
+  },
+  "acasirsub1": {
+    "module": "Common/Shared",
+    "data_files": [
+      "ledger",
+      "ledger"
+    ],
+    "calls_to": [
+      "fhlogger",
+      "irsnominalMT"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 16,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acasirsub3": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [
+      "fhlogger",
+      "irsdfltMT"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 10,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acasirsub4": {
+    "module": "Common/Shared",
+    "data_files": [
+      "posting",
+      "posting"
+    ],
+    "calls_to": [
+      "fhlogger",
+      "irspostingMT"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 16,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "acasirsub5": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [
+      "fhlogger",
+      "irsfinalMT"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 10,
+      "string_delimited": 6,
+      "string_append": 6,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "resolve_cobol": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "analLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas015",
+      "acas__get__params"
+    ],
+    "runtime_profile": {
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "analMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "decimal_add": 1,
+      "decimal_alloc": 1,
+      "decimal_get_field": 1
+    }
+  },
+  "analRES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "analysis",
+      "analysis",
+      "analysis",
+      "analysis"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "analUNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "analysis",
+      "analysis",
+      "analysis",
+      "analysis"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "auditLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas010",
+      "acas__get__params"
+    ],
+    "runtime_profile": {
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "auditLD2": {
+    "module": "Common/Shared",
+    "data_files": [
+      "staudit",
+      "staudit",
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas010",
+      "fhlogger"
+    ],
+    "runtime_profile": {
+      "get_environment": 4,
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "auditMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "display_field": 1,
+      "fatal_error": 1,
+      "intr_trim": 1
+    }
+  },
+  "auditRES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "staudit",
+      "staudit"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "auditUNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "staudit",
+      "staudit"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "cbl_oc_dump": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "cmp": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2,
+      "decimal_clear": 2,
+      "module_global_enter": 2,
+      "set_cancel": 2
+    }
+  },
+  "cobdump": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "move": 4,
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2,
+      "module_global_enter": 2,
+      "set_cancel": 2,
+      "intr_length": 2
+    }
+  },
+  "delfolioLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas023",
+      "acas__get__params"
+    ],
+    "runtime_profile": {
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "delfolioMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "display_field": 1,
+      "fatal_error": 1,
+      "intr_trim": 1
+    }
+  },
+  "delfolioRES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "delinvno",
+      "delinvno",
+      "delinvno"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "delfolioUNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "delinvno",
+      "delinvno",
+      "delinvno"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "deliveryLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas014",
+      "acas__get__params"
+    ],
+    "runtime_profile": {
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "deliveryMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "display_field": 1,
+      "fatal_error": 1,
+      "intr_trim": 1
+    }
+  },
+  "deliveryRES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "delivery",
+      "delivery",
+      "delivery",
+      "delivery"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "deliveryUNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "delivery",
+      "delivery",
+      "delivery",
+      "delivery"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "dfltLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas__get__params",
+      "dfltMT"
+    ],
+    "runtime_profile": {
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "dfltMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_llint": 1,
+      "cmp_numdisp": 1,
+      "display_field": 1,
+      "fatal_error": 1
+    }
+  },
+  "dummy-rdbmsMT": {
+    "module": "Stock Control",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 59,
+      "fatal_error": 3,
+      "check_version": 2,
+      "module_free": 2,
+      "module_global_enter": 2,
+      "set_cancel": 2,
+      "module_leave": 2
+    }
+  },
+  "fhlogger": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "cmp_numdisp": 7,
+      "display_field": 6,
+      "fatal_error": 5,
+      "close": 5,
+      "get_global_ptr": 3,
+      "move": 3,
+      "open": 3,
+      "check_version": 2
+    }
+  },
+  "finalLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas__get__params",
+      "finalMT"
+    ],
+    "runtime_profile": {
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "finalMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "display_field": 1,
+      "fatal_error": 1,
+      "intr_trim": 1
+    }
+  },
+  "glbatchLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas007",
+      "acas__get__params"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 5,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2
+    }
+  },
+  "glbatchMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "display_field": 1,
+      "fatal_error": 1,
+      "intr_trim": 1
+    }
+  },
+  "glbatchRES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "batch",
+      "batch",
+      "batch",
+      "batch"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "glbatchUNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "batch",
+      "batch",
+      "batch",
+      "batch"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "glpostingLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas006",
+      "acas__get__params"
+    ],
+    "runtime_profile": {
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "glpostingMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "display_field": 1,
+      "fatal_error": 1,
+      "intr_trim": 1
+    }
+  },
+  "glpostingRES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "posting",
+      "posting",
+      "posting",
+      "posting"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "glpostingUNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "posting",
+      "posting",
+      "posting",
+      "posting"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "irsdfltLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas__get__params",
+      "acasirsub3"
+    ],
+    "runtime_profile": {
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "irsdfltMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "display_field": 1,
+      "fatal_error": 1,
+      "intr_trim": 1
+    }
+  },
+  "irsdfltRES": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "irsdfltUNL": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "irsfinalLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas__get__params",
+      "acasirsub5"
+    ],
+    "runtime_profile": {
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "irsfinalMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "display_field": 1,
+      "fatal_error": 1,
+      "intr_trim": 1
+    }
+  },
+  "irsfinalRES": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "irsfinalUNL": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "irsnominalLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas__get__params",
+      "acasirsub1"
+    ],
+    "runtime_profile": {
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "irsnominalMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "display_field": 1,
+      "fatal_error": 1,
+      "intr_trim": 1
+    }
+  },
+  "irsnominalRES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "irsacnts",
+      "irsacnts",
+      "ledger",
+      "ledger"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "irsnominalUNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "irsacnts",
+      "irsacnts",
+      "ledger",
+      "ledger"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "irsnominalUNL2": {
+    "module": "Common/Shared",
+    "data_files": [
+      "irsacnts",
+      "irsacnts",
+      "ledger",
+      "ledger"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "irspostingLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas__get__params",
+      "acasirsub4"
+    ],
+    "runtime_profile": {
+      "fatal_error": 3,
+      "chain_setup": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2
+    }
+  },
+  "irspostingMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "add_int": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "display_field": 1,
+      "fatal_error": 1
+    }
+  },
+  "irspostingRES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "posting",
+      "posting",
+      "posting",
+      "posting"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "irspostingUNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "posting",
+      "posting",
+      "posting",
+      "posting"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "makesqltable-free": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "move": 23,
+      "string_append": 22,
+      "display": 21,
+      "intr_trim": 11,
+      "string_init": 10,
+      "string_delimited": 10,
+      "string_finish": 10,
+      "write": 10
+    }
+  },
+  "makesqltable-original": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "move": 23,
+      "string_append": 22,
+      "display": 15,
+      "intr_trim": 11,
+      "string_init": 10,
+      "string_delimited": 10,
+      "string_finish": 10,
+      "write": 10
+    }
+  },
+  "maps01": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "decimal_set_llint": 10,
+      "decimal_get_field": 7,
+      "add": 6,
+      "sub": 5,
+      "decimal_mul": 4,
+      "get_global_ptr": 3,
+      "decimal_clear": 3,
+      "decimal_init": 3
+    }
+  },
+  "maps04": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "inspect_init": 5,
+      "inspect_start": 5,
+      "inspect_all": 5,
+      "inspect_finish": 5,
+      "cmp_numdisp": 5,
+      "is_numeric": 4,
+      "move": 4,
+      "get_global_ptr": 3
+    }
+  },
+  "maps09": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "decimal_set_llint": 7,
+      "decimal_set_field": 4,
+      "move": 4,
+      "decimal_sub": 4,
+      "decimal_get_field": 4,
+      "get_global_ptr": 3,
+      "decimal_mul": 3,
+      "check_version": 2
+    }
+  },
+  "nominalLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas005",
+      "acas__get__params"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 7,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2
+    }
+  },
+  "nominalMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "display_field": 1,
+      "fatal_error": 1,
+      "intr_trim": 1
+    }
+  },
+  "nominalRES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "ledger",
+      "ledger",
+      "ledger",
+      "ledger"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "nominalUNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "ledger",
+      "ledger",
+      "ledger",
+      "ledger"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "otm3LD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas019",
+      "acas__get__params"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 10,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2
+    }
+  },
+  "otm3MT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "decimal_add": 1,
+      "decimal_alloc": 1,
+      "decimal_get_field": 1
+    }
+  },
+  "otm3RES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "openitm5",
+      "openitm5",
+      "openitm3",
+      "openitm3"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "otm3UNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "openitm5",
+      "openitm5",
+      "openitm3",
+      "openitm3"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "otm5LD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas029",
+      "acas__get__params"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 10,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2
+    }
+  },
+  "otm5MT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "decimal_add": 1,
+      "decimal_alloc": 1,
+      "decimal_get_field": 1
+    }
+  },
+  "otm5RES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "openitm5",
+      "openitm5",
+      "openitm3",
+      "openitm3"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "otm5UNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "openitm5",
+      "openitm5",
+      "openitm3",
+      "openitm3"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "paymentsLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas032",
+      "acas__get__params"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 4,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2
+    }
+  },
+  "paymentsMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_llint": 1,
+      "cmp_numdisp": 1,
+      "decimal_add": 1,
+      "decimal_alloc": 1
+    }
+  },
+  "paymentsRES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "pay",
+      "pay"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "paymentsUNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "pay",
+      "pay"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "plautogenLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas030",
+      "acas__get__params"
+    ],
+    "runtime_profile": {
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "plautogenMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "decimal_add": 1,
+      "decimal_alloc": 1,
+      "decimal_get_field": 1
+    }
+  },
+  "plautogenRES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "slautogen",
+      "invoice"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "plautogenUNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "slautogen",
+      "invoice"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "plinvoiceLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas026",
+      "acas__get__params"
+    ],
+    "runtime_profile": {
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "plinvoiceMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "decimal_add": 1,
+      "decimal_alloc": 1,
+      "decimal_get_field": 1
+    }
+  },
+  "plinvoiceRES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "invoice",
+      "invoice",
+      "invoice",
+      "invoice"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "plinvoiceUNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "invoice",
+      "invoice",
+      "invoice",
+      "invoice"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "purchLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas022",
+      "acas__get__params"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 8,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2
+    }
+  },
+  "purchMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "decimal_add": 1,
+      "decimal_alloc": 1,
+      "decimal_get_field": 1
+    }
+  },
+  "purchRES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "purchled",
+      "purchled",
+      "purchled",
+      "purchled"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "purchUNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "purchled",
+      "purchled",
+      "purchled",
+      "purchled"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "salesLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas012",
+      "acas__get__params"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 8,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2
+    }
+  },
+  "salesMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "decimal_add": 1,
+      "decimal_alloc": 1,
+      "decimal_get_field": 1
+    }
+  },
+  "salesRES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "salesled",
+      "salesled",
+      "salesled",
+      "salesled"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "salesUNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "salesled",
+      "salesled",
+      "salesled",
+      "salesled"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "slautogenLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas004",
+      "acas__get__params"
+    ],
+    "runtime_profile": {
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "slautogenMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "decimal_add": 1,
+      "decimal_alloc": 1,
+      "decimal_get_field": 1
+    }
+  },
+  "slautogenRES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "slautogen",
+      "invoice",
+      "invoice",
+      "invoice"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "slautogenUNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "slautogen",
+      "invoice",
+      "invoice",
+      "invoice"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "sldelinvnosLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas017",
+      "acas__get__params"
+    ],
+    "runtime_profile": {
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "sldelinvnosMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "display_field": 1,
+      "fatal_error": 1,
+      "intr_trim": 1
+    }
+  },
+  "sldelinvnosRES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "delinvno",
+      "delinvno",
+      "delinvno"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "sldelinvnosUNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "delinvno",
+      "delinvno",
+      "delinvno"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "slinvoiceLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas016",
+      "acas__get__params"
+    ],
+    "runtime_profile": {
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "slinvoiceMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "decimal_add": 1,
+      "decimal_alloc": 1,
+      "decimal_get_field": 1
+    }
+  },
+  "slinvoiceRES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "invoice",
+      "invoice",
+      "invoice",
+      "invoice"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "slinvoiceUNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "invoice",
+      "invoice",
+      "invoice",
+      "invoice"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "slpostingLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas008",
+      "acas__get__params"
+    ],
+    "runtime_profile": {
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "slpostingMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "display_field": 1,
+      "fatal_error": 1,
+      "intr_trim": 1
+    }
+  },
+  "slpostingRES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "irspost",
+      "irspost",
+      "irspost",
+      "irspost"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "slpostingUNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "irspost",
+      "irspost",
+      "irspost",
+      "irspost"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "stockLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas011",
+      "acas__get__params"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 5,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2
+    }
+  },
+  "stockMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "display_field": 1,
+      "fatal_error": 1,
+      "intr_trim": 1
+    }
+  },
+  "stockRES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "stockctl",
+      "stockctl",
+      "stockctl",
+      "stockctl"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "stockUNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "stockctl",
+      "stockctl",
+      "stockctl",
+      "stockctl"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "sys002": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_command_line": 1,
+      "accept_field": 1,
+      "add_int": 1,
+      "close": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1
+    }
+  },
+  "sys4LD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas__get__params",
+      "sys4MT"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 21,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2
+    }
+  },
+  "sys4MT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "display_field": 1,
+      "fatal_error": 1,
+      "intr_trim": 1
+    }
+  },
+  "systemLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas__get__params",
+      "systemMT"
+    ],
+    "runtime_profile": {
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "systemMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "display_field": 1,
+      "fatal_error": 1,
+      "intr_trim": 1
+    }
+  },
+  "systemRES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system",
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 21,
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "systemUNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system",
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 21,
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "valueLD": {
+    "module": "Common/Shared",
+    "data_files": [
+      "system",
+      "system"
+    ],
+    "calls_to": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas013",
+      "acas__get__params"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 4,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2
+    }
+  },
+  "valueMT": {
+    "module": "Common/Shared",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "display_field": 1,
+      "fatal_error": 1,
+      "intr_trim": 1
+    }
+  },
+  "valueRES": {
+    "module": "Common/Shared",
+    "data_files": [
+      "value",
+      "value",
+      "value",
+      "value"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "valueUNL": {
+    "module": "Common/Shared",
+    "data_files": [
+      "value",
+      "value",
+      "value",
+      "value"
+    ],
+    "calls_to": [
+      "ACAS__Sysout"
+    ],
+    "runtime_profile": {
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "xl150": {
+    "module": "Common/Shared",
+    "data_files": [
+      "openitm3",
+      "openitm3",
+      "invoice",
+      "invoice",
+      "purchled",
+      "purchled",
+      "salesled",
+      "salesled"
+    ],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 40,
+      "close": 5,
+      "file_free": 5,
+      "file_malloc": 5,
+      "decimal_clear": 4,
+      "decimal_init": 4,
+      "decimal_set_field": 4,
+      "get_global_ptr": 3
+    }
+  },
+  "general": {
+    "module": "General Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 21,
+      "move": 5,
+      "set_environment": 3,
+      "get_environment": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "gl000": {
+    "module": "General Ledger",
+    "data_files": [],
+    "calls_to": [
+      "maps04"
+    ],
+    "runtime_profile": {
+      "display_field": 15,
+      "cmp_numdisp": 10,
+      "get_global_ptr": 3,
+      "set_environment": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "gl020": {
+    "module": "General Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "decimal_clear": 7,
+      "set_packed_zero": 7,
+      "decimal_init": 7,
+      "decimal_set_field": 7,
+      "cmp_numdisp": 5,
+      "decimal_set_ullint": 5,
+      "decimal_sub": 5
+    }
+  },
+  "gl030": {
+    "module": "General Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "set_packed_zero": 13,
+      "move": 12,
+      "decimal_clear": 5,
+      "decimal_init": 5,
+      "decimal_set_field": 5,
+      "cmp_numdisp": 5,
+      "display_field": 4
+    }
+  },
+  "gl050": {
+    "module": "General Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "set_packed_zero": 11,
+      "move": 6,
+      "get_global_ptr": 3,
+      "decimal_clear": 3,
+      "decimal_init": 3,
+      "decimal_set_field": 3,
+      "set_environment": 3
+    }
+  },
+  "gl051": {
+    "module": "General Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "set_packed_zero": 11,
+      "move": 10,
+      "decimal_clear": 4,
+      "decimal_init": 4,
+      "decimal_set_field": 4,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3
+    }
+  },
+  "gl060": {
+    "module": "General Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "move": 12,
+      "set_packed_zero": 5,
+      "cmp_numdisp": 5,
+      "decimal_clear": 4,
+      "decimal_init": 4,
+      "decimal_set_field": 4,
+      "decimal_set_ullint": 4
+    }
+  },
+  "gl070": {
+    "module": "General Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "move": 12,
+      "set_packed_zero": 5,
+      "cmp_numdisp": 5,
+      "decimal_clear": 4,
+      "decimal_init": 4,
+      "decimal_set_field": 4,
+      "get_global_ptr": 3
+    }
+  },
+  "gl071": {
+    "module": "General Ledger",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "file_sort_init_key": 5,
+      "file_malloc": 4,
+      "get_global_ptr": 3,
+      "close": 3,
+      "file_free": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "cache_free": 2
+    }
+  },
+  "gl072": {
+    "module": "General Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "set_packed_zero": 11,
+      "move": 11,
+      "get_global_ptr": 3,
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "check_version": 2
+    }
+  },
+  "gl080": {
+    "module": "General Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "set_packed_zero": 11,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3,
+      "set_environment": 3
+    }
+  },
+  "gl090": {
+    "module": "General Ledger",
+    "data_files": [],
+    "calls_to": [
+      "gl090a",
+      "gl090b"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2,
+      "module_global_enter": 2,
+      "set_cancel": 2
+    }
+  },
+  "gl090a": {
+    "module": "General Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "set_packed_zero": 7,
+      "move": 6,
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2
+    }
+  },
+  "gl090b": {
+    "module": "General Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "move": 10,
+      "set_packed_zero": 7,
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2
+    }
+  },
+  "gl100": {
+    "module": "General Ledger",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "string_delimited": 9,
+      "string_append": 9,
+      "display_field": 6,
+      "file_malloc": 4,
+      "get_global_ptr": 3,
+      "close": 3,
+      "file_free": 3,
+      "string_init": 3
+    }
+  },
+  "gl105": {
+    "module": "General Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "move": 15,
+      "set_packed_zero": 7,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3
+    }
+  },
+  "gl120": {
+    "module": "General Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "move": 9,
+      "set_packed_zero": 7,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "close": 3,
+      "file_free": 3,
+      "file_malloc": 3
+    }
+  },
+  "irs000": {
+    "module": "Irish Tax",
+    "data_files": [],
+    "calls_to": [
+      "maps04"
+    ],
+    "runtime_profile": {
+      "display_field": 15,
+      "cmp_numdisp": 10,
+      "get_global_ptr": 3,
+      "set_environment": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "irs010": {
+    "module": "Irish Tax",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "accept_time": 1,
+      "add": 1,
+      "add_int": 1,
+      "close": 1,
+      "cmp": 1
+    }
+  },
+  "irs020": {
+    "module": "Irish Tax",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "accept_time": 1,
+      "add": 1,
+      "add_int": 1,
+      "close": 1,
+      "cmp": 1
+    }
+  },
+  "irs030": {
+    "module": "Irish Tax",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "add_int": 3,
+      "check_version": 2,
+      "add_packed_int": 1,
+      "accept_field": 1,
+      "add": 1,
+      "cmp": 1,
+      "cmp_llint": 1
+    }
+  },
+  "irs040": {
+    "module": "Irish Tax",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas008",
+      "acasirsub1",
+      "acasirsub3",
+      "acasirsub4",
+      "acasirsub5"
+    ],
+    "runtime_profile": {
+      "move": 20,
+      "display_field": 9,
+      "resolve_cobol": 7,
+      "write": 6,
+      "fatal_error": 5,
+      "decimal_clear": 4,
+      "decimal_init": 4,
+      "decimal_set_field": 4
+    }
+  },
+  "irs050": {
+    "module": "Irish Tax",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas008",
+      "acasirsub1",
+      "acasirsub3",
+      "acasirsub4",
+      "acasirsub5",
+      "irs055",
+      "irsubp"
+    ],
+    "runtime_profile": {
+      "move": 32,
+      "resolve_cobol": 7,
+      "decimal_clear": 6,
+      "decimal_init": 6,
+      "decimal_set_field": 6,
+      "decimal_set_ullint": 5,
+      "decimal_sub": 5,
+      "decimal_get_field": 5
+    }
+  },
+  "irs055": {
+    "module": "Irish Tax",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas008",
+      "acasirsub1",
+      "acasirsub3",
+      "acasirsub4",
+      "acasirsub5"
+    ],
+    "runtime_profile": {
+      "file_sort_init_key": 12,
+      "resolve_cobol": 7,
+      "cmp_numdisp": 5,
+      "file_sort_init": 4,
+      "display_field": 4,
+      "get_global_ptr": 3,
+      "file_malloc": 3,
+      "check_version": 2
+    }
+  },
+  "irs060": {
+    "module": "Irish Tax",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas008",
+      "acasirsub1",
+      "acasirsub3",
+      "acasirsub4",
+      "acasirsub5"
+    ],
+    "runtime_profile": {
+      "move": 9,
+      "resolve_cobol": 7,
+      "decimal_clear": 4,
+      "decimal_init": 4,
+      "decimal_set_field": 4,
+      "display_field": 4,
+      "get_global_ptr": 3,
+      "close": 3
+    }
+  },
+  "irs065": {
+    "module": "Irish Tax",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas008",
+      "acasirsub1",
+      "acasirsub3",
+      "acasirsub4",
+      "acasirsub5"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 7,
+      "get_global_ptr": 3,
+      "file_malloc": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "cache_free": 2
+    }
+  },
+  "irs070": {
+    "module": "Irish Tax",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas008",
+      "acasirsub1",
+      "acasirsub3",
+      "acasirsub4",
+      "acasirsub5",
+      "irs055",
+      "irsubp"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 7,
+      "move": 6,
+      "decimal_clear": 5,
+      "decimal_init": 5,
+      "decimal_set_field": 5,
+      "get_global_ptr": 3,
+      "set_packed_zero": 3,
+      "set_environment": 3
+    }
+  },
+  "irs080": {
+    "module": "Irish Tax",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas008",
+      "acasirsub1",
+      "acasirsub3",
+      "acasirsub4",
+      "acasirsub5"
+    ],
+    "runtime_profile": {
+      "display_field": 7,
+      "resolve_cobol": 7,
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2,
+      "module_global_enter": 2,
+      "set_cancel": 2
+    }
+  },
+  "irs085": {
+    "module": "Irish Tax",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas008",
+      "acasirsub1",
+      "acasirsub3",
+      "acasirsub4",
+      "acasirsub5"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 7,
+      "get_global_ptr": 3,
+      "file_malloc": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "cache_free": 2
+    }
+  },
+  "irs090": {
+    "module": "Irish Tax",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas008",
+      "acasirsub1",
+      "acasirsub3",
+      "acasirsub4",
+      "acasirsub5"
+    ],
+    "runtime_profile": {
+      "move": 8,
+      "resolve_cobol": 7,
+      "display_field": 6,
+      "fatal_error": 5,
+      "close": 4,
+      "file_free": 4,
+      "file_malloc": 4,
+      "get_global_ptr": 3
+    }
+  },
+  "irsubp": {
+    "module": "Irish Tax",
+    "data_files": [
+      "posting",
+      "posting"
+    ],
+    "calls_to": [],
+    "runtime_profile": {
+      "cmp_numdisp": 7,
+      "fatal_error": 5,
+      "get_global_ptr": 3,
+      "close": 3,
+      "open": 3,
+      "check_version": 2,
+      "file_free": 2,
+      "module_free": 2
+    }
+  },
+  "pl000": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [
+      "maps04"
+    ],
+    "runtime_profile": {
+      "display_field": 16,
+      "cmp_numdisp": 10,
+      "get_global_ptr": 3,
+      "set_environment": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "pl010": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "add_int": 1,
+      "close": 1,
+      "cmp": 1,
+      "cmp_llint": 1,
+      "cmp_numdisp": 1
+    }
+  },
+  "pl015": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 24,
+      "resolve_cobol": 22,
+      "move": 18,
+      "decimal_clear": 9,
+      "decimal_init": 9,
+      "decimal_set_field": 9,
+      "decimal_set_ullint": 6,
+      "decimal_sub": 6
+    }
+  },
+  "pl020": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "set_packed_zero": 19,
+      "decimal_clear": 5,
+      "move": 5,
+      "decimal_init": 5,
+      "decimal_set_field": 5,
+      "cmp_numdisp": 5,
+      "get_global_ptr": 3
+    }
+  },
+  "pl025": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp_numdisp": 1,
+      "decimal_alloc": 1,
+      "decimal_clear": 1,
+      "decimal_get_field": 1,
+      "decimal_init": 1
+    }
+  },
+  "pl030": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "set_packed_zero": 19,
+      "decimal_clear": 5,
+      "move": 5,
+      "decimal_init": 5,
+      "decimal_set_field": 5,
+      "cmp_numdisp": 5,
+      "get_global_ptr": 3
+    }
+  },
+  "pl040": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "set_packed_zero": 19,
+      "display_field": 4,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "set_environment": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "pl050": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 34,
+      "resolve_cobol": 23,
+      "move": 21,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2
+    }
+  },
+  "pl055": {
+    "module": "Purchase Ledger",
+    "data_files": [
+      "openitm5",
+      "openitm5"
+    ],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "set_packed_zero": 10,
+      "get_global_ptr": 3,
+      "set_environment": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2
+    }
+  },
+  "pl060": {
+    "module": "Purchase Ledger",
+    "data_files": [
+      "openitm5",
+      "openitm5"
+    ],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 39,
+      "resolve_cobol": 23,
+      "move": 18,
+      "decimal_clear": 4,
+      "decimal_init": 4,
+      "decimal_set_field": 4,
+      "display_field": 4,
+      "cmp_numdisp": 4
+    }
+  },
+  "pl070": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "decimal_clear": 8,
+      "decimal_init": 8,
+      "decimal_set_field": 8,
+      "decimal_set_ullint": 8,
+      "decimal_sub": 8,
+      "decimal_get_field": 8,
+      "cmp_numdisp": 7
+    }
+  },
+  "pl080": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 29,
+      "resolve_cobol": 23,
+      "move": 8,
+      "cmp_numdisp": 7,
+      "display_field": 7,
+      "get_global_ptr": 3,
+      "decimal_clear": 3,
+      "decimal_init": 3
+    }
+  },
+  "pl085": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "set_packed_zero": 11,
+      "move": 5,
+      "cmp_numdisp": 5,
+      "display_field": 5,
+      "get_global_ptr": 3,
+      "decimal_clear": 3,
+      "decimal_init": 3
+    }
+  },
+  "pl090": {
+    "module": "Purchase Ledger",
+    "data_files": [
+      "openitm3",
+      "openitm3"
+    ],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "display_field": 9,
+      "file_sort_init_key": 6,
+      "get_global_ptr": 3,
+      "file_malloc": 3,
+      "cmp_numdisp": 3,
+      "accept_field": 3,
+      "check_version": 2
+    }
+  },
+  "pl095": {
+    "module": "Purchase Ledger",
+    "data_files": [
+      "openitm3",
+      "openitm3"
+    ],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "set_packed_zero": 16,
+      "move": 12,
+      "cmp_numdisp": 5,
+      "get_global_ptr": 3,
+      "close": 3,
+      "file_free": 3,
+      "decimal_clear": 3
+    }
+  },
+  "pl100": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "set_packed_zero": 22,
+      "move": 11,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "set_environment": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "pl115": {
+    "module": "Purchase Ledger",
+    "data_files": [
+      "openitm3",
+      "openitm3"
+    ],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "file_sort_init_key": 5,
+      "get_global_ptr": 3,
+      "file_malloc": 3,
+      "cmp_numdisp": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "pl120": {
+    "module": "Purchase Ledger",
+    "data_files": [
+      "openitm3",
+      "openitm3"
+    ],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 37,
+      "resolve_cobol": 23,
+      "move": 20,
+      "display_field": 8,
+      "cmp_numdisp": 6,
+      "close": 4,
+      "file_free": 4,
+      "decimal_clear": 4
+    }
+  },
+  "pl130": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "move": 12,
+      "set_packed_zero": 4,
+      "display_field": 4,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "decimal_clear": 3,
+      "decimal_init": 3
+    }
+  },
+  "pl140": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "move": 16,
+      "set_packed_zero": 15,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2
+    }
+  },
+  "pl160": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "add_int": 1,
+      "close": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "decimal_alloc": 1,
+      "decimal_clear": 1
+    }
+  },
+  "pl165": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "set_packed_zero": 8,
+      "get_global_ptr": 3,
+      "file_malloc": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "cache_free": 2,
+      "close": 2
+    }
+  },
+  "pl170": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "move": 11,
+      "set_packed_zero": 8,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2
+    }
+  },
+  "pl180": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "display_field": 22,
+      "move": 7,
+      "accept_field": 5,
+      "get_global_ptr": 3,
+      "cmp_numdisp": 3,
+      "intr_upper_case": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "pl190": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "move": 10,
+      "set_packed_zero": 8,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2
+    }
+  },
+  "pl800": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "set_environment": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2,
+      "module_global_enter": 2,
+      "set_cancel": 2
+    }
+  },
+  "pl900": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [
+      "maps04"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2,
+      "module_global_enter": 2,
+      "set_cancel": 2
+    }
+  },
+  "pl910": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 23,
+      "resolve_cobol": 23,
+      "move": 15,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2
+    }
+  },
+  "pl920": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "set_packed_zero": 20,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "move": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "pl930": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "set_packed_zero": 20,
+      "move": 13,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "pl940": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "set_packed_zero": 20,
+      "decimal_clear": 5,
+      "move": 5,
+      "decimal_init": 5,
+      "decimal_set_field": 5,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3
+    }
+  },
+  "pl950": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 29,
+      "resolve_cobol": 23,
+      "move": 6,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2
+    }
+  },
+  "pl960": {
+    "module": "Purchase Ledger",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "move": 27,
+      "write": 19,
+      "fatal_error": 5,
+      "close": 5,
+      "string_delimited": 4,
+      "string_append": 4,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3
+    }
+  },
+  "sales": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 21,
+      "move": 5,
+      "display_field": 5,
+      "accept_field": 4,
+      "set_environment": 3,
+      "screen_line_col": 3,
+      "cmp_numdisp": 3,
+      "get_environment": 3
+    }
+  },
+  "sl000": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [
+      "maps04"
+    ],
+    "runtime_profile": {
+      "display_field": 15,
+      "cmp_numdisp": 10,
+      "get_global_ptr": 3,
+      "set_environment": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "sl010": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept": 1,
+      "accept_field": 1,
+      "add": 1,
+      "add_int": 1,
+      "close": 1,
+      "cmp": 1
+    }
+  },
+  "sl020": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "move": 19,
+      "set_packed_zero": 15,
+      "decimal_clear": 8,
+      "decimal_init": 8,
+      "decimal_set_field": 8,
+      "decimal_set_ullint": 6,
+      "decimal_sub": 6
+    }
+  },
+  "sl050": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "move": 34,
+      "set_packed_zero": 26,
+      "resolve_cobol": 23,
+      "decimal_clear": 4,
+      "decimal_init": 4,
+      "decimal_set_field": 4,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3
+    }
+  },
+  "sl055": {
+    "module": "Sales Ledger",
+    "data_files": [
+      "openitm5",
+      "openitm5"
+    ],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "set_packed_zero": 10,
+      "get_global_ptr": 3,
+      "move": 3,
+      "set_environment": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2
+    }
+  },
+  "sl060": {
+    "module": "Sales Ledger",
+    "data_files": [
+      "openitm5",
+      "openitm5"
+    ],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 35,
+      "resolve_cobol": 23,
+      "move": 21,
+      "cmp_numdisp": 5,
+      "decimal_clear": 4,
+      "decimal_init": 4,
+      "decimal_set_field": 4,
+      "get_global_ptr": 3
+    }
+  },
+  "sl070": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "decimal_clear": 8,
+      "decimal_init": 8,
+      "decimal_set_field": 8,
+      "decimal_set_ullint": 8,
+      "decimal_sub": 8,
+      "decimal_get_field": 8,
+      "cmp_numdisp": 7
+    }
+  },
+  "sl080": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "set_packed_zero": 20,
+      "move": 8,
+      "cmp_numdisp": 7,
+      "display_field": 7,
+      "get_global_ptr": 3,
+      "decimal_clear": 3,
+      "decimal_init": 3
+    }
+  },
+  "sl085": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "set_packed_zero": 11,
+      "move": 7,
+      "cmp_numdisp": 6,
+      "display_field": 5,
+      "decimal_clear": 4,
+      "decimal_init": 4,
+      "decimal_set_field": 4
+    }
+  },
+  "sl090": {
+    "module": "Sales Ledger",
+    "data_files": [
+      "openitm3",
+      "openitm3"
+    ],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "display_field": 9,
+      "file_sort_init_key": 6,
+      "get_global_ptr": 3,
+      "file_malloc": 3,
+      "cmp_numdisp": 3,
+      "accept_field": 3,
+      "check_version": 2
+    }
+  },
+  "sl095": {
+    "module": "Sales Ledger",
+    "data_files": [
+      "openitm3",
+      "openitm3"
+    ],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "set_packed_zero": 16,
+      "move": 12,
+      "cmp_numdisp": 10,
+      "fatal_error": 5,
+      "close": 4,
+      "get_global_ptr": 3,
+      "file_free": 3
+    }
+  },
+  "sl100": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "set_packed_zero": 22,
+      "move": 10,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "set_environment": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "sl110": {
+    "module": "Sales Ledger",
+    "data_files": [
+      "openitm3",
+      "openitm3"
+    ],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "move": 21,
+      "display_field": 18,
+      "write": 16,
+      "set_packed_zero": 13,
+      "cmp_numdisp": 10,
+      "fatal_error": 5,
+      "accept_field": 4
+    }
+  },
+  "sl115": {
+    "module": "Sales Ledger",
+    "data_files": [
+      "openitm3",
+      "openitm3"
+    ],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "file_sort_init_key": 5,
+      "get_global_ptr": 3,
+      "file_malloc": 3,
+      "cmp_numdisp": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "sl120": {
+    "module": "Sales Ledger",
+    "data_files": [
+      "openitm3",
+      "openitm3"
+    ],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 36,
+      "move": 23,
+      "resolve_cobol": 23,
+      "display_field": 19,
+      "cmp_numdisp": 12,
+      "write": 6,
+      "fatal_error": 5,
+      "accept_field": 4
+    }
+  },
+  "sl130": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "move": 11,
+      "set_packed_zero": 4,
+      "display_field": 4,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "fatal_error": 2
+    }
+  },
+  "sl140": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "set_packed_zero": 17,
+      "move": 16,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2
+    }
+  },
+  "sl160": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "add": 1,
+      "add_int": 1,
+      "close": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "decimal_alloc": 1
+    }
+  },
+  "sl165": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "set_packed_zero": 8,
+      "get_global_ptr": 3,
+      "file_malloc": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "cache_free": 2,
+      "close": 2
+    }
+  },
+  "sl170": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "add_int": 1,
+      "close": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "decimal_alloc": 1,
+      "decimal_get_field": 1
+    }
+  },
+  "sl180": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "add": 1,
+      "add_int": 1,
+      "close": 1,
+      "cmp": 1,
+      "cmp_numdisp": 1,
+      "decimal_alloc": 1
+    }
+  },
+  "sl190": {
+    "module": "Sales Ledger",
+    "data_files": [
+      "openitm3",
+      "openitm3"
+    ],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "display_field": 18,
+      "cmp_numdisp": 10,
+      "set_packed_zero": 8,
+      "inspect_init": 8,
+      "inspect_start": 8,
+      "inspect_finish": 8,
+      "inspect_all": 6
+    }
+  },
+  "sl200": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 23,
+      "fatal_error": 5,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2
+    }
+  },
+  "sl800": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "set_environment": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2,
+      "module_global_enter": 2,
+      "set_cancel": 2
+    }
+  },
+  "sl810": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 23,
+      "resolve_cobol": 23,
+      "move": 6,
+      "decimal_clear": 5,
+      "decimal_init": 5,
+      "decimal_set_field": 5,
+      "display_field": 4,
+      "get_global_ptr": 3
+    }
+  },
+  "sl820": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "move": 32,
+      "set_packed_zero": 26,
+      "resolve_cobol": 23,
+      "decimal_clear": 4,
+      "decimal_init": 4,
+      "decimal_set_field": 4,
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3
+    }
+  },
+  "sl830": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "cmp_numdisp": 38,
+      "resolve_cobol": 23,
+      "set_packed_zero": 16,
+      "get_global_ptr": 3,
+      "set_environment": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2
+    }
+  },
+  "sl900": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "cmp_numdisp": 4,
+      "get_global_ptr": 3,
+      "set_environment": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2,
+      "module_global_enter": 2,
+      "set_cancel": 2
+    }
+  },
+  "sl910": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 24,
+      "resolve_cobol": 22,
+      "move": 13,
+      "decimal_clear": 8,
+      "decimal_init": 8,
+      "decimal_set_field": 8,
+      "cmp_numdisp": 5,
+      "decimal_set_ullint": 4
+    }
+  },
+  "sl920": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 23,
+      "resolve_cobol": 23,
+      "decimal_clear": 6,
+      "move": 6,
+      "decimal_init": 6,
+      "decimal_set_field": 6,
+      "cmp_numdisp": 5,
+      "get_global_ptr": 3
+    }
+  },
+  "sl930": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "string_append": 23,
+      "resolve_cobol": 23,
+      "move": 22,
+      "set_packed_zero": 19,
+      "string_delimited": 13,
+      "sys_justify": 9,
+      "intr_trim": 9,
+      "cmp_numdisp": 5
+    }
+  },
+  "sl940": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 23,
+      "resolve_cobol": 23,
+      "cmp_numdisp": 6,
+      "display_field": 5,
+      "get_global_ptr": 3,
+      "decimal_clear": 3,
+      "decimal_init": 3,
+      "decimal_set_field": 3
+    }
+  },
+  "sl950": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 23,
+      "resolve_cobol": 23,
+      "move": 9,
+      "sys_justify": 9,
+      "cmp_numdisp": 5,
+      "get_global_ptr": 3,
+      "decimal_clear": 3,
+      "decimal_init": 3
+    }
+  },
+  "sl960": {
+    "module": "Sales Ledger",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "cmp_numdisp": 1,
+      "decimal_alloc": 1,
+      "decimal_clear": 1,
+      "decimal_get_field": 1,
+      "decimal_init": 1
+    }
+  },
+  "st000": {
+    "module": "Stock Control",
+    "data_files": [],
+    "calls_to": [
+      "maps04"
+    ],
+    "runtime_profile": {
+      "display_field": 14,
+      "cmp_numdisp": 10,
+      "get_global_ptr": 3,
+      "set_environment": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "module_free": 2,
+      "module_global_enter": 2
+    }
+  },
+  "st010": {
+    "module": "Stock Control",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "accept_time": 1,
+      "add_int": 1,
+      "close": 1,
+      "cmp": 1,
+      "cmp_llint": 1
+    }
+  },
+  "st020": {
+    "module": "Stock Control",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "move": 13,
+      "set_packed_zero": 12,
+      "fatal_error": 5,
+      "decimal_clear": 5,
+      "decimal_init": 5,
+      "decimal_set_field": 5,
+      "close": 4
+    }
+  },
+  "st030": {
+    "module": "Stock Control",
+    "data_files": [],
+    "calls_to": [],
+    "runtime_profile": {
+      "get_global_ptr": 3,
+      "check_version": 2,
+      "accept_field": 1,
+      "accept_time": 1,
+      "add": 1,
+      "close": 1,
+      "cmp_numdisp": 1,
+      "decimal_add": 1
+    }
+  },
+  "st040": {
+    "module": "Stock Control",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "set_packed_zero": 5,
+      "cmp_numdisp": 5,
+      "get_indirect_field": 5,
+      "get_global_ptr": 3,
+      "decimal_clear": 3,
+      "decimal_init": 3,
+      "decimal_set_field": 3
+    }
+  },
+  "st050": {
+    "module": "Stock Control",
+    "data_files": [
+      "stockctl",
+      "stockctl"
+    ],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "resolve_cobol": 22,
+      "set_packed_zero": 5,
+      "cmp_numdisp": 5,
+      "get_global_ptr": 3,
+      "decimal_clear": 3,
+      "decimal_init": 3,
+      "decimal_set_field": 3,
+      "move": 3
+    }
+  },
+  "st060": {
+    "module": "Stock Control",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "set_packed_zero": 5,
+      "get_global_ptr": 3,
+      "display_field": 3,
+      "check_version": 2,
+      "fatal_error": 2,
+      "close": 2,
+      "file_free": 2,
+      "module_free": 2
+    }
+  },
+  "stock": {
+    "module": "Stock Control",
+    "data_files": [],
+    "calls_to": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013"
+    ],
+    "runtime_profile": {
+      "move": 5,
+      "display_field": 5,
+      "accept_field": 4,
+      "set_environment": 3,
+      "screen_line_col": 3,
+      "cmp_numdisp": 3,
+      "get_environment": 3,
+      "check_version": 2
+    }
+  },
+  "stockconvert2": {
+    "module": "Stock Control",
+    "data_files": [
+      "stockctl",
+      "stockctl",
+      "stockctl",
+      "stockctl",
+      "stockctl",
+      "stockctl"
+    ],
+    "calls_to": [],
+    "runtime_profile": {
+      "close": 22,
+      "display": 18,
+      "stop_run": 10,
+      "fatal_error": 5,
+      "open": 5,
+      "cmp": 5,
+      "cmp_numdisp": 5,
+      "add_int": 5
+    }
+  }
+}

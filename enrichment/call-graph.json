@@ -1,0 +1,4820 @@
+{
+  "ACAS-Sysout": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [
+      "SCREEN_OUTPUT",
+      "SCREEN_OUTPUT_"
+    ],
+    "data_files": []
+  },
+  "ACAS": {
+    "module": "Common/Shared",
+    "calls": [
+      "acas000",
+      "maps04"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "acas-get-params": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [
+      "ACAS_PARAMS",
+      "ACAS_PARAMS_"
+    ],
+    "data_files": []
+  },
+  "acas-test-takeon-1": {
+    "module": "Common/Shared",
+    "calls": [
+      "acas012",
+      "maps04",
+      "maps09"
+    ],
+    "file_handles": [
+      "CUSTOMERSIN",
+      "CUSTOMERSIN_",
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "acas-test-takeon-2": {
+    "module": "Common/Shared",
+    "calls": [
+      "acas022",
+      "maps04",
+      "maps09"
+    ],
+    "file_handles": [
+      "CUSTOMERSIN",
+      "CUSTOMERSIN_",
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "acas000": {
+    "module": "Common/Shared",
+    "calls": [
+      "dfltMT",
+      "fhlogger",
+      "finalMT",
+      "sys4MT",
+      "systemMT"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "acas004": {
+    "module": "Common/Shared",
+    "calls": [
+      "fhlogger",
+      "slautogenMT"
+    ],
+    "file_handles": [
+      "AGEN_INVOICE_FILE",
+      "AGEN_INVOICE_FILE_"
+    ],
+    "data_files": [
+      "slautogen",
+      "invoice"
+    ]
+  },
+  "acas005": {
+    "module": "Common/Shared",
+    "calls": [
+      "fhlogger",
+      "nominalMT"
+    ],
+    "file_handles": [
+      "LEDGER_FILE",
+      "LEDGER_FILE_"
+    ],
+    "data_files": [
+      "ledger",
+      "ledger"
+    ]
+  },
+  "acas006": {
+    "module": "Common/Shared",
+    "calls": [
+      "fhlogger",
+      "glpostingMT"
+    ],
+    "file_handles": [
+      "POSTING_FILE",
+      "POSTING_FILE_"
+    ],
+    "data_files": [
+      "posting",
+      "posting"
+    ]
+  },
+  "acas007": {
+    "module": "Common/Shared",
+    "calls": [
+      "fhlogger",
+      "glbatchMT"
+    ],
+    "file_handles": [
+      "BATCH_FILE",
+      "BATCH_FILE_"
+    ],
+    "data_files": [
+      "batch",
+      "batch"
+    ]
+  },
+  "acas008": {
+    "module": "Common/Shared",
+    "calls": [
+      "fhlogger",
+      "slpostingMT"
+    ],
+    "file_handles": [
+      "IRS_POST_FILE",
+      "IRS_POST_FILE_"
+    ],
+    "data_files": [
+      "irspost",
+      "irspost"
+    ]
+  },
+  "acas010": {
+    "module": "Common/Shared",
+    "calls": [
+      "auditMT",
+      "fhlogger"
+    ],
+    "file_handles": [
+      "STOCK_AUDIT",
+      "STOCK_AUDIT_"
+    ],
+    "data_files": [
+      "staudit",
+      "staudit"
+    ]
+  },
+  "acas011": {
+    "module": "Common/Shared",
+    "calls": [
+      "fhlogger",
+      "stockMT"
+    ],
+    "file_handles": [
+      "STOCK_FILE",
+      "STOCK_FILE_"
+    ],
+    "data_files": [
+      "stockctl",
+      "stockctl"
+    ]
+  },
+  "acas012": {
+    "module": "Common/Shared",
+    "calls": [
+      "fhlogger",
+      "salesMT"
+    ],
+    "file_handles": [
+      "SALES_FILE",
+      "SALES_FILE_"
+    ],
+    "data_files": [
+      "salesled",
+      "salesled"
+    ]
+  },
+  "acas013": {
+    "module": "Common/Shared",
+    "calls": [
+      "fhlogger",
+      "valueMT"
+    ],
+    "file_handles": [
+      "VALUE_FILE",
+      "VALUE_FILE_"
+    ],
+    "data_files": [
+      "value",
+      "value"
+    ]
+  },
+  "acas014": {
+    "module": "Common/Shared",
+    "calls": [
+      "deliveryMT",
+      "fhlogger"
+    ],
+    "file_handles": [
+      "DELIVERY_FILE",
+      "DELIVERY_FILE_"
+    ],
+    "data_files": [
+      "delivery",
+      "delivery"
+    ]
+  },
+  "acas015": {
+    "module": "Common/Shared",
+    "calls": [
+      "analMT",
+      "fhlogger"
+    ],
+    "file_handles": [
+      "ANALYSIS_FILE",
+      "ANALYSIS_FILE_"
+    ],
+    "data_files": [
+      "analysis",
+      "analysis"
+    ]
+  },
+  "acas016": {
+    "module": "Common/Shared",
+    "calls": [
+      "fhlogger",
+      "slinvoiceMT"
+    ],
+    "file_handles": [
+      "INVOICE_FILE",
+      "INVOICE_FILE_"
+    ],
+    "data_files": [
+      "invoice",
+      "invoice"
+    ]
+  },
+  "acas017": {
+    "module": "Common/Shared",
+    "calls": [
+      "fhlogger",
+      "sldelinvnosMT"
+    ],
+    "file_handles": [
+      "DEL_INV_NOS_FILE",
+      "DEL_INV_NOS_FILE_"
+    ],
+    "data_files": [
+      "delinvno",
+      "delinvno"
+    ]
+  },
+  "acas019": {
+    "module": "Common/Shared",
+    "calls": [
+      "fhlogger",
+      "otm3MT"
+    ],
+    "file_handles": [
+      "OPEN_ITEM_FILE_3",
+      "OPEN_ITEM_FILE_3_"
+    ],
+    "data_files": [
+      "openitm5",
+      "openitm5"
+    ]
+  },
+  "acas022": {
+    "module": "Common/Shared",
+    "calls": [
+      "fhlogger",
+      "purchMT"
+    ],
+    "file_handles": [
+      "PURCHASE_FILE",
+      "PURCHASE_FILE_"
+    ],
+    "data_files": [
+      "purchled",
+      "purchled"
+    ]
+  },
+  "acas023": {
+    "module": "Common/Shared",
+    "calls": [
+      "delfolioMT",
+      "fhlogger"
+    ],
+    "file_handles": [
+      "DEL_INV_NOS_FILE",
+      "DEL_INV_NOS_FILE_"
+    ],
+    "data_files": [
+      "delinvno",
+      "delinvno"
+    ]
+  },
+  "acas026": {
+    "module": "Common/Shared",
+    "calls": [
+      "fhlogger",
+      "plinvoiceMT"
+    ],
+    "file_handles": [
+      "INVOICE_FILE",
+      "INVOICE_FILE_"
+    ],
+    "data_files": [
+      "invoice",
+      "invoice"
+    ]
+  },
+  "acas029": {
+    "module": "Common/Shared",
+    "calls": [
+      "fhlogger",
+      "otm5MT"
+    ],
+    "file_handles": [
+      "OPEN_ITEM_FILE_5",
+      "OPEN_ITEM_FILE_5_"
+    ],
+    "data_files": [
+      "openitm5",
+      "openitm5"
+    ]
+  },
+  "acas030": {
+    "module": "Common/Shared",
+    "calls": [
+      "fhlogger",
+      "plautogenMT"
+    ],
+    "file_handles": [
+      "AGEN_INVOICE_FILE",
+      "AGEN_INVOICE_FILE_"
+    ],
+    "data_files": [
+      "slautogen",
+      "invoice"
+    ]
+  },
+  "acas032": {
+    "module": "Common/Shared",
+    "calls": [
+      "fhlogger",
+      "paymentsMT"
+    ],
+    "file_handles": [
+      "PAY_FILE",
+      "PAY_FILE_"
+    ],
+    "data_files": [
+      "pay",
+      "pay"
+    ]
+  },
+  "acasconvert1": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [
+      "NEW_DEFAULT_FILE",
+      "NEW_DEFAULT_FILE_",
+      "OLD_DEFAULT_FILE",
+      "OLD_DEFAULT_FILE_"
+    ],
+    "data_files": []
+  },
+  "acasconvert3": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [
+      "INVOICE_FILE",
+      "INVOICE_FILE_",
+      "OLD_INVOICE_FILE",
+      "OLD_INVOICE_FILE_"
+    ],
+    "data_files": [
+      "invoice",
+      "invoice",
+      "invoice",
+      "invoice"
+    ]
+  },
+  "acasirsub1": {
+    "module": "Common/Shared",
+    "calls": [
+      "fhlogger",
+      "irsnominalMT"
+    ],
+    "file_handles": [
+      "NOMINAL_LEDGER",
+      "NOMINAL_LEDGER_"
+    ],
+    "data_files": [
+      "ledger",
+      "ledger"
+    ]
+  },
+  "acasirsub3": {
+    "module": "Common/Shared",
+    "calls": [
+      "fhlogger",
+      "irsdfltMT"
+    ],
+    "file_handles": [
+      "DEFAULT_FILE",
+      "DEFAULT_FILE_"
+    ],
+    "data_files": []
+  },
+  "acasirsub4": {
+    "module": "Common/Shared",
+    "calls": [
+      "fhlogger",
+      "irspostingMT"
+    ],
+    "file_handles": [
+      "POSTING_FILE",
+      "POSTING_FILE_"
+    ],
+    "data_files": [
+      "posting",
+      "posting"
+    ]
+  },
+  "acasirsub5": {
+    "module": "Common/Shared",
+    "calls": [
+      "fhlogger",
+      "irsfinalMT"
+    ],
+    "file_handles": [
+      "FINAL_FILE",
+      "FINAL_FILE_"
+    ],
+    "data_files": []
+  },
+  "analLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas015",
+      "acas__get__params"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "analMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "analRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "ANALYSIS_FILE",
+      "ANALYSIS_FILE_",
+      "ANALYSIS_FILE_SEQ",
+      "ANALYSIS_FILE_SEQ_"
+    ],
+    "data_files": [
+      "analysis",
+      "analysis",
+      "analysis",
+      "analysis"
+    ]
+  },
+  "analUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "ANALYSIS_FILE",
+      "ANALYSIS_FILE_",
+      "ANALYSIS_FILE_SEQ",
+      "ANALYSIS_FILE_SEQ_"
+    ],
+    "data_files": [
+      "analysis",
+      "analysis",
+      "analysis",
+      "analysis"
+    ]
+  },
+  "auditLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas010",
+      "acas__get__params"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "auditLD2": {
+    "module": "Common/Shared",
+    "calls": [
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas010",
+      "fhlogger"
+    ],
+    "file_handles": [
+      "STOCK_AUDIT",
+      "STOCK_AUDIT_",
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "staudit",
+      "staudit",
+      "system",
+      "system"
+    ]
+  },
+  "auditMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "auditRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "AUDIT_FILE_SEQ",
+      "AUDIT_FILE_SEQ_",
+      "STOCK_AUDIT",
+      "STOCK_AUDIT_"
+    ],
+    "data_files": [
+      "staudit",
+      "staudit"
+    ]
+  },
+  "auditUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "AUDIT_FILE_SEQ",
+      "AUDIT_FILE_SEQ_",
+      "STOCK_AUDIT",
+      "STOCK_AUDIT_"
+    ],
+    "data_files": [
+      "staudit",
+      "staudit"
+    ]
+  },
+  "cbl_oc_dump": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "cobdump": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "delfolioLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas023",
+      "acas__get__params"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "delfolioMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "delfolioRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "DEL_INV_NOS_FILE",
+      "DEL_INV_NOS_FILE_",
+      "DEL_INV_NOS_FILE_SEQ",
+      "DEL_INV_NOS_FILE_SEQ_"
+    ],
+    "data_files": [
+      "delinvno",
+      "delinvno",
+      "delinvno"
+    ]
+  },
+  "delfolioUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "DEL_INV_NOS_FILE",
+      "DEL_INV_NOS_FILE_",
+      "DEL_INV_NOS_FILE_SEQ",
+      "DEL_INV_NOS_FILE_SEQ_"
+    ],
+    "data_files": [
+      "delinvno",
+      "delinvno",
+      "delinvno"
+    ]
+  },
+  "deliveryLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas014",
+      "acas__get__params"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "deliveryMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "deliveryRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "DELIVERY_FILE",
+      "DELIVERY_FILE_",
+      "DELIVERY_FILE_SEQ",
+      "DELIVERY_FILE_SEQ_"
+    ],
+    "data_files": [
+      "delivery",
+      "delivery",
+      "delivery",
+      "delivery"
+    ]
+  },
+  "deliveryUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "DELIVERY_FILE",
+      "DELIVERY_FILE_",
+      "DELIVERY_FILE_SEQ",
+      "DELIVERY_FILE_SEQ_"
+    ],
+    "data_files": [
+      "delivery",
+      "delivery",
+      "delivery",
+      "delivery"
+    ]
+  },
+  "dfltLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas__get__params",
+      "dfltMT"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "dfltMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "dummy-rdbmsMT": {
+    "module": "Stock Control",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "fhlogger": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [
+      "LOG_FILE",
+      "LOG_FILE_"
+    ],
+    "data_files": []
+  },
+  "finalLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas__get__params",
+      "finalMT"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "finalMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "glbatchLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas007",
+      "acas__get__params"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "glbatchMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "glbatchRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "BATCH_FILE",
+      "BATCH_FILE_",
+      "GLBATCH_FILE_SEQ",
+      "GLBATCH_FILE_SEQ_"
+    ],
+    "data_files": [
+      "batch",
+      "batch",
+      "batch",
+      "batch"
+    ]
+  },
+  "glbatchUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "BATCH_FILE",
+      "BATCH_FILE_",
+      "GLBATCH_FILE_SEQ",
+      "GLBATCH_FILE_SEQ_"
+    ],
+    "data_files": [
+      "batch",
+      "batch",
+      "batch",
+      "batch"
+    ]
+  },
+  "glpostingLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas006",
+      "acas__get__params"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "glpostingMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "glpostingRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "POSTING_FILE",
+      "POSTING_FILE_",
+      "POSTING_FILE_SEQ",
+      "POSTING_FILE_SEQ_"
+    ],
+    "data_files": [
+      "posting",
+      "posting",
+      "posting",
+      "posting"
+    ]
+  },
+  "glpostingUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "POSTING_FILE",
+      "POSTING_FILE_",
+      "POSTING_FILE_SEQ",
+      "POSTING_FILE_SEQ_"
+    ],
+    "data_files": [
+      "posting",
+      "posting",
+      "posting",
+      "posting"
+    ]
+  },
+  "irsdfltLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas__get__params",
+      "acasirsub3"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "irsdfltMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "irsdfltRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "DEFAULT_FILE",
+      "DEFAULT_FILE_",
+      "IRSDFLT_FILE_SEQ",
+      "IRSDFLT_FILE_SEQ_"
+    ],
+    "data_files": []
+  },
+  "irsdfltUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "DEFAULT_FILE",
+      "DEFAULT_FILE_",
+      "IRSDFLT_FILE_SEQ",
+      "IRSDFLT_FILE_SEQ_"
+    ],
+    "data_files": []
+  },
+  "irsfinalLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas__get__params",
+      "acasirsub5"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "irsfinalMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "irsfinalRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "FINAL_FILE",
+      "FINAL_FILE_",
+      "IRSFINAL_FILE_SEQ",
+      "IRSFINAL_FILE_SEQ_"
+    ],
+    "data_files": []
+  },
+  "irsfinalUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "FINAL_FILE",
+      "FINAL_FILE_",
+      "IRSFINAL_FILE_SEQ",
+      "IRSFINAL_FILE_SEQ_"
+    ],
+    "data_files": []
+  },
+  "irsnominalLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas__get__params",
+      "acasirsub1"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "irsnominalMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "irsnominalRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "IRSNOMINAL_FILE_SEQ",
+      "IRSNOMINAL_FILE_SEQ_",
+      "NOMINAL_LEDGER",
+      "NOMINAL_LEDGER_"
+    ],
+    "data_files": [
+      "irsacnts",
+      "irsacnts",
+      "ledger",
+      "ledger"
+    ]
+  },
+  "irsnominalUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "IRSNOMINAL_FILE_SEQ",
+      "IRSNOMINAL_FILE_SEQ_",
+      "NOMINAL_LEDGER",
+      "NOMINAL_LEDGER_"
+    ],
+    "data_files": [
+      "irsacnts",
+      "irsacnts",
+      "ledger",
+      "ledger"
+    ]
+  },
+  "irsnominalUNL2": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "IRSNOMINAL_FILE_SEQ",
+      "IRSNOMINAL_FILE_SEQ_",
+      "NOMINAL_LEDGER",
+      "NOMINAL_LEDGER_"
+    ],
+    "data_files": [
+      "irsacnts",
+      "irsacnts",
+      "ledger",
+      "ledger"
+    ]
+  },
+  "irspostingLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas__get__params",
+      "acasirsub4"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "irspostingMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "irspostingRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "IRSPOSTING_FILE_SEQ",
+      "IRSPOSTING_FILE_SEQ_",
+      "POSTING_FILE",
+      "POSTING_FILE_"
+    ],
+    "data_files": [
+      "posting",
+      "posting",
+      "posting",
+      "posting"
+    ]
+  },
+  "irspostingUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "IRSPOSTING_FILE_SEQ",
+      "IRSPOSTING_FILE_SEQ_",
+      "POSTING_FILE",
+      "POSTING_FILE_"
+    ],
+    "data_files": [
+      "posting",
+      "posting",
+      "posting",
+      "posting"
+    ]
+  },
+  "makesqltable-free": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [
+      "INPUT_FILE",
+      "INPUT_FILE_",
+      "OUTPUT_FILE",
+      "OUTPUT_FILE_"
+    ],
+    "data_files": []
+  },
+  "makesqltable-original": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [
+      "INPUT_FILE",
+      "INPUT_FILE_",
+      "OUTPUT_FILE",
+      "OUTPUT_FILE_"
+    ],
+    "data_files": []
+  },
+  "maps01": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "maps04": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "maps09": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "nominalLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas005",
+      "acas__get__params"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "nominalMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "nominalRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "LEDGER_FILE",
+      "LEDGER_FILE_",
+      "LEDGER_FILE_SEQ",
+      "LEDGER_FILE_SEQ_"
+    ],
+    "data_files": [
+      "ledger",
+      "ledger",
+      "ledger",
+      "ledger"
+    ]
+  },
+  "nominalUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "LEDGER_FILE",
+      "LEDGER_FILE_",
+      "LEDGER_FILE_SEQ",
+      "LEDGER_FILE_SEQ_"
+    ],
+    "data_files": [
+      "ledger",
+      "ledger",
+      "ledger",
+      "ledger"
+    ]
+  },
+  "otm3LD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas019",
+      "acas__get__params"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "otm3MT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "otm3RES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "OPEN_ITEM_FILE_3",
+      "OPEN_ITEM_FILE_3_",
+      "OTM3_FILE_SEQ",
+      "OTM3_FILE_SEQ_"
+    ],
+    "data_files": [
+      "openitm5",
+      "openitm5",
+      "openitm3",
+      "openitm3"
+    ]
+  },
+  "otm3UNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "OPEN_ITEM_FILE_3",
+      "OPEN_ITEM_FILE_3_",
+      "OTM3_FILE_SEQ",
+      "OTM3_FILE_SEQ_"
+    ],
+    "data_files": [
+      "openitm5",
+      "openitm5",
+      "openitm3",
+      "openitm3"
+    ]
+  },
+  "otm5LD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas029",
+      "acas__get__params"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "otm5MT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "otm5RES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "OPEN_ITEM_FILE_5",
+      "OPEN_ITEM_FILE_5_",
+      "OTM5_FILE_SEQ",
+      "OTM5_FILE_SEQ_"
+    ],
+    "data_files": [
+      "openitm5",
+      "openitm5",
+      "openitm3",
+      "openitm3"
+    ]
+  },
+  "otm5UNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "OPEN_ITEM_FILE_5",
+      "OPEN_ITEM_FILE_5_",
+      "OTM5_FILE_SEQ",
+      "OTM5_FILE_SEQ_"
+    ],
+    "data_files": [
+      "openitm5",
+      "openitm5",
+      "openitm3",
+      "openitm3"
+    ]
+  },
+  "paymentsLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas032",
+      "acas__get__params"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "paymentsMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "paymentsRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "PAYMENTS_FILE_SEQ",
+      "PAYMENTS_FILE_SEQ_",
+      "PAY_FILE",
+      "PAY_FILE_"
+    ],
+    "data_files": [
+      "pay",
+      "pay"
+    ]
+  },
+  "paymentsUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "PAYMENTS_FILE_SEQ",
+      "PAYMENTS_FILE_SEQ_",
+      "PAY_FILE",
+      "PAY_FILE_"
+    ],
+    "data_files": [
+      "pay",
+      "pay"
+    ]
+  },
+  "plautogenLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas030",
+      "acas__get__params"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "plautogenMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "plautogenRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "AGEN_INVOICE_FILE",
+      "AGEN_INVOICE_FILE_",
+      "PLAUTOGEN_FILE_SEQ",
+      "PLAUTOGEN_FILE_SEQ_"
+    ],
+    "data_files": [
+      "slautogen",
+      "invoice"
+    ]
+  },
+  "plautogenUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "AGEN_INVOICE_FILE",
+      "AGEN_INVOICE_FILE_",
+      "PLAUTOGEN_FILE_SEQ",
+      "PLAUTOGEN_FILE_SEQ_"
+    ],
+    "data_files": [
+      "slautogen",
+      "invoice"
+    ]
+  },
+  "plinvoiceLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas026",
+      "acas__get__params"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "plinvoiceMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "plinvoiceRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "INVOICE_FILE",
+      "INVOICE_FILE_",
+      "PINVOICE_FILE_SEQ",
+      "PINVOICE_FILE_SEQ_"
+    ],
+    "data_files": [
+      "invoice",
+      "invoice",
+      "invoice",
+      "invoice"
+    ]
+  },
+  "plinvoiceUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "INVOICE_FILE",
+      "INVOICE_FILE_",
+      "PINVOICE_FILE_SEQ",
+      "PINVOICE_FILE_SEQ_"
+    ],
+    "data_files": [
+      "invoice",
+      "invoice",
+      "invoice",
+      "invoice"
+    ]
+  },
+  "purchLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas022",
+      "acas__get__params"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "purchMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "purchRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "PURCHASE_FILE",
+      "PURCHASE_FILE_",
+      "PURCHASE_FILE_SEQ",
+      "PURCHASE_FILE_SEQ_"
+    ],
+    "data_files": [
+      "purchled",
+      "purchled",
+      "purchled",
+      "purchled"
+    ]
+  },
+  "purchUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "PURCHASE_FILE",
+      "PURCHASE_FILE_",
+      "PURCHASE_FILE_SEQ",
+      "PURCHASE_FILE_SEQ_"
+    ],
+    "data_files": [
+      "purchled",
+      "purchled",
+      "purchled",
+      "purchled"
+    ]
+  },
+  "salesLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas012",
+      "acas__get__params"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "salesMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "salesRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "SALES_FILE",
+      "SALES_FILE_",
+      "SALES_FILE_SEQ",
+      "SALES_FILE_SEQ_"
+    ],
+    "data_files": [
+      "salesled",
+      "salesled",
+      "salesled",
+      "salesled"
+    ]
+  },
+  "salesUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "SALES_FILE",
+      "SALES_FILE_",
+      "SALES_FILE_SEQ",
+      "SALES_FILE_SEQ_"
+    ],
+    "data_files": [
+      "salesled",
+      "salesled",
+      "salesled",
+      "salesled"
+    ]
+  },
+  "slautogenLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas004",
+      "acas__get__params"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "slautogenMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "slautogenRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "AGEN_INVOICE_FILE",
+      "AGEN_INVOICE_FILE_",
+      "AGEN_INVOICE_FILE_SEQ",
+      "AGEN_INVOICE_FILE_SEQ_"
+    ],
+    "data_files": [
+      "slautogen",
+      "invoice",
+      "invoice",
+      "invoice"
+    ]
+  },
+  "slautogenUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "AGEN_INVOICE_FILE",
+      "AGEN_INVOICE_FILE_",
+      "AGEN_INVOICE_FILE_SEQ",
+      "AGEN_INVOICE_FILE_SEQ_"
+    ],
+    "data_files": [
+      "slautogen",
+      "invoice",
+      "invoice",
+      "invoice"
+    ]
+  },
+  "sldelinvnosLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas017",
+      "acas__get__params"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "sldelinvnosMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "sldelinvnosRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "DEL_INV_NOS_FILE",
+      "DEL_INV_NOS_FILE_",
+      "DEL_INV_NOS_FILE_SEQ",
+      "DEL_INV_NOS_FILE_SEQ_"
+    ],
+    "data_files": [
+      "delinvno",
+      "delinvno",
+      "delinvno"
+    ]
+  },
+  "sldelinvnosUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "DEL_INV_NOS_FILE",
+      "DEL_INV_NOS_FILE_",
+      "DEL_INV_NOS_FILE_SEQ",
+      "DEL_INV_NOS_FILE_SEQ_"
+    ],
+    "data_files": [
+      "delinvno",
+      "delinvno",
+      "delinvno"
+    ]
+  },
+  "slinvoiceLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas016",
+      "acas__get__params"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "slinvoiceMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "slinvoiceRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "INVOICE_FILE",
+      "INVOICE_FILE_",
+      "INVOICE_FILE_SEQ",
+      "INVOICE_FILE_SEQ_"
+    ],
+    "data_files": [
+      "invoice",
+      "invoice",
+      "invoice",
+      "invoice"
+    ]
+  },
+  "slinvoiceUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "INVOICE_FILE",
+      "INVOICE_FILE_",
+      "INVOICE_FILE_SEQ",
+      "INVOICE_FILE_SEQ_"
+    ],
+    "data_files": [
+      "invoice",
+      "invoice",
+      "invoice",
+      "invoice"
+    ]
+  },
+  "slpostingLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas008",
+      "acas__get__params"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "slpostingMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "slpostingRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "IRS_POST_FILE",
+      "IRS_POST_FILE_",
+      "IRS_POST_FILE_SEQ",
+      "IRS_POST_FILE_SEQ_"
+    ],
+    "data_files": [
+      "irspost",
+      "irspost",
+      "irspost",
+      "irspost"
+    ]
+  },
+  "slpostingUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "IRS_POST_FILE",
+      "IRS_POST_FILE_",
+      "IRS_POST_FILE_SEQ",
+      "IRS_POST_FILE_SEQ_"
+    ],
+    "data_files": [
+      "irspost",
+      "irspost",
+      "irspost",
+      "irspost"
+    ]
+  },
+  "stockLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas011",
+      "acas__get__params"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "stockMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "stockRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "STOCK_FILE",
+      "STOCK_FILE_",
+      "STOCK_FILE_SEQ",
+      "STOCK_FILE_SEQ_"
+    ],
+    "data_files": [
+      "stockctl",
+      "stockctl",
+      "stockctl",
+      "stockctl"
+    ]
+  },
+  "stockUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "STOCK_FILE",
+      "STOCK_FILE_",
+      "STOCK_FILE_SEQ",
+      "STOCK_FILE_SEQ_"
+    ],
+    "data_files": [
+      "stockctl",
+      "stockctl",
+      "stockctl",
+      "stockctl"
+    ]
+  },
+  "sys002": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "sys4LD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas__get__params",
+      "sys4MT"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "sys4MT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "systemLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas__get__params",
+      "systemMT"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "systemMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "systemRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_",
+      "SYSTEM_FILE_SEQ",
+      "SYSTEM_FILE_SEQ_"
+    ],
+    "data_files": [
+      "system",
+      "system",
+      "system",
+      "system"
+    ]
+  },
+  "systemUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_",
+      "SYSTEM_FILE_SEQ",
+      "SYSTEM_FILE_SEQ_"
+    ],
+    "data_files": [
+      "system",
+      "system",
+      "system",
+      "system"
+    ]
+  },
+  "valueLD": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout",
+      "MySQL_commit",
+      "MySQL_rollback",
+      "acas013",
+      "acas__get__params"
+    ],
+    "file_handles": [
+      "SYSTEM_FILE",
+      "SYSTEM_FILE_"
+    ],
+    "data_files": [
+      "system",
+      "system"
+    ]
+  },
+  "valueMT": {
+    "module": "Common/Shared",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "valueRES": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "VALUE_FILE",
+      "VALUE_FILE_",
+      "VALUE_FILE_SEQ",
+      "VALUE_FILE_SEQ_"
+    ],
+    "data_files": [
+      "value",
+      "value",
+      "value",
+      "value"
+    ]
+  },
+  "valueUNL": {
+    "module": "Common/Shared",
+    "calls": [
+      "ACAS__Sysout"
+    ],
+    "file_handles": [
+      "VALUE_FILE",
+      "VALUE_FILE_",
+      "VALUE_FILE_SEQ",
+      "VALUE_FILE_SEQ_"
+    ],
+    "data_files": [
+      "value",
+      "value",
+      "value",
+      "value"
+    ]
+  },
+  "xl150": {
+    "module": "Common/Shared",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "OPEN_ITEM_FILE_S",
+      "OPEN_ITEM_FILE_S_",
+      "TEMP_INVOICE_FILE",
+      "TEMP_INVOICE_FILE_",
+      "TEMP_PURCHASE_FILE",
+      "TEMP_PURCHASE_FILE_",
+      "TEMP_SALES_FILE",
+      "TEMP_SALES_FILE_"
+    ],
+    "data_files": [
+      "openitm3",
+      "openitm3",
+      "invoice",
+      "invoice",
+      "purchled",
+      "purchled",
+      "salesled",
+      "salesled"
+    ]
+  },
+  "general": {
+    "module": "General Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "gl000": {
+    "module": "General Ledger",
+    "calls": [
+      "maps04"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "gl020": {
+    "module": "General Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "gl030": {
+    "module": "General Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_",
+      "SAVED_COA",
+      "SAVED_COA_"
+    ],
+    "data_files": []
+  },
+  "gl050": {
+    "module": "General Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "gl051": {
+    "module": "General Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "gl060": {
+    "module": "General Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "gl070": {
+    "module": "General Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRE_TRANS",
+      "PRE_TRANS_"
+    ],
+    "data_files": []
+  },
+  "gl071": {
+    "module": "General Ledger",
+    "calls": [],
+    "file_handles": [
+      "POST_TRANS",
+      "POST_TRANS_",
+      "PRE_TRANS",
+      "PRE_TRANS_",
+      "SORT_TRANS",
+      "SORT_TRANS_"
+    ],
+    "data_files": []
+  },
+  "gl072": {
+    "module": "General Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032"
+    ],
+    "file_handles": [
+      "POST_TRANS",
+      "POST_TRANS_",
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "gl080": {
+    "module": "General Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032"
+    ],
+    "file_handles": [
+      "ARCHIVE",
+      "ARCHIVE_",
+      "WORK_FILE",
+      "WORK_FILE_"
+    ],
+    "data_files": []
+  },
+  "gl090": {
+    "module": "General Ledger",
+    "calls": [
+      "gl090a",
+      "gl090b"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "gl090a": {
+    "module": "General Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "gl090b": {
+    "module": "General Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "gl100": {
+    "module": "General Ledger",
+    "calls": [],
+    "file_handles": [
+      "ARCHIVE",
+      "ARCHIVE_",
+      "ARCH_OUT",
+      "ARCH_OUT_",
+      "SORT_FILE",
+      "SORT_FILE_"
+    ],
+    "data_files": []
+  },
+  "gl105": {
+    "module": "General Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032"
+    ],
+    "file_handles": [
+      "ARCHIVE",
+      "ARCHIVE_",
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "gl120": {
+    "module": "General Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "FINAL_OUTPUT_FILE",
+      "FINAL_OUTPUT_FILE_",
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "irs000": {
+    "module": "Irish Tax",
+    "calls": [
+      "maps04"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "irs010": {
+    "module": "Irish Tax",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "irs020": {
+    "module": "Irish Tax",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "irs030": {
+    "module": "Irish Tax",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "irs040": {
+    "module": "Irish Tax",
+    "calls": [
+      "acas000",
+      "acas008",
+      "acasirsub1",
+      "acasirsub3",
+      "acasirsub4",
+      "acasirsub5"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "irs050": {
+    "module": "Irish Tax",
+    "calls": [
+      "acas000",
+      "acas008",
+      "acasirsub1",
+      "acasirsub3",
+      "acasirsub4",
+      "acasirsub5",
+      "irs055",
+      "irsubp"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "irs055": {
+    "module": "Irish Tax",
+    "calls": [
+      "acas000",
+      "acas008",
+      "acasirsub1",
+      "acasirsub3",
+      "acasirsub4",
+      "acasirsub5"
+    ],
+    "file_handles": [
+      "OUTPUT_FILE",
+      "OUTPUT_FILE_",
+      "SORT_FILE",
+      "SORT_FILE_"
+    ],
+    "data_files": []
+  },
+  "irs060": {
+    "module": "Irish Tax",
+    "calls": [
+      "acas000",
+      "acas008",
+      "acasirsub1",
+      "acasirsub3",
+      "acasirsub4",
+      "acasirsub5"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_",
+      "WORK_FILE",
+      "WORK_FILE_"
+    ],
+    "data_files": []
+  },
+  "irs065": {
+    "module": "Irish Tax",
+    "calls": [
+      "acas000",
+      "acas008",
+      "acasirsub1",
+      "acasirsub3",
+      "acasirsub4",
+      "acasirsub5"
+    ],
+    "file_handles": [
+      "OUTPUT_FILE",
+      "OUTPUT_FILE_",
+      "SORT_FILE",
+      "SORT_FILE_"
+    ],
+    "data_files": []
+  },
+  "irs070": {
+    "module": "Irish Tax",
+    "calls": [
+      "acas000",
+      "acas008",
+      "acasirsub1",
+      "acasirsub3",
+      "acasirsub4",
+      "acasirsub5",
+      "irs055",
+      "irsubp"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "irs080": {
+    "module": "Irish Tax",
+    "calls": [
+      "acas000",
+      "acas008",
+      "acasirsub1",
+      "acasirsub3",
+      "acasirsub4",
+      "acasirsub5"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "irs085": {
+    "module": "Irish Tax",
+    "calls": [
+      "acas000",
+      "acas008",
+      "acasirsub1",
+      "acasirsub3",
+      "acasirsub4",
+      "acasirsub5"
+    ],
+    "file_handles": [
+      "OUTPUT_FILE",
+      "OUTPUT_FILE_",
+      "SORT_FILE",
+      "SORT_FILE_"
+    ],
+    "data_files": []
+  },
+  "irs090": {
+    "module": "Irish Tax",
+    "calls": [
+      "acas000",
+      "acas008",
+      "acasirsub1",
+      "acasirsub3",
+      "acasirsub4",
+      "acasirsub5"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_",
+      "WORK_FILE",
+      "WORK_FILE_",
+      "WORK_FILE_2",
+      "WORK_FILE_2_"
+    ],
+    "data_files": []
+  },
+  "irsubp": {
+    "module": "Irish Tax",
+    "calls": [],
+    "file_handles": [
+      "SORTED_POSTING_FILE",
+      "SORTED_POSTING_FILE_"
+    ],
+    "data_files": [
+      "posting",
+      "posting"
+    ]
+  },
+  "pl000": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "maps04"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "pl010": {
+    "module": "Purchase Ledger",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "pl015": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_",
+      "WORK_FILE",
+      "WORK_FILE_"
+    ],
+    "data_files": []
+  },
+  "pl020": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04",
+      "pl025",
+      "pl070"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "pl025": {
+    "module": "Purchase Ledger",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "pl030": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04",
+      "sl070"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "pl040": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "pl050": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "pl055": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "sl070"
+    ],
+    "file_handles": [
+      "OPEN_ITEM_FILE_4",
+      "OPEN_ITEM_FILE_4_"
+    ],
+    "data_files": [
+      "openitm5",
+      "openitm5"
+    ]
+  },
+  "pl060": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "OPEN_ITEM_FILE_4",
+      "OPEN_ITEM_FILE_4_",
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": [
+      "openitm5",
+      "openitm5"
+    ]
+  },
+  "pl070": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "pl080": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "pl085": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "pl090": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032"
+    ],
+    "file_handles": [
+      "OPEN_ITEM_FILE_S",
+      "OPEN_ITEM_FILE_S_",
+      "SORT_FILE",
+      "SORT_FILE_"
+    ],
+    "data_files": [
+      "openitm3",
+      "openitm3"
+    ]
+  },
+  "pl095": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "OPEN_ITEM_FILE_S",
+      "OPEN_ITEM_FILE_S_",
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": [
+      "openitm3",
+      "openitm3"
+    ]
+  },
+  "pl100": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "pl115": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032"
+    ],
+    "file_handles": [
+      "OPEN_ITEM_FILE_S",
+      "OPEN_ITEM_FILE_S_",
+      "SORT_FILE",
+      "SORT_FILE_"
+    ],
+    "data_files": [
+      "openitm3",
+      "openitm3"
+    ]
+  },
+  "pl120": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "OPEN_ITEM_FILE_S",
+      "OPEN_ITEM_FILE_S_",
+      "PRINT_FILE",
+      "PRINT_FILE_",
+      "SALES_SORT",
+      "SALES_SORT_"
+    ],
+    "data_files": [
+      "openitm3",
+      "openitm3"
+    ]
+  },
+  "pl130": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "pl140": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "pl160": {
+    "module": "Purchase Ledger",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "pl165": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032"
+    ],
+    "file_handles": [
+      "SALES_SORT",
+      "SALES_SORT_",
+      "SORT_FILE",
+      "SORT_FILE_"
+    ],
+    "data_files": []
+  },
+  "pl170": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "pl180": {
+    "module": "Purchase Ledger",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "pl190": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "pl800": {
+    "module": "Purchase Ledger",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "pl900": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "maps04"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "pl910": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "pl920": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "pl930": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "pl940": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "CHEQUE_FILE",
+      "CHEQUE_FILE_"
+    ],
+    "data_files": []
+  },
+  "pl950": {
+    "module": "Purchase Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "pl960": {
+    "module": "Purchase Ledger",
+    "calls": [],
+    "file_handles": [
+      "CHEQUE_FILE",
+      "CHEQUE_FILE_",
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "sales": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "sl000": {
+    "module": "Sales Ledger",
+    "calls": [
+      "maps04"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "sl010": {
+    "module": "Sales Ledger",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "sl020": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_",
+      "WORK_FILE",
+      "WORK_FILE_"
+    ],
+    "data_files": []
+  },
+  "sl050": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "sl055": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "sl070"
+    ],
+    "file_handles": [
+      "OPEN_ITEM_FILE_2",
+      "OPEN_ITEM_FILE_2_"
+    ],
+    "data_files": [
+      "openitm5",
+      "openitm5"
+    ]
+  },
+  "sl060": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "OPEN_ITEM_FILE_2",
+      "OPEN_ITEM_FILE_2_",
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": [
+      "openitm5",
+      "openitm5"
+    ]
+  },
+  "sl070": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "sl080": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "sl085": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "sl090": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032"
+    ],
+    "file_handles": [
+      "OPEN_ITEM_FILE_S",
+      "OPEN_ITEM_FILE_S_",
+      "SORT_FILE",
+      "SORT_FILE_"
+    ],
+    "data_files": [
+      "openitm3",
+      "openitm3"
+    ]
+  },
+  "sl095": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "OPEN_ITEM_FILE_S",
+      "OPEN_ITEM_FILE_S_",
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": [
+      "openitm3",
+      "openitm3"
+    ]
+  },
+  "sl100": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "sl110": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "OPEN_ITEM_FILE_S",
+      "OPEN_ITEM_FILE_S_",
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": [
+      "openitm3",
+      "openitm3"
+    ]
+  },
+  "sl115": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032"
+    ],
+    "file_handles": [
+      "OPEN_ITEM_FILE_S",
+      "OPEN_ITEM_FILE_S_",
+      "SORT_FILE",
+      "SORT_FILE_"
+    ],
+    "data_files": [
+      "openitm3",
+      "openitm3"
+    ]
+  },
+  "sl120": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "OPEN_ITEM_FILE_S",
+      "OPEN_ITEM_FILE_S_",
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": [
+      "openitm3",
+      "openitm3"
+    ]
+  },
+  "sl130": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "sl140": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "sl160": {
+    "module": "Sales Ledger",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "sl165": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032"
+    ],
+    "file_handles": [
+      "SALES_SORT",
+      "SALES_SORT_",
+      "SORT_FILE",
+      "SORT_FILE_"
+    ],
+    "data_files": []
+  },
+  "sl170": {
+    "module": "Sales Ledger",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "sl180": {
+    "module": "Sales Ledger",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "sl190": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "LETTER_FILE_1",
+      "LETTER_FILE_1_",
+      "LETTER_FILE_2",
+      "LETTER_FILE_2_",
+      "LETTER_FILE_3",
+      "LETTER_FILE_3_",
+      "OPEN_ITEM_FILE_S",
+      "OPEN_ITEM_FILE_S_"
+    ],
+    "data_files": [
+      "openitm3",
+      "openitm3"
+    ]
+  },
+  "sl200": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "sl800": {
+    "module": "Sales Ledger",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "sl810": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04",
+      "sl070",
+      "sl960"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "sl820": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "sl830": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04",
+      "sl070"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "sl900": {
+    "module": "Sales Ledger",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "sl910": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04",
+      "sl070",
+      "sl930",
+      "sl960"
+    ],
+    "file_handles": [
+      "BO_STK_ITM_FILE",
+      "BO_STK_ITM_FILE_"
+    ],
+    "data_files": []
+  },
+  "sl920": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04",
+      "sl070"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "sl930": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "EMAIL_PRINT_FILE",
+      "EMAIL_PRINT_FILE_",
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "sl940": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "sl950": {
+    "module": "Sales Ledger",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "sl960": {
+    "module": "Sales Ledger",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "st000": {
+    "module": "Stock Control",
+    "calls": [
+      "maps04"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "st010": {
+    "module": "Stock Control",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "st020": {
+    "module": "Stock Control",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04"
+    ],
+    "file_handles": [
+      "BO_STK_ITM_FILE",
+      "BO_STK_ITM_FILE_",
+      "PRINT_FILE",
+      "PRINT_FILE_"
+    ],
+    "data_files": []
+  },
+  "st030": {
+    "module": "Stock Control",
+    "calls": [],
+    "file_handles": [],
+    "data_files": []
+  },
+  "st040": {
+    "module": "Stock Control",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "st050": {
+    "module": "Stock Control",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032"
+    ],
+    "file_handles": [
+      "TEMP_STOCK_FILE",
+      "TEMP_STOCK_FILE_"
+    ],
+    "data_files": [
+      "stockctl",
+      "stockctl"
+    ]
+  },
+  "st060": {
+    "module": "Stock Control",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04",
+      "sl070"
+    ],
+    "file_handles": [
+      "IMPORT_FILE",
+      "IMPORT_FILE_"
+    ],
+    "data_files": []
+  },
+  "stock": {
+    "module": "Stock Control",
+    "calls": [
+      "acas000",
+      "acas004",
+      "acas005",
+      "acas006",
+      "acas007",
+      "acas008",
+      "acas010",
+      "acas011",
+      "acas012",
+      "acas013",
+      "acas014",
+      "acas015",
+      "acas016",
+      "acas017",
+      "acas019",
+      "acas022",
+      "acas023",
+      "acas026",
+      "acas029",
+      "acas030",
+      "acas032",
+      "maps04",
+      "sl070"
+    ],
+    "file_handles": [],
+    "data_files": []
+  },
+  "stockconvert2": {
+    "module": "Stock Control",
+    "calls": [],
+    "file_handles": [
+      "OLD_STOCK_FILE",
+      "OLD_STOCK_FILE_",
+      "STOCK_FILE",
+      "STOCK_FILE_",
+      "TEMP_STOCK_FILE",
+      "TEMP_STOCK_FILE_"
+    ],
+    "data_files": [
+      "stockctl",
+      "stockctl",
+      "stockctl",
+      "stockctl",
+      "stockctl",
+      "stockctl"
+    ]
+  }
+}
